@@ -1,0 +1,82 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+model Subject {
+  id          String     @id
+  slug        String     @unique
+  name        String
+  description String     @default("")
+  icon        String     @default("book-open")
+  color       String     @default("blue")
+  order       Int        @default(0)
+  topics      Topic[]
+  questions   Question[]
+  exams       Exam[]
+}
+
+model Topic {
+  id        String     @id
+  slug      String
+  name      String
+  order     Int        @default(0)
+  subjectId String
+  subject   Subject    @relation(fields: [subjectId], references: [id])
+  questions Question[]
+
+  @@unique([subjectId, slug])
+  @@index([subjectId])
+}
+
+model Exam {
+  id              String     @id
+  title           String
+  description     String     @default("")
+  durationMinutes Int        @default(60)
+  subjectId       String
+  subject         Subject    @relation(fields: [subjectId], references: [id])
+  questions       Question[]
+
+  @@index([subjectId])
+}
+
+model Question {
+  id          String         @id
+  text        String
+  explanation String         @default("")
+  difficulty  Difficulty
+  order       Int            @default(0)
+  subjectId   String
+  topicId     String
+  examId      String?
+  subject     Subject        @relation(fields: [subjectId], references: [id])
+  topic       Topic          @relation(fields: [topicId], references: [id])
+  exam        Exam?          @relation(fields: [examId], references: [id])
+  options     AnswerOption[]
+
+  @@index([subjectId])
+  @@index([topicId, difficulty])
+  @@index([examId])
+}
+
+model AnswerOption {
+  id         String   @id
+  text       String
+  isCorrect  Boolean  @default(false)
+  order      Int      @default(0)
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@index([questionId])
+}

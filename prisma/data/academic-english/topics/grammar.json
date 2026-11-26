@@ -1,0 +1,12 @@
+{ "id": "top-english-grammar", "name": "Grammar in Academic Writing", "order": 2, "difficulties": {
+ "easy": [
+  {"id": "e-gr-e1", "text": "Choose the correct option: “The results ___ shown in Table 1.”", "options": ["is", "are", "be", "was being"], "correct": 1, "explanation": "“Results” is plural, so it takes “are”."},
+  {"id": "e-gr-e2", "text": "Choose the correct article: “She is ___ university student.”", "options": ["a", "an", "the", "no article"], "correct": 0, "explanation": "“University” begins with a /j/ sound, so we use “a”."}
+ ],
+ "medium": [
+  {"id": "e-gr-m1", "text": "Choose the correct option: “Despite ___ hard, he failed the test.”", "options": ["he studied", "to study", "of study", "studying"], "correct": 3, "explanation": "“Despite” is followed by a noun or gerund: “despite studying”."},
+  {"id": "e-gr-m2", "text": "Which sentence is the passive form of “Researchers conduct experiments”?", "options": ["Experiments conducted researchers.", "Researchers are conducted by experiments.", "Experiments are conducted by researchers.", "Experiments were conduct by researchers."], "correct": 2, "explanation": "Passive: object + be + past participle (+ by agent)."}
+ ],
+ "hard": [
+  {"id": "e-gr-h1", "text": "Which sentence uses the most appropriate formal academic style?", "options": ["Stuff shows sleep and performance kinda go together.", "The findings suggest a correlation between sleep and performance.", "Obviously, everybody knows sleep matters a lot.", "Sleep is, like, super important for doing well."], "correct": 1, "explanation": "Academic style avoids slang, vague words, and absolute claims."}
+ ] } }

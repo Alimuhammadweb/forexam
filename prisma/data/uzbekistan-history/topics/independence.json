@@ -1,0 +1,12 @@
+{ "id": "top-history-independence", "name": "Mustaqillikka erishish", "order": 1, "difficulties": {
+ "easy": [
+  {"id": "h-ind-e1", "text": "Mustaqillik kuni O'zbekistonda qachon nishonlanadi?", "options": ["8-dekabr", "21-mart", "9-may", "1-sentyabr"], "correct": 3, "explanation": "Mustaqillik kuni har yili 1-sentyabrda nishonlanadi."},
+  {"id": "h-ind-e2", "text": "O'zbek tiliga davlat tili maqomi qaysi yilda berilgan?", "options": ["1991-yil", "1992-yil", "1989-yil", "1994-yil"], "correct": 2, "explanation": "Davlat tili to'g'risidagi qonun 1989-yil 21-oktabrda qabul qilingan."}
+ ],
+ "medium": [
+  {"id": "h-ind-m1", "text": "O'zbekistonda Prezidentning birinchi umumxalq saylovi qachon o'tkazilgan?", "options": ["1990-yil 24-mart", "1991-yil 29-dekabr", "1992-yil 8-dekabr", "1995-yil 26-mart"], "correct": 1, "explanation": "Islom Karimov 1991-yil 29-dekabrda umumxalq ovozi bilan Prezident etib saylangan."},
+  {"id": "h-ind-m2", "text": "O'zbekiston Respublikasi Davlat bayrog'i qachon qabul qilingan?", "options": ["1991-yil 18-noyabr", "1992-yil 2-iyul", "1992-yil 10-dekabr", "1991-yil 1-sentyabr"], "correct": 0, "explanation": "Davlat bayrog'i 1991-yil 18-noyabrda tasdiqlangan."}
+ ],
+ "hard": [
+  {"id": "h-ind-h1", "text": "O'zbekiston Birlashgan Millatlar Tashkilotiga qachon a'zo bo'lgan?", "options": ["1991-yil 31-avgust", "1993-yil 1-yanvar", "1995-yil 26-mart", "1992-yil 2-mart"], "correct": 3, "explanation": "O'zbekiston BMTga 1992-yil 2-martda qabul qilingan."}
+ ] } }

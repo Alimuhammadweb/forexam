@@ -1,0 +1,12 @@
+{ "id": "top-prog-variables", "name": "O'zgaruvchilar va ma'lumot turlari", "order": 1, "difficulties": {
+ "easy": [
+  {"id": "p-var-e1", "text": "Python'da butun sonlar qaysi tur bilan ifodalanadi?", "options": ["int", "float", "str", "bool"], "correct": 0, "explanation": "int — butun sonlar turi."},
+  {"id": "p-var-e2", "text": "print(type(3.14)) qanday natija beradi?", "options": ["<class 'int'>", "<class 'str'>", "<class 'double'>", "<class 'float'>"], "correct": 3, "explanation": "Kasr son Python'da float turiga ega."}
+ ],
+ "medium": [
+  {"id": "p-var-m1", "text": "print('5' + '3') natijasi qanday?", "options": ["8", "Xatolik", "53", "5 3"], "correct": 2, "explanation": "Satrlar + operatori bilan birlashtiriladi (konkatenatsiya)."},
+  {"id": "p-var-m2", "text": "print(7 // 2) natijasi qanday?", "options": ["3.5", "3", "4", "1"], "correct": 1, "explanation": "// butun bo'lish operatori bo'lib, natijani pastga yaxlitlaydi."}
+ ],
+ "hard": [
+  {"id": "p-var-h1", "text": "x = [1, 2, 3]; y = x; y.append(4); print(len(x)) natijasi qanday?", "options": ["4", "3", "Xatolik", "7"], "correct": 0, "explanation": "y va x bir xil ro'yxat obyektiga ishora qiladi, shuning uchun x ham o'zgaradi."}
+ ] } }

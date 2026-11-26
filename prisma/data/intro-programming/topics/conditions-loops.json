@@ -1,0 +1,12 @@
+{ "id": "top-prog-loops", "name": "Shartlar va sikllar", "order": 2, "difficulties": {
+ "easy": [
+  {"id": "p-lp-e1", "text": "Python'da blokni takrorlash uchun qaysi kalit so'z ishlatiladi?", "options": ["def", "for", "import", "class"], "correct": 1, "explanation": "for va while sikllar uchun ishlatiladi."},
+  {"id": "p-lp-e2", "text": "if shartida else blokining vazifasi nima?", "options": ["Shart yolg'on bo'lganda bajariladi", "Shart rost bo'lganda bajariladi", "Siklni to'xtatadi", "Funksiyani e'lon qiladi"], "correct": 0, "explanation": "else bloki if sharti bajarilmaganda ishlaydi."}
+ ],
+ "medium": [
+  {"id": "p-lp-m1", "text": "list(range(3)) qanday qiymat beradi?", "options": ["[1, 2, 3]", "[0, 1, 2, 3]", "[3]", "[0, 1, 2]"], "correct": 3, "explanation": "range(3) 0 dan 2 gacha bo'lgan sonlarni hosil qiladi."},
+  {"id": "p-lp-m2", "text": "Siklda break operatori nima qiladi?", "options": ["Keyingi iteratsiyaga o'tadi", "Dasturni qayta ishga tushiradi", "Siklni darhol to'xtatadi", "Hech narsa qilmaydi"], "correct": 2, "explanation": "break joriy siklni tugatadi."}
+ ],
+ "hard": [
+  {"id": "p-lp-h1", "text": "for i in range(1, 10, 3): print(i) qanday sonlarni chiqaradi?", "options": ["1, 4, 7, 10", "1, 4, 7", "1, 3, 6, 9", "3, 6, 9"], "correct": 1, "explanation": "Qadam 3 ga teng: 1, 4, 7; keyingi 10 chegaradan chiqadi."}
+ ] } }

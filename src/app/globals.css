@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: #ffffff;
+  --color-accent: var(--accent);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-sidebar: var(--sidebar);
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -12px rgb(30 41 100 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(15 23 42 / 0.05), 0 16px 32px -14px rgb(59 91 253 / 0.28);
+}
+
+:root {
+  --background: #f3f5fb;
+  --foreground: #0f1630;
+  --card: #ffffff;
+  --muted: #eef1f9;
+  --muted-foreground: #646f8c;
+  --border: #e2e7f3;
+  --primary: #3d5afe;
+  --accent: #7c3aed;
+  --success: #12a150;
+  --warning: #ea8a0c;
+  --danger: #e5484d;
+  --sidebar: #0b1237;
+}
+.dark {
+  --background: #090a1f;
+  --foreground: #e9ebff;
+  --card: #12143a;
+  --muted: #1a1d4a;
+  --muted-foreground: #9da2cc;
+  --border: #272b5c;
+  --primary: #6171ff;
+  --accent: #9061ff;
+  --success: #2dd47c;
+  --warning: #f5a524;
+  --danger: #ff6369;
+  --sidebar: #070820;
+}
+
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+* { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.animate-fade-up { animation: fade-up .4s ease both; }
+@keyframes pop { 0% { transform: scale(.6); opacity: 0 } 70% { transform: scale(1.08) } 100% { transform: scale(1); opacity: 1 } }
+.animate-pop { animation: pop .35s ease both; }
+@media (prefers-reduced-motion: reduce) { .animate-fade-up, .animate-pop { animation: none; } * { transition-duration: .01ms !important; } }

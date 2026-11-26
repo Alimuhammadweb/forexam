@@ -1,0 +1,12 @@
+{ "id": "top-math-linear", "name": "Chiziqli algebra asoslari", "order": 1, "difficulties": {
+ "easy": [
+  {"id": "m-la-e1", "text": "2×2 birlik matritsaning determinanti nimaga teng?", "options": ["0", "2", "1", "-1"], "correct": 2, "explanation": "Birlik matritsaning determinanti doim 1 ga teng."},
+  {"id": "m-la-e2", "text": "[[1, 2], [3, 4]] matritsaning determinanti nimaga teng?", "options": ["2", "-2", "10", "-10"], "correct": 1, "explanation": "1·4 − 2·3 = −2."}
+ ],
+ "medium": [
+  {"id": "m-la-m1", "text": "[[2, 0], [0, 3]] matritsaning determinanti nimaga teng?", "options": ["6", "5", "0", "1"], "correct": 0, "explanation": "Diagonal matritsa determinanti diagonal elementlar ko'paytmasi: 2·3 = 6."},
+  {"id": "m-la-m2", "text": "Matritsani transponirlash nimani anglatadi?", "options": ["Barcha elementlarni 2 ga ko'paytirish", "Determinantni topish", "Teskari matritsani topish", "Satr va ustunlarni almashtirish"], "correct": 3, "explanation": "Transponirlashda i-satr i-ustunga aylanadi."}
+ ],
+ "hard": [
+  {"id": "m-la-h1", "text": "x + y = 5 va x − y = 1 sistemaning yechimi qaysi?", "options": ["x = 2, y = 3", "x = 4, y = 1", "x = 3, y = 2", "x = 1, y = 4"], "correct": 2, "explanation": "Tenglamalarni qo'shsak 2x = 6, demak x = 3, y = 2."}
+ ] } }
