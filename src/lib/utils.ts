@@ -10,9 +10,9 @@ export function formatDuration(totalSeconds: number): string {
   const h = Math.floor(s / 3600);
   const m = Math.floor((s % 3600) / 60);
   const sec = s % 60;
-  if (h > 0) return `${h}h ${String(m).padStart(2, "0")}m`;
-  if (m > 0) return sec > 0 && m < 10 ? `${m}m ${String(sec).padStart(2, "0")}s` : `${m}m`;
-  return `${sec}s`;
+  if (h > 0) return `${h} soat ${String(m).padStart(2, "0")} daq`;
+  if (m > 0) return sec > 0 && m < 10 ? `${m} daq ${String(sec).padStart(2, "0")} son` : `${m} daq`;
+  return `${sec} son`;
 }
 
 export function formatClock(totalSeconds: number): string {
@@ -25,17 +25,33 @@ export function formatClock(totalSeconds: number): string {
   return h > 0 ? `${h}:${mm}:${ss}` : `${mm}:${ss}`;
 }
 
+const MONTHS = ["yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentabr", "oktabr", "noyabr", "dekabr"];
+
+/** "27-noyabr 2026" (Uzbek Latin month names, independent of the runtime's ICU data). */
+export function formatDate(iso: string): string {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "";
+  return `${d.getDate()}-${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+}
+
+/** "27-noyabr 2026, 14:05" */
+export function formatDateTime(iso: string): string {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "";
+  return `${formatDate(iso)}, ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+}
+
 export function timeAgo(iso: string): string {
   const diff = Date.now() - new Date(iso).getTime();
   if (!Number.isFinite(diff)) return "";
   const min = Math.floor(diff / 60000);
-  if (min < 1) return "Just now";
-  if (min < 60) return `${min} min ago`;
+  if (min < 1) return "Hozirgina";
+  if (min < 60) return `${min} daqiqa oldin`;
   const h = Math.floor(min / 60);
-  if (h < 24) return `${h} h ago`;
+  if (h < 24) return `${h} soat oldin`;
   const d = Math.floor(h / 24);
-  if (d < 7) return `${d} d ago`;
-  return new Date(iso).toLocaleDateString();
+  if (d < 7) return `${d} kun oldin`;
+  return formatDate(iso);
 }
 
 export function pct(part: number, whole: number): number {

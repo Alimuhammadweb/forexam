@@ -1,0 +1,31 @@
+{
+  "id": "t-business-communication-muloqot-maqsadlari",
+  "name": "Muloqot maqsadlari",
+  "order": 8,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "BIZ-MEDIUM-0001",
+        "text": "Menejer xodimdan hisobotni ertaga ertalabgacha tayyorlashni talab qildi. Bu muloqotning qaysi maqsadiga misol bo'ladi?",
+        "options": [
+          "Xabardor qilish",
+          "So'rash",
+          "Ishontirish",
+          "Munosabatlarni o'rnatish"
+        ],
+        "correct": 1,
+        "explanation": "So'rash – jo'natuvchi qabul qiluvchidan muayyan harakatni bajarishini talab qilish maqsadida muloqot qilishi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Muloqot maqsadlari",
+        "sourceFile": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

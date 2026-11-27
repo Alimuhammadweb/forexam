@@ -1,0 +1,140 @@
+[
+  {
+    "id": "BIZ-EXPERT-0001",
+    "subject": "Business Communication Skills",
+    "topic": "Olti shlyapa",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Jamoa yangi biznes strategiyasini rejalashtirmoqda. Moderator \"Blue, Yellow, Black, White, Blue, Green, Blue\" ketma-ketligini tanladi. Bu qaysi faoliyat turi uchun ma'ruzada tavsiya etilgan?",
+    "code": null,
+    "options": {
+      "A": "Muammolarni hal qilish",
+      "B": "Tezkor qayta aloqa (feedback)",
+      "C": "Dastlabki g'oyalarni aniqlash",
+      "D": "Strategik rejalashtirish"
+    },
+    "correct_answer": "D",
+    "explanation": "Ma'ruzadagi jadvalda ushbu ketma-ketlik strategik rejalashtirish uchun berilgan.",
+    "source": {
+      "file": "5-maruza_six_thinking hat.pptx",
+      "topic": "Olti shlyapa – qo'llanilishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EXPERT-0002",
+    "subject": "Business Communication Skills",
+    "topic": "Shaxsiy rivojlanish",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Shaxsiy SWOT tahlilida \"Boshqalarda bor qaysi tajriba, resurs yoki aloqa sizda yetishmaydi?\" savoli qaysi katakni to'ldirishga yordam beradi?",
+    "code": null,
+    "options": {
+      "A": "Zaif tomonlar",
+      "B": "Kuchli tomonlar",
+      "C": "Xatarlar",
+      "D": "Imkoniyatlar"
+    },
+    "correct_answer": "A",
+    "explanation": "Ushbu savol ma'ruzada \"Zaif tomonlar\" bo'limida berilgan.",
+    "source": {
+      "file": "7-maruza_personal_development.pptx",
+      "topic": "Shaxsiy SWOT – zaif tomonlar"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EXPERT-0003",
+    "subject": "Business Communication Skills",
+    "topic": "Olti shlyapa",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi tasniflardan qaysi biri noto'g'ri?",
+    "code": null,
+    "options": {
+      "A": "Qora shlyapa – tanqidiy fikrlash, g'oyaning kamchiliklari",
+      "B": "Qora shlyapa – optimizm va ijobiy fikrlash",
+      "C": "Sariq shlyapa – optimizm va ijobiy fikrlash",
+      "D": "Qizil shlyapa – his-tuyg'ular, dalil talab qilinmaydi"
+    },
+    "correct_answer": "B",
+    "explanation": "Optimizm va foydani ko'rsatish – sariq shlyapa; qora shlyapa tanqidiy fikrlash bilan bog'liq.",
+    "source": {
+      "file": "5-maruza_six_thinking hat.pptx",
+      "topic": "Olti shlyapa usuli"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EXPERT-0004",
+    "subject": "Business Communication Skills",
+    "topic": "Netiket",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi odatlardan qaysi biri ma'ruzadagi netiket tavsiyasiga zid?",
+    "code": null,
+    "options": {
+      "A": "Xatni yuborishdan oldin o'qib chiqish",
+      "B": "Xatda imloviy xatolarga yo'l qo'ymaslik",
+      "C": "Elektron xatda ko'plab qisqartmalardan foydalanish",
+      "D": "Qisqartmalardan foydalanmaslik"
+    },
+    "correct_answer": "C",
+    "explanation": "Ma'ruzada elektron pochta orqali yaxshi taassurot qoldirish uchun imloviy xatolar va qisqartmalardan qochish tavsiya etiladi.",
+    "source": {
+      "file": "3-maruza_Muloqot turlari.pptx",
+      "topic": "Tarmoq etikasi (netiket)"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EXPERT-0005",
+    "subject": "Business Communication Skills",
+    "topic": "Vaqtni boshqarish",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Do'konning 50 ta doimiy mijozi bor. Pareto printsipiga ko'ra daromadning taxminan 80 foizini nechta mijoz berishi kutiladi?",
+    "code": null,
+    "options": {
+      "A": "40 ta",
+      "B": "20 ta",
+      "C": "25 ta",
+      "D": "10 ta"
+    },
+    "correct_answer": "D",
+    "explanation": "Mijozlarning 20% i daromadning 80% ini beradi: 50 × 0,2 = 10.",
+    "source": {
+      "file": "6-maruza_TIME-MANAGEMENT.pptx",
+      "topic": "Pareto printsipi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EXPERT-0006",
+    "subject": "Business Communication Skills",
+    "topic": "Muloqot modellari",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Shannon–Weaver modelidagi \"shovqin\"ga qaysi holat eng yaqin misol bo'ladi?",
+    "code": null,
+    "options": {
+      "A": "Yig'ilish xonasi yonidagi qurilish shovqini sababli xabar noaniq eshitilishi",
+      "B": "Qabul qiluvchining javob xabari yuborishi",
+      "C": "Jo'natuvchining xabarni kodlashi",
+      "D": "Xabar yetkazish uchun kanal tanlanishi"
+    },
+    "correct_answer": "A",
+    "explanation": "Shovqin – xabarning qabul qiluvchiga yuborilgandek yetib borishiga to'sqinlik qiluvchi atrof-muhit va boshqa buzilishlar.",
+    "source": {
+      "file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+      "topic": "Shennon-Viver modeli"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

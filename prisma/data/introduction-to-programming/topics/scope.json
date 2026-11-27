@@ -1,0 +1,52 @@
+{
+  "id": "t-introduction-to-programming-scope",
+  "name": "Scope",
+  "order": 11,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "PROG-EASY-0012",
+        "text": "Quyidagi kod ishga tushirilganda qaysi xato yuz beradi?",
+        "options": [
+          "TypeError",
+          "NameError",
+          "SyntaxError",
+          "IndexError"
+        ],
+        "correct": 1,
+        "explanation": "greeting funksiya ichidagi lokal o'zgaruvchi; tashqarida u mavjud emas – NameError.",
+        "code": "def greet(name):\n    greeting = \"Hi \" + name\n    print(greeting)\n\ngreet(\"Phil\")\nprint(greeting)",
+        "sourceLevel": "easy",
+        "sourceTopic": "scope",
+        "sourceFile": "Return_Funksiya_doirasi_Scope_va_funksiyalardan_qiymat_qaytarish.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0008",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "5 5",
+          "10 10",
+          "10 5",
+          "5 10"
+        ],
+        "correct": 3,
+        "explanation": "Funksiya ichidagi x – lokal; global x o'zgarmaydi.",
+        "code": "x = 10\ndef f():\n    x = 5\n    return x\nprint(f(), x)",
+        "sourceLevel": "hard",
+        "sourceTopic": "scope",
+        "sourceFile": "Return_Funksiya_doirasi_Scope_va_funksiyalardan_qiymat_qaytarish.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

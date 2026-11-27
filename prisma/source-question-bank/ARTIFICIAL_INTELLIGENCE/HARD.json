@@ -1,0 +1,186 @@
+[
+  {
+    "id": "AI-HARD-0001",
+    "subject": "Artificial Intelligence",
+    "topic": "Raqamlarni tekshirish",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "AI \"240 000 so'mning 15% i 32 000 so'm\" dedi. To'g'ri javob va tegishli xulosa qaysi?",
+    "code": null,
+    "options": {
+      "A": "36 000 so'm; lekin bunday kichik xato odatda ahamiyatsiz, tekshirish shart emas",
+      "B": "36 000 so'm; AI hisobda xato qilishi mumkin, raqamlarni kalkulyator yoki Excel'da qayta hisoblash kerak",
+      "C": "32 000 so'm to'g'ri; AI arifmetikada xato qilmaydi, shuning uchun qayta hisoblash shart emas",
+      "D": "24 000 so'm; AI foizlarni to'g'ri hisoblaydi, lekin yaxlitlaydi"
+    },
+    "correct_answer": "B",
+    "explanation": "240 000 × 0,15 = 36 000. Ma'ruzaning aynan shu misoli: xato kichik ko'rinadi, lekin byudjetda xato.",
+    "source": {
+      "file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+      "topic": "Raqam va hisoblarni tekshirish"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-HARD-0002",
+    "subject": "Artificial Intelligence",
+    "topic": "Muammolarni bartaraf etish",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "AI javobi juda umumiy chiqdi. Diagnostika daraxti bo'yicha avvalo nimani tekshirish kerak?",
+    "code": null,
+    "options": {
+      "A": "Darhol eng katta modelga o'tish, chunki muammo odatda modelda bo'ladi",
+      "B": "Yangi tarif sotib olib, Research funksiyasidan foydalanish",
+      "C": "Promptni: 5 element, kontekst va auditoriya bormi; modelni almashtirish oxirgi qadam",
+      "D": "Javobni o'zgartirmay topshirish va keyingi vazifaga o'tish"
+    },
+    "correct_answer": "C",
+    "explanation": "Tartib: prompt → kontekst → ma'lumot → model.",
+    "source": {
+      "file": "Week6_Responsible_UZ-5w_Px-.pptx",
+      "topic": "Diagnostika daraxti"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-HARD-0003",
+    "subject": "Artificial Intelligence",
+    "topic": "Ish jarayoni",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Haftalik hisobot jarayonida qaysi qadam faqat odamga qoldirilishi kerak?",
+    "code": null,
+    "options": {
+      "A": "Ma'lumotlarni manbalardan jadvalga joylash va tozalash",
+      "B": "Hisobotni rahbar uchun belgilangan shaklda formatlash",
+      "C": "Tahlil asosida bir sahifali xulosa qoralamasini yozish",
+      "D": "Hisobotni rahbarga yuborish (qaytarib bo'lmaydigan amal)"
+    },
+    "correct_answer": "D",
+    "explanation": "Faqat odam: qaror, javobgarlik, yuqori xavf – tasdiqlash, yuborish, to'lov, baho qo'yish, maxfiy ma'lumot.",
+    "source": {
+      "file": "Week5_Workflows_UZ-Y8ztad.pptx",
+      "topic": "Qaysi qadam AI'ga, qaysi odamga"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-HARD-0004",
+    "subject": "Artificial Intelligence",
+    "topic": "Agentlar",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Agentga topshiriq: \"Toshkentdagi 5 ta raqobatchi qahvaxona narxlarini jadvalga yig'.\" Ma'ruzadagi 4 elementdan (maqsad, chegara, tekshirish nuqtasi, natija formati) qaysilari yetishmaydi?",
+    "code": null,
+    "options": {
+      "A": "Chegara (nimani qilmasligi kerak) va tekshirish nuqtasi (qayerda to'xtab so'rashi kerak)",
+      "B": "Faqat maqsad – natija formati va chegaralar berilgan",
+      "C": "Hech qaysi – topshiriq to'liq, chunki jadval va manba ko'rsatilgan",
+      "D": "Faqat natija formati – qolgan uchta element berilgan"
+    },
+    "correct_answer": "A",
+    "explanation": "Maqsad (narxlar jadvali) va format (jadval) berilgan; chegara va tekshirish nuqtasi yo'q.",
+    "source": {
+      "file": "Week5_Workflows_UZ-Y8ztad.pptx",
+      "topic": "Agentga topshiriq berish"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-HARD-0005",
+    "subject": "Artificial Intelligence",
+    "topic": "Bias",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Ishga qabul qilish uchun yaratilgan AI vositasi ayol nomzodlarni tizimli ravishda past baholadi. Ma'ruzaga ko'ra asosiy sabab nima?",
+    "code": null,
+    "options": {
+      "A": "Modelning juda kichik bo'lgani va kontekst oynasining yetarli emasligi",
+      "B": "Modelni o'rgatishda ishlatilgan tarixiy ma'lumotlardagi noxolislik",
+      "C": "Nomzodlar promptni noto'g'ri yozgani tufayli model chalkashgani",
+      "D": "Modelning yangi voqealarni qidiruvsiz bilmagani (eskirgan ma'lumot)"
+    },
+    "correct_answer": "B",
+    "explanation": "2018-yildagi voqea: tarixiy ma'lumot shunday bo'lgani uchun AI noxolis xulosa chiqargan.",
+    "source": {
+      "file": "Week6_Responsible_UZ-5w_Px-.pptx",
+      "topic": "Bias: uchta real voqea"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-HARD-0006",
+    "subject": "Artificial Intelligence",
+    "topic": "AI baholovchi",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Matn 2 ni mazmunini o'zgartirmasdan 2 barobar uzaytirib qayta baholatish AI-baholovchining qaysi muammosini tekshiradi?",
+    "code": null,
+    "options": {
+      "A": "Takroriylik (beqarorlik)",
+      "B": "Rubrikadan chetlashish",
+      "C": "Uzunlikka moyillik",
+      "D": "Ism/jinsga noxolislik"
+    },
+    "correct_answer": "C",
+    "explanation": "Uzunroq javob – yuqoriroq baho muammosini tekshirish uchun.",
+    "source": {
+      "file": "Week8_Learning_Seminar_UZ-X2L5OC8fnJ6x (2).docx",
+      "topic": "8-hafta ish varag'i: Ishonchlilik testlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-HARD-0007",
+    "subject": "Artificial Intelligence",
+    "topic": "Ma'lumot tahlili",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "MU Hub'ga ko'p kirgan talabalar yuqoriroq ball oldi. Xulosa: \"kirishlar sonini oshirsak, ballar ham oshadi\". Bu xulosadagi asosiy xato nima?",
+    "code": null,
+    "options": {
+      "A": "Xulosa to'g'ri: korrelyatsiya sababiy bog'lanishni isbotlaydi",
+      "B": "Kirishlar umuman o'lchanmaydi, shuning uchun hech qanday xulosa chiqarib bo'lmaydi",
+      "C": "Xato faqat shundaki, bashoratli analitika qo'llanmagan",
+      "D": "Korrelyatsiya sabab emas – bog'liqlik sababiy bog'lanishni isbotlamaydi"
+    },
+    "correct_answer": "D",
+    "explanation": "Ma'ruzada \"korrelyatsiya sabab emas\" alohida mavzu sifatida ko'rsatilgan.",
+    "source": {
+      "file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+      "topic": "Talqin qilish va harakat"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-HARD-0008",
+    "subject": "Artificial Intelligence",
+    "topic": "Modellar",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "50 sahifali shartnomani tahlil qilib xavflarni topish uchun ma'ruzaga ko'ra qaysi model mos?",
+    "code": null,
+    "options": {
+      "A": "Katta model (Opus)",
+      "B": "Faqat tarjimon vositasi",
+      "C": "Rasm generatori",
+      "D": "Kichik model (Haiku)"
+    },
+    "correct_answer": "A",
+    "explanation": "Uzun kontekst, nozik mulohaza va xatoning qimmatga tushishi katta modelni talab qiladi.",
+    "source": {
+      "file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+      "topic": "Qaysi vazifaga qaysi model"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

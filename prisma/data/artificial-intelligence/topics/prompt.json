@@ -1,0 +1,72 @@
+{
+  "id": "t-artificial-intelligence-prompt",
+  "name": "Prompt",
+  "order": 3,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "AI-EASY-0003",
+        "text": "Samarali promptning 5 elementidan \"Rol\" nimani belgilaydi?",
+        "options": [
+          "AI qaysi modelda ishlashini",
+          "Javobning tilini va uzunligini faqat",
+          "Javobning uslubi va chuqurligini",
+          "Natijaning fayl formatini faqat"
+        ],
+        "correct": 2,
+        "explanation": "\"Sen tajribali buxgaltersan\" kabi rol javob uslubi va chuqurligini belgilaydi.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Prompt – 5 element",
+        "sourceFile": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "AI-MEDIUM-0007",
+        "text": "Fikrlash zanjirini (\"qadam-baqadam o'ylab ko'r\") so'rash qaysi vaziyatda keraksiz?",
+        "options": [
+          "Oddiy tarjima yoki matnni qayta yozishda",
+          "Sabab-oqibat tahlilida",
+          "Hisob-kitob va mantiqiy masalalarda",
+          "Bir nechta variantni taqqoslashda"
+        ],
+        "correct": 0,
+        "explanation": "Zanjir murakkab vazifalarda sifatni oshiradi; oddiy tarjima, qisqa fakt, ro'yxat tuzish, ohangni o'zgartirishda kerak emas.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Qadam-baqadam fikrlash",
+        "sourceFile": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "AI-MEDIUM-0009",
+        "text": "Prompt'da 1–2 ta misol (few-shot) berishning maqsadi nima?",
+        "options": [
+          "Modelga internetdan yangi ma'lumot qidirishni buyurish",
+          "Modelning kontekst oynasini kengaytirib, ko'proq token olish",
+          "Kutilgan uslub, uzunlik va tuzilmani so'zsiz tushuntirish",
+          "Javob tilini avtomatik ravishda inglizchaga o'zgartirish"
+        ],
+        "correct": 2,
+        "explanation": "1–2 misol yetadi; ko'p bo'lsa AI nusxa ko'chiradi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Prompt – misol va format",
+        "sourceFile": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

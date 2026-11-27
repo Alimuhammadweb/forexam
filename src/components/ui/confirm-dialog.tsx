@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 
-export function ConfirmDialog({ open, title, children, confirmLabel, cancelLabel = "Cancel", tone = "primary", onConfirm, onCancel }: {
+export function ConfirmDialog({ open, title, children, confirmLabel, cancelLabel = "Bekor qilish", tone = "primary", onConfirm, onCancel }: {
   open: boolean; title: string; children?: React.ReactNode; confirmLabel: string; cancelLabel?: string;
   tone?: "primary" | "danger"; onConfirm: () => void; onCancel: () => void;
 }) {
@@ -14,7 +14,7 @@ export function ConfirmDialog({ open, title, children, confirmLabel, cancelLabel
   }, [open, onCancel]);
   if (!open) return null;
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-4 backdrop-blur-sm sm:items-center" onClick={onCancel}>
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/65 p-4 backdrop-blur-sm sm:items-center" onClick={onCancel}>
       <div role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}
         className="animate-pop w-full max-w-md rounded-2xl border border-border bg-card p-6 shadow-lift">
         <h3 className="text-lg font-semibold">{title}</h3>

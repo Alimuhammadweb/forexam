@@ -1,0 +1,52 @@
+{
+  "id": "t-introduction-to-programming-lambda",
+  "name": "Lambda",
+  "order": 9,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "PROG-EASY-0010",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "15",
+          "x + y",
+          "35",
+          "8"
+        ],
+        "correct": 3,
+        "explanation": "lambda natijani avtomatik qaytaradi: 3 + 5 = 8.",
+        "code": "add = lambda x, y: x + y\nprint(add(3, 5))",
+        "sourceLevel": "easy",
+        "sourceTopic": "lambda",
+        "sourceFile": "Lambda Ifodalari.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0016",
+        "text": "Lambda ifodasining asosiy cheklovi nima?",
+        "options": [
+          "U faqat bitta argument qabul qiladi",
+          "U faqat sonlar bilan ishlaydi",
+          "U return so'zini majburiy talab qiladi",
+          "U bir nechta argument qabul qila oladi, lekin faqat bitta ifodadan iborat bo'ladi"
+        ],
+        "correct": 3,
+        "explanation": "Lambda – bir qatorli anonim funksiya; natijani avtomatik qaytaradi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "lambda",
+        "sourceFile": "Lambda Ifodalari.docx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

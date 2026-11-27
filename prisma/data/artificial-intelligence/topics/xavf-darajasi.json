@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-xavf-darajasi",
+  "name": "Xavf darajasi",
+  "order": 14,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "AI-MEDIUM-0005",
+        "text": "Quyidagi vazifalardan qaysi biri ma'ruzaga ko'ra \"past xavf\" toifasiga kiradi?",
+        "options": [
+          "Soliq hisobotini topshirish",
+          "Dori dozalarini aniqlash",
+          "Tarjima va qayta yozish",
+          "Shartnoma moddasini izohlash"
+        ],
+        "correct": 2,
+        "explanation": "Past xavf: tarjima, qayta yozish, uslub; yuqori: yuridik, moliyaviy, tibbiy ma'lumot va raqamlar.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Xavf darajasi",
+        "sourceFile": "Week3_Evaluation_UZ-s9BP7F.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

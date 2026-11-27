@@ -1,0 +1,52 @@
+{
+  "id": "t-history-turkiston-muxtoriyati",
+  "name": "Turkiston muxtoriyati",
+  "order": 2,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "HIST-EASY-0004",
+        "text": "1917-yil noyabrda Qo'qon shahrida qaysi davlat tuzilmasi e'lon qilindi?",
+        "options": [
+          "Buxoro Xalq Sovet Respublikasi",
+          "Turkiston ASSR",
+          "Xorazm Xalq Sovet Respublikasi",
+          "Turkiston Muxtoriyati"
+        ],
+        "correct": 3,
+        "explanation": "Qo'qondagi IV favqulodda qurultoy 28-noyabrda tashkil topayotgan davlatni \"Turkiston Muxtoriyati\" deb nomladi.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "1917-yil voqealari va Turkiston Muxtoriyati",
+        "sourceFile": "3-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": [
+      {
+        "id": "HIST-FINAL-0001",
+        "text": "Umumxalq qo'llab-quvvatlagan Turkiston Muxtoriyatining bolsheviklar tomonidan ag'darilishi nimani ko'rsatadi?",
+        "options": [
+          "Bolsheviklar muxtoriyatni Butunrossiya Ta'sis s'ezdigacha qo'llab-quvvatlagan",
+          "Sovet hokimiyati milliy o'zini o'zi boshqarish g'oyasini tan olmay, hokimiyatni faqat Sovetlar qo'lida saqlashga intilgan",
+          "Muxtoriyat hukumati ichki bo'linish tufayli o'z-o'zidan tugagan",
+          "Muxtoriyat hukumati Rossiya imperatori farmoni bilan tugatilgan"
+        ],
+        "correct": 1,
+        "explanation": "Ma'ruzada muxtoriyat bolsheviklar tomonidan ma'qullanmagani, Turkiston XKS harbiy harakatlar boshlagani va hukumat 1918-yil fevralda ag'darilgani aytilgan.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Turkiston Muxtoriyati",
+        "sourceFile": "3-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-history-final"
+      }
+    ]
+  }
+}

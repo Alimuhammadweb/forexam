@@ -1,0 +1,73 @@
+{
+  "id": "t-history-rossiya-istilosi",
+  "name": "Rossiya istilosi",
+  "order": 11,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "HIST-MEDIUM-0006",
+        "text": "1873-yil 12-avgustda Gandimiyon qishlog'ida imzolangan shartnoma bilan qaysi davlat Rossiyaning vassaliga aylantirildi?",
+        "options": [
+          "Buxoro amirligi",
+          "Qo'qon xonligi",
+          "Xiva xonligi",
+          "Xorazm Xalq Sovet Respublikasi"
+        ],
+        "correct": 2,
+        "explanation": "Kaufman va Xiva xoni Muhammad Rahimxon o'rtasidagi shartnoma Xiva xonligini Rossiya vassaliga aylantirdi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Turkistonning Rossiya tomonidan bosib olinishi",
+        "sourceFile": "3-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "HIST-MEDIUM-0007",
+        "text": "Zirabuloq jangidan keyin 1868-yil 22-iyunda tuzilgan sulhga ko'ra Buxoro amirligi qanday maqomga ega bo'ldi?",
+        "options": [
+          "Rossiya gubernatorligi",
+          "Turkiston general-gubernatorligining viloyati",
+          "To'liq mustaqil davlat",
+          "Qaram davlat – protektorat"
+        ],
+        "correct": 3,
+        "explanation": "Kaufman va amir Muzaffar o'rtasidagi sulhga ko'ra Buxoro amirligi qaram davlat – protektoratga aylantirildi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Turkistonning Rossiya tomonidan bosib olinishi",
+        "sourceFile": "3-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": [
+      {
+        "id": "HIST-EXPERT-0001",
+        "text": "Quyidagi juftliklardan qaysi biri noto'g'ri moslashtirilgan?",
+        "options": [
+          "Zirabuloq jangi – Buxoro amirligi qo'shinlarining mag'lubiyati",
+          "Raim qal'asi – 1847-yilda egallanib, o'rnida Orol harbiy qal'asi qurilgan",
+          "Gandimiyon shartnomasi – Xiva xonligining Rossiya vassaliga aylanishi",
+          "Po'latxon qo'zg'oloni – Toshkentning 1865-yilda bosib olinishi"
+        ],
+        "correct": 3,
+        "explanation": "Po'latxon qo'zg'oloni 1873–1876-yillarda Qo'qon xonligida bo'lgan; u Toshkentning bosib olinishi (1865) bilan bog'liq emas.",
+        "code": null,
+        "sourceLevel": "expert",
+        "sourceTopic": "Rossiya istilosi",
+        "sourceFile": "3-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null,
+        "discrepancyNote": "Toshkentning bosib olinish sanasi manbalarda farq qiladi (hujumning boshlanishi 15-iyun; shahar taslim bo'lishi 17-iyun yoki 29-iyun yangi sana bilan). Shuning uchun bu bankda aniq kun so'ralmaydi."
+      }
+    ]
+  }
+}

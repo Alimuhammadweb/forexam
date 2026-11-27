@@ -1,0 +1,278 @@
+[
+  {
+    "id": "PROG-FINAL-0001",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Word frequency",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "text = \"red blue red green blue red\"\nfreq = {}\nfor w in text.split():\n    freq[w] = freq.get(w, 0) + 1\nbest = \"\"\nfor w in freq:\n    if best == \"\" or freq[w] > freq[best]:\n        best = w\nprint(freq)\nprint(best, freq[best])",
+    "options": {
+      "A": "{'red': 3, 'blue': 2, 'green': 1}\nred 3",
+      "B": "{'red': 1, 'blue': 1, 'green': 1}\nred 1",
+      "C": "{'red': 3, 'blue': 2, 'green': 1}\nblue 2",
+      "D": "{'red': 3, 'blue': 2, 'green': 1}\nred 2"
+    },
+    "correct_answer": "A",
+    "explanation": "get(w, 0) bilan sanash; eng ko'p uchragan: red (3).",
+    "source": {
+      "file": "_Dictionary (lug‘at) nima_ UZB.docx",
+      "topic": "dict"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0002",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Parse + filter + average",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "data = \"Ali-90,Sara-85,John-78\"\ngrades = {}\nfor item in data.split(\",\"):\n    name, score = item.split(\"-\")\n    grades[name] = int(score)\ngood = [n for n, s in grades.items() if s >= 80]\navg = sum(grades.values()) / len(grades)\nprint(good)\nprint(round(avg, 1))",
+    "options": {
+      "A": "['John']\n84.3",
+      "B": "['Ali', 'Sara']\n84.3",
+      "C": "['Ali', 'Sara']\n84",
+      "D": "['Ali', 'Sara', 'John']\n84.3"
+    },
+    "correct_answer": "B",
+    "explanation": "(90+85+78)/3 = 84.33 → round(...,1) = 84.3; 80 va undan yuqori: Ali, Sara.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "dict"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0003",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Functions: *args/**kwargs",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def summary(*nums, **opts):\n    total = sum(nums)\n    if opts.get(\"double\"):\n        total *= 2\n    return total\nprint(summary(1, 2, 3), summary(1, 2, 3, double=True))",
+    "options": {
+      "A": "6 6",
+      "B": "6 18",
+      "C": "6 12",
+      "D": "12 12"
+    },
+    "correct_answer": "C",
+    "explanation": "opts.get('double') True bo'lsa yig'indi 2 ga ko'paytiriladi.",
+    "source": {
+      "file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+      "topic": "kwargs"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0004",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Set of lengths",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "words = [\"hi\", \"python\", \"cat\", \"hi\"]\nprint(sorted(set(len(w) for w in words)))",
+    "options": {
+      "A": "[2, 6]",
+      "B": "[2, 3, 6, 2]",
+      "C": "[2, 6, 3, 2]",
+      "D": "[2, 3, 6]"
+    },
+    "correct_answer": "D",
+    "explanation": "Uzunliklar: 2, 6, 3, 2 → unikal: {2,3,6}.",
+    "source": {
+      "file": "To‘plamlar (Sets) - Lesson 11.docx",
+      "topic": "set"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0005",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Exceptions in loop",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "values = [\"10\", \"x\", \"5\", \"0\"]\ntotal = 0\nfor v in values:\n    try:\n        total += 100 // int(v)\n    except ValueError:\n        print(\"skip\", v)\n    except ZeroDivisionError:\n        print(\"zero\")\nprint(total)",
+    "options": {
+      "A": "skip x\nzero\n30",
+      "B": "skip x\nzero\n10",
+      "C": "skip x\nzero\n40",
+      "D": "zero\nskip x\n30"
+    },
+    "correct_answer": "A",
+    "explanation": "100//10 = 10, 100//5 = 20 → 30; 'x' ValueError, '0' ZeroDivisionError.",
+    "source": {
+      "file": "Exception Handling Full.docx",
+      "topic": "ZeroDivisionError"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0006",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Nested loop pattern",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "for i in range(1, 4):\n    line = \"\"\n    for j in range(i):\n        line += str(j + 1)\n    print(line)",
+    "options": {
+      "A": "1\n12\n123\n1234",
+      "B": "1\n12\n123",
+      "C": "1\n22\n333",
+      "D": "0\n01\n012"
+    },
+    "correct_answer": "B",
+    "explanation": "Har qatorda 1 dan i gacha raqamlar.",
+    "source": {
+      "file": "Nested loop nima_ UZB.docx",
+      "topic": "nested"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0007",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "2D grid",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "grid = [[3, 1, 4], [1, 5, 9]]\ntotal = 0\nfor r in range(len(grid)):\n    for c in range(len(grid[0])):\n        total += grid[r][c]\nprint(total)",
+    "options": {
+      "A": "9",
+      "B": "32",
+      "C": "23",
+      "D": "14"
+    },
+    "correct_answer": "C",
+    "explanation": "3+1+4+1+5+9 = 23.",
+    "source": {
+      "file": "Nested loop nima_ UZB.docx",
+      "topic": "grid"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0008",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Dict comprehension",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def classify(grades, limit=80):\n    return {n: (\"OK\" if s >= limit else \"LOW\") for n, s in grades.items()}\ng = {\"Ali\": 90, \"Bob\": 60}\nprint(classify(g))\nprint(classify(g, 95))",
+    "options": {
+      "A": "{'Ali': 'LOW', 'Bob': 'LOW'}\n{'Ali': 'OK', 'Bob': 'LOW'}",
+      "B": "{'Ali': 'OK', 'Bob': 'LOW'}\n{'Ali': 'OK', 'Bob': 'LOW'}",
+      "C": "{'Ali': 'OK', 'Bob': 'LOW'}\n{'Ali': 'OK', 'Bob': 'OK'}",
+      "D": "{'Ali': 'OK', 'Bob': 'LOW'}\n{'Ali': 'LOW', 'Bob': 'LOW'}"
+    },
+    "correct_answer": "D",
+    "explanation": "Default limit=80; ikkinchi chaqiruvda limit=95 – hamma LOW.",
+    "source": {
+      "file": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+      "topic": "comprehension"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0009",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Debugging return indentation",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def even_sum(nums):\n    total = 0\n    for n in nums:\n        if n % 2 == 0:\n            total += n\n        return total\nprint(even_sum([2, 4, 6]))",
+    "options": {
+      "A": "2",
+      "B": "0",
+      "C": "12",
+      "D": "None"
+    },
+    "correct_answer": "A",
+    "explanation": "return sikl ichida (if bilan bir darajada) bo'lgani uchun birinchi iteratsiyada qaytadi: 2.",
+    "source": {
+      "file": "Examples_Returning_Values_from_Functions.docx",
+      "topic": "return"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0010",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Palindromes",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "words = [\"madam\", \"level\", \"python\", \"noon\"]\nprint([w for w in words if w == w[::-1]])",
+    "options": {
+      "A": "['madam', 'level', 'python', 'noon']",
+      "B": "['madam', 'level', 'noon']",
+      "C": "['python']",
+      "D": "['madam', 'noon']"
+    },
+    "correct_answer": "B",
+    "explanation": "w == w[::-1] palindromni tekshiradi.",
+    "source": {
+      "file": "Lambda Ifodalari.docx",
+      "topic": "palindrom"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0011",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "File I/O",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "f = open(\"t.txt\", \"w\")\nf.write(\"hello\\nworld\")\nf.close()\nf = open(\"t.txt\")\nprint(f.read().split(\"\\n\"))\nf.close()",
+    "options": {
+      "A": "['hello world']",
+      "B": "hello\nworld",
+      "C": "['hello', 'world']",
+      "D": "['hello', 'world', '']"
+    },
+    "correct_answer": "C",
+    "explanation": "'w' yozadi, o'qiganda split('\\n') ikki qatorni beradi.",
+    "source": {
+      "file": "Python’da Fayllar bilan Ishlash.docx",
+      "topic": "open("
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-FINAL-0012",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Imports",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "import math\nprint(math.sqrt(16), math.floor(3.7))",
+    "options": {
+      "A": "4.0 4",
+      "B": "4 3",
+      "C": "16.0 3",
+      "D": "4.0 3"
+    },
+    "correct_answer": "D",
+    "explanation": "sqrt float qaytaradi (4.0), floor(3.7) = 3.",
+    "source": {
+      "file": "Python_ning_O'rnatilgan_Kutubxonalari_import_Modullari_To'liq_Ro'yxati.docx",
+      "topic": "math"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  }
+]

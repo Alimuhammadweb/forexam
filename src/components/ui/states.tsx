@@ -14,8 +14,8 @@ export function EmptyState({ icon: Icon = Inbox, title, text, action, className 
   );
 }
 
-export function Spinner({ label = "Loading…" }: { label?: string }) {
-  return <div className="flex items-center justify-center gap-2 py-16 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />{label}</div>;
+export function Spinner({ label = "Yuklanmoqda…" }: { label?: string }) {
+  return <div role="status" className="flex items-center justify-center gap-2 py-16 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />{label}</div>;
 }
 
 export function ErrorNote({ message }: { message: string }) {
@@ -28,17 +28,17 @@ export function CatalogGate({ error, empty, children }: { error: string | null; 
     return (
       <Card className="mx-auto mt-8 max-w-xl p-8 text-center">
         <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-danger/10 text-danger"><Database className="h-6 w-6" /></div>
-        <h2 className="text-lg font-semibold">Can’t reach the question database</h2>
-        <p className="mt-1 text-sm text-muted-foreground">Check that PostgreSQL is running and <code className="rounded bg-muted px-1.5 py-0.5">DATABASE_URL</code> in <code className="rounded bg-muted px-1.5 py-0.5">.env</code> is correct, then run the migrations.</p>
-        <p className="mt-3 rounded-lg bg-muted px-3 py-2 text-left font-mono text-xs text-muted-foreground">{error.slice(0, 220)}</p>
+        <h2 className="text-lg font-semibold">Savollar bazasiga ulanib bo‘lmadi</h2>
+        <p className="mt-1 text-sm text-muted-foreground">PostgreSQL ishlayotganini va <code className="rounded bg-muted px-1.5 py-0.5">.env</code> faylidagi <code className="rounded bg-muted px-1.5 py-0.5">DATABASE_URL</code> to‘g‘riligini tekshiring, so‘ng migratsiyalarni qo‘llang.</p>
+        <p className="mt-3 break-words rounded-lg bg-muted px-3 py-2 text-left font-mono text-xs text-muted-foreground">{error.slice(0, 220)}</p>
       </Card>
     );
   }
   if (empty) {
     return (
       <Card className="mx-auto mt-8 max-w-xl p-8">
-        <EmptyState icon={Database} title="No questions yet" text="The database is connected but empty. Import the question bank, then refresh this page."
-          action={<code className="rounded-lg bg-muted px-3 py-2 text-sm">npm run db:seed</code>} />
+        <EmptyState icon={Database} title="Hozircha savollar yo‘q" text="Baza ulangan, lekin bo‘sh. Savollar bankini import qiling (README_IMPORT.md), so‘ng sahifani yangilang."
+          action={<code className="rounded-lg bg-muted px-3 py-2 text-sm">npm run db:seed -- --confirm-db=…</code>} />
       </Card>
     );
   }

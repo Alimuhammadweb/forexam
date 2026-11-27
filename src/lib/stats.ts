@@ -2,6 +2,23 @@ import { pct } from "@/lib/utils";
 import type { Attempt, ProgressData } from "@/lib/storage";
 import type { SubjectInfo } from "@/lib/types";
 
+/**
+ * Keeps only progress that belongs to subjects which exist in the current question bank, so that
+ * statistics are never inflated by data from questions that are no longer in the database.
+ * (The stored data itself is left untouched.)
+ */
+export function scopeToCatalog(p: ProgressData, subjects: SubjectInfo[]): ProgressData {
+  const known = new Set(subjects.map((s) => s.id));
+  const completed: ProgressData["completed"] = {};
+  for (const [id, c] of Object.entries(p.completed)) if (known.has(c.subjectId)) completed[id] = c;
+  return {
+    ...p,
+    attempts: p.attempts.filter((a) => known.has(a.subjectId)),
+    completed,
+    activeQuiz: p.activeQuiz && known.has(p.activeQuiz.subjectId) ? p.activeQuiz : null,
+  };
+}
+
 export interface Overall {
   answered: number; correct: number; incorrect: number; accuracy: number | null;
   studySeconds: number; completed: number; attempts: number;

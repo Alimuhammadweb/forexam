@@ -1,0 +1,51 @@
+{
+  "id": "t-business-communication-tanqidiy-fikrlash",
+  "name": "Tanqidiy fikrlash",
+  "order": 12,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "BIZ-HARD-0007",
+        "text": "Tanqidiy fikrlash bosqichlarida \"Tahlil va taqqoslash\" bosqichidan keyin qaysi bosqich keladi?",
+        "options": [
+          "Ma'lumot to'plash",
+          "Xulosa chiqarish",
+          "Muammoni aniqlash",
+          "Natijani baholash"
+        ],
+        "correct": 1,
+        "explanation": "Bosqichlar: 1) muammoni aniqlash; 2) ma'lumot to'plash; 3) tahlil va taqqoslash; 4) xulosa chiqarish; 5) natijani baholash.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Tanqidiy fikrlash bosqichlari",
+        "sourceFile": "4-maruza_tanqidiy_fikrlash.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-FINAL-0005",
+        "text": "\"Talabalar darsda telefon ishlatishlari kerakmi?\" masalasida ma'ruzada tanqidiy fikrlash natijasi qanday xulosa bilan yakunlangan?",
+        "options": [
+          "Telefonlarni darsda mutlaqo taqiqlash",
+          "Muvozanatli yondashuv: telefonlarga faqat dars bilan bog'liq maqsadlardagina ruxsat berish",
+          "Masala dalillar bilan hal qilinmaydi",
+          "Telefonlarni har qanday maqsadda ruxsat etish"
+        ],
+        "correct": 1,
+        "explanation": "Dalillar tarafdorlari: axborot topish, interaktivlik; qarshilar: chalg'ish, diqqat pasayishi → muvozanatli yondashuv.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Tanqidiy fikrlash amaliyoti",
+        "sourceFile": "4-maruza_tanqidiy_fikrlash.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-business-communication-final"
+      }
+    ]
+  }
+}

@@ -60,6 +60,17 @@ model Question {
   subjectId   String
   topicId     String
   examId      String?
+
+  // Optional source metadata (added by migration 20261127000000_add_question_source_metadata)
+  code               String?
+  sourceLevel        String?
+  sourceTopic        String?
+  sourceFile         String?
+  verificationStatus String?
+  discrepancyNote    String?
+  supplementary      Boolean @default(false)
+  language           String  @default("uz")
+
   subject     Subject        @relation(fields: [subjectId], references: [id])
   topic       Topic          @relation(fields: [topicId], references: [id])
   exam        Exam?          @relation(fields: [examId], references: [id])

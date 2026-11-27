@@ -9,6 +9,6 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ topics: await getTopics(subjectId) });
   } catch (e) {
     console.error(e);
-    return NextResponse.json({ error: "Failed to load topics" }, { status: 500 });
+    return NextResponse.json({ error: "Mavzularni yuklab bo‘lmadi" }, { status: 500 });
   }
 }

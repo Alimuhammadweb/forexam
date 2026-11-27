@@ -1,0 +1,255 @@
+[
+  {
+    "id": "AI-MEDIUM-0001",
+    "subject": "Artificial Intelligence",
+    "topic": "Hallucination turlari",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "AI mavjud bo'lmagan kitob nomi va muallifini keltirdi. Bu hallucination ning qaysi turi?",
+    "code": null,
+    "options": {
+      "A": "Eskirgan ma'lumot",
+      "B": "Noto'g'ri hisob",
+      "C": "Uydirma manba",
+      "D": "Kontekstni noto'g'ri tushunish"
+    },
+    "correct_answer": "C",
+    "explanation": "Uydirma manba: mavjud bo'lmagan kitob, maqola, qonun, sud ishi yoki haqiqiy muallifga soxta asar.",
+    "source": {
+      "file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+      "topic": "Hallucination'ning 6 turi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0002",
+    "subject": "Artificial Intelligence",
+    "topic": "Modellar",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "1000 ta mijoz sharhini \"ijobiy/salbiy\" deb belgilash uchun ma'ruzaga ko'ra qaysi model mos?",
+    "code": null,
+    "options": {
+      "A": "Agent (Cowork) – chunki vazifa bir necha soat davom etadi",
+      "B": "Katta model (Opus) – chuqur mulohaza va uzun kontekst uchun",
+      "C": "O'rta model (Sonnet) – chunki bu bir martalik, muhim strategik qaror",
+      "D": "Kichik model (Haiku) – oddiy, takroriy, ko'p hajm"
+    },
+    "correct_answer": "D",
+    "explanation": "Oddiy va ko'p hajmli ish uchun tezlik va narx muhim.",
+    "source": {
+      "file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+      "topic": "Qaysi vazifaga qaysi model"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0003",
+    "subject": "Artificial Intelligence",
+    "topic": "Kontekst",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Suhbat 40-xabarga yetib, AI oldingi shartlarni unutib qo'ydi. Ma'ruzada nima tavsiya etilgan?",
+    "code": null,
+    "options": {
+      "A": "Xulosa chiqarib, yangi chatga o'tish va doimiy shartlarni Project ko'rsatmasiga yozish",
+      "B": "Modelni avtomatik ravishda eng kichigiga almashtirib, suhbatni to'xtatmay davom ettirish",
+      "C": "Katta faylni suhbat o'rtasida yuklab, modelga yana bir bor eslatish",
+      "D": "Xuddi shu chatni davom ettirib, shartlarni har xabarda qayta-qayta takrorlash"
+    },
+    "correct_answer": "A",
+    "explanation": "Uzun ish: har 10–15 xabarda xulosa; vazifa o'zgarsa yangi chat; doimiy shartlar – Project ko'rsatmasida.",
+    "source": {
+      "file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+      "topic": "Uzun suhbat muammosi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0004",
+    "subject": "Artificial Intelligence",
+    "topic": "Tekshirish usullari",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "AI bergan maqola havolasini Google Scholar'da topib, sahifasini ochib ko'rish tekshirishning qaysi usuliga misol?",
+    "code": null,
+    "options": {
+      "A": "Shubhani so'rash",
+      "B": "Manbani ochish",
+      "C": "Ikkinchi manba bilan solishtirish",
+      "D": "Qayta hisoblash"
+    },
+    "correct_answer": "B",
+    "explanation": "Topilmasa – yo'q deb hisoblash kerak.",
+    "source": {
+      "file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+      "topic": "Tekshirishning 5 usuli"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0005",
+    "subject": "Artificial Intelligence",
+    "topic": "Xavf darajasi",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi vazifalardan qaysi biri ma'ruzaga ko'ra \"past xavf\" toifasiga kiradi?",
+    "code": null,
+    "options": {
+      "A": "Soliq hisobotini topshirish",
+      "B": "Dori dozalarini aniqlash",
+      "C": "Tarjima va qayta yozish",
+      "D": "Shartnoma moddasini izohlash"
+    },
+    "correct_answer": "C",
+    "explanation": "Past xavf: tarjima, qayta yozish, uslub; yuqori: yuridik, moliyaviy, tibbiy ma'lumot va raqamlar.",
+    "source": {
+      "file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+      "topic": "Xavf darajasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0006",
+    "subject": "Artificial Intelligence",
+    "topic": "Maxfiylik",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Kompaniya shartnomalari, moliyaviy natijalar, kod va parollar qaysi toifaga kiradi va odatda AI'ga berilishi mumkinmi?",
+    "code": null,
+    "options": {
+      "A": "Shaxsiy – egasining roziligi bilan har qanday ochiq vositaga berish mumkin",
+      "B": "Ochiq – hamisha AI'ga berish mumkin, chunki bu kompaniya ma'lumoti",
+      "C": "Ichki – tashkilot ruxsatisiz ham, anonimlashtirmasdan ham berish mumkin",
+      "D": "Maxfiy – odatda yo'q; faqat korporativ hisobda va siyosat ruxsat bersa"
+    },
+    "correct_answer": "D",
+    "explanation": "Maxfiy ma'lumotni odatda AI'ga berish mumkin emas.",
+    "source": {
+      "file": "Week6_Responsible_UZ-5w_Px-.pptx",
+      "topic": "Ma'lumotlar toifalari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0007",
+    "subject": "Artificial Intelligence",
+    "topic": "Prompt",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Fikrlash zanjirini (\"qadam-baqadam o'ylab ko'r\") so'rash qaysi vaziyatda keraksiz?",
+    "code": null,
+    "options": {
+      "A": "Oddiy tarjima yoki matnni qayta yozishda",
+      "B": "Sabab-oqibat tahlilida",
+      "C": "Hisob-kitob va mantiqiy masalalarda",
+      "D": "Bir nechta variantni taqqoslashda"
+    },
+    "correct_answer": "A",
+    "explanation": "Zanjir murakkab vazifalarda sifatni oshiradi; oddiy tarjima, qisqa fakt, ro'yxat tuzish, ohangni o'zgartirishda kerak emas.",
+    "source": {
+      "file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+      "topic": "Qadam-baqadam fikrlash"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0008",
+    "subject": "Artificial Intelligence",
+    "topic": "Ish jarayoni",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Haftalik hisobotni formatlash va qoralama yozish kabi takroriy, past xavfli qadamlar kimga topshiriladi?",
+    "code": null,
+    "options": {
+      "A": "Hech kimga – takroriy ishlar avtomatlashtirilmaydi",
+      "B": "AI'ga to'liq (odam yakuniy natijani tekshiradi)",
+      "C": "Faqat odamga – chunki har qanday qoralama inson qo'lida yozilishi shart",
+      "D": "AI taklif qiladi, odam tasdiqlaydi – chunki bu qadamlar yuqori xavfli"
+    },
+    "correct_answer": "B",
+    "explanation": "AI'ga to'liq: takroriy + past xavf (formatlash, tarjima, qoralama, xulosa).",
+    "source": {
+      "file": "Week5_Workflows_UZ-Y8ztad.pptx",
+      "topic": "Qaysi qadam AI'ga, qaysi odamga"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0009",
+    "subject": "Artificial Intelligence",
+    "topic": "Prompt",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Prompt'da 1–2 ta misol (few-shot) berishning maqsadi nima?",
+    "code": null,
+    "options": {
+      "A": "Modelga internetdan yangi ma'lumot qidirishni buyurish",
+      "B": "Modelning kontekst oynasini kengaytirib, ko'proq token olish",
+      "C": "Kutilgan uslub, uzunlik va tuzilmani so'zsiz tushuntirish",
+      "D": "Javob tilini avtomatik ravishda inglizchaga o'zgartirish"
+    },
+    "correct_answer": "C",
+    "explanation": "1–2 misol yetadi; ko'p bo'lsa AI nusxa ko'chiradi.",
+    "source": {
+      "file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+      "topic": "Prompt – misol va format"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0010",
+    "subject": "Artificial Intelligence",
+    "topic": "Baholash",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Summativ baholashda AI xatosi nima uchun ayniqsa xavfli?",
+    "code": null,
+    "options": {
+      "A": "Summativ baholash baribir hech narsaga ta'sir qilmaydi",
+      "B": "Summativ baholash tez-tez qayta o'tkaziladi",
+      "C": "Xato arzon – talaba qayta qiladi",
+      "D": "Xato qimmatga tushadi – talaba taqdiriga ta'sir qiladi"
+    },
+    "correct_answer": "D",
+    "explanation": "Formativda xato arzon, summativda (imtihon, yakuniy ish, sertifikat) qimmat.",
+    "source": {
+      "file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+      "topic": "Formativ va summativ baholash"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-MEDIUM-0011",
+    "subject": "Artificial Intelligence",
+    "topic": "AI ta'limda",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Sokratik repetitor rejimida AI nima qiladi?",
+    "code": null,
+    "options": {
+      "A": "Javobni bermaydi, yetakchi savollar beradi va talabaning qadamlarini tekshiradi",
+      "B": "Mavzuni to'liq tushuntirib, so'ngra talabadan uni qaytarishni so'raydi",
+      "C": "Talaba xato qilsa, to'g'ri javobni darhol yozib beradi",
+      "D": "Talaba o'rniga topshiriqni bajarib, faqat natijani ko'rsatadi"
+    },
+    "correct_answer": "A",
+    "explanation": "\"Javobni berma; yetakchi savollar ber; har qadamimni tekshir.\"",
+    "source": {
+      "file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+      "topic": "Intellektual repetitor"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

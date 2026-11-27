@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-generativ-ai",
+  "name": "Generativ AI",
+  "order": 1,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "AI-EASY-0001",
+        "text": "Generativ AI nimasi bilan \"o'rganadigan\" (masalan, spam filtri) AI dan farq qiladi?",
+        "options": [
+          "U yangi matn, kod yoki rasm yaratadi",
+          "U internetga ulanmasdan ishlay olmaydi",
+          "U faqat yuz tanish bilan shug'ullanadi",
+          "U faqat qoidalar asosida bir xil javob qaytaradi"
+        ],
+        "correct": 0,
+        "explanation": "O'rganadigan AI javob beradi, lekin yangi narsa yaratmaydi; generativ AI esa yangi matn, kod, rasm yaratadi.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Oddiy dastur, o'rganadigan AI va generativ AI",
+        "sourceFile": "Week1_Introduction_UZ-gQpNlz.vnd.openxmlformats-officedocument.presentationml.presentation",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": []
+  }
+}

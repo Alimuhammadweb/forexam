@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-parse-filter-average",
+  "name": "Parse + filter + average",
+  "order": 48,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0002",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "['John']\n84.3",
+          "['Ali', 'Sara']\n84.3",
+          "['Ali', 'Sara']\n84",
+          "['Ali', 'Sara', 'John']\n84.3"
+        ],
+        "correct": 1,
+        "explanation": "(90+85+78)/3 = 84.33 → round(...,1) = 84.3; 80 va undan yuqori: Ali, Sara.",
+        "code": "data = \"Ali-90,Sara-85,John-78\"\ngrades = {}\nfor item in data.split(\",\"):\n    name, score = item.split(\"-\")\n    grades[name] = int(score)\ngood = [n for n, s in grades.items() if s >= 80]\navg = sum(grades.values()) / len(grades)\nprint(good)\nprint(round(avg, 1))",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "dict",
+        "sourceFile": "Intro to Pro Final Exam Examples.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

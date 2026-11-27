@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-exception-order",
+  "name": "Exception order",
+  "order": 40,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-EXPERT-0008",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "to\nname",
+          "name",
+          "to\nindex",
+          "index"
+        ],
+        "correct": 1,
+        "explanation": "print argumentlari avval hisoblanadi; a_ist mavjud emas → NameError, hech narsa chop etilmay 'name' chiqadi.",
+        "code": "a_list = ['welcome', 'to', 'datagy']\ntry:\n    print(a_list[1], a_ist[1])\nexcept IndexError:\n    print(\"index\")\nexcept NameError:\n    print(\"name\")",
+        "sourceLevel": "expert",
+        "sourceTopic": "NameError",
+        "sourceFile": "Exception Handling Full.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

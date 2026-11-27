@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-any-all",
+  "name": "any / all",
+  "order": 45,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-EXPERT-0013",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "True True",
+          "True False",
+          "False True",
+          "False False"
+        ],
+        "correct": 2,
+        "explanation": "any(bo'sh) = False; all(bo'sh) = True.",
+        "code": "print(any([]), all([]))",
+        "sourceLevel": "expert",
+        "sourceTopic": "any/all",
+        "sourceFile": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-nested-while",
+  "name": "Nested while",
+  "order": 21,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0001",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "1 1\n2 1\n2 2\n3 1\n3 2\n3 3",
+          "1 1\n2 1\n2 2\n3 1\n3 2\n3 3\n4 1",
+          "1 1\n2 1\n3 1",
+          "1 1\n1 2\n1 3\n2 1\n2 2\n3 1"
+        ],
+        "correct": 0,
+        "explanation": "Ichki sikl i marta ishlaydi: 1+2+3 = 6 qator.",
+        "code": "i = 1\nwhile i <= 3:\n    j = 1\n    while j <= i:\n        print(i, j)\n        j += 1\n    i += 1",
+        "sourceLevel": "hard",
+        "sourceTopic": "while",
+        "sourceFile": "Intro to Pro Final Exam Examples.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

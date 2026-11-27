@@ -1,0 +1,31 @@
+{
+  "id": "t-history-tarix-fanining-asoslari",
+  "name": "Tarix fanining asoslari",
+  "order": 6,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "HIST-EASY-0009",
+        "text": "\"Tarixiy xotirasiz kelajak yo'q\" asarining muallifi kim?",
+        "options": [
+          "I. A. Karimov",
+          "A. Sobirov",
+          "N. Jo'raev",
+          "Sh. M. Mirziyoyev"
+        ],
+        "correct": 0,
+        "explanation": "Adabiyotlar ro'yxatida: Karimov I.A. Tarixiy xotirasiz kelajak yo'q. –T.: \"Sharq\", 1998.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Adabiyotlar ro'yxati",
+        "sourceFile": "1 mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": []
+  }
+}

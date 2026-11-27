@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-lambda-ternary",
+  "name": "Lambda ternary",
+  "order": 27,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0009",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "['even', 'odd', 'even', 'odd']",
+          "['odd', 'even', 'odd', 'even']",
+          "['even', 'even', 'odd', 'odd']",
+          "['even', 'odd', 'even']"
+        ],
+        "correct": 0,
+        "explanation": "range(4): 0,1,2,3 → even, odd, even, odd.",
+        "code": "f = lambda a: \"even\" if a % 2 == 0 else \"odd\"\nprint([f(i) for i in range(4)])",
+        "sourceLevel": "hard",
+        "sourceTopic": "lambda",
+        "sourceFile": "Lambda Ifodalari.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

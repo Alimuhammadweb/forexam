@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-token-va-kontekst",
+  "name": "Token va kontekst",
+  "order": 6,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "AI-EASY-0006",
+        "text": "Token nima?",
+        "options": [
+          "Modelning bir so'rovda qaytara oladigan javoblari soni (tarif chegarasi)",
+          "So'zning bo'lagi (model matnni shunday bo'laklab \"ko'radi\")",
+          "Foydalanuvchi hisobini tasdiqlash uchun beriladigan kirish kaliti",
+          "Model o'rgatilgan matnlar to'plamining umumiy hajmi (so'zlar soni)"
+        ],
+        "correct": 1,
+        "explanation": "Token ≈ so'zning bo'lagi; kontekst oynasi esa model bir vaqtda ushlab turadigan matn hajmidir.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Token va kontekst oynasi",
+        "sourceFile": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": []
+  }
+}

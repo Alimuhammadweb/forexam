@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-prompt-zanjiri",
+  "name": "Prompt zanjiri",
+  "order": 22,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "AI-EXPERT-0002",
+        "text": "Quyidagi prompt zanjiri bosqichlarini to'g'ri tartibda joylashtiring:",
+        "options": [
+          "Tahlil → Yig'ish → Format → Qoralama → Tekshirish",
+          "Yig'ish → Qoralama → Format → Tahlil → Tekshirish",
+          "Yig'ish → Tahlil → Qoralama → Tekshirish → Format",
+          "Qoralama → Yig'ish → Tahlil → Format → Tekshirish"
+        ],
+        "correct": 2,
+        "explanation": "Har qadamning chiqishi keyingi qadamning kirishi bo'ladi.",
+        "code": null,
+        "sourceLevel": "expert",
+        "sourceTopic": "Prompt zanjiri",
+        "sourceFile": "Week5_Workflows_UZ-Y8ztad.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

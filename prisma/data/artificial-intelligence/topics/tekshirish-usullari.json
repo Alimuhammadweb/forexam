@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-tekshirish-usullari",
+  "name": "Tekshirish usullari",
+  "order": 13,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "AI-MEDIUM-0004",
+        "text": "AI bergan maqola havolasini Google Scholar'da topib, sahifasini ochib ko'rish tekshirishning qaysi usuliga misol?",
+        "options": [
+          "Shubhani so'rash",
+          "Manbani ochish",
+          "Ikkinchi manba bilan solishtirish",
+          "Qayta hisoblash"
+        ],
+        "correct": 1,
+        "explanation": "Topilmasa – yo'q deb hisoblash kerak.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Tekshirishning 5 usuli",
+        "sourceFile": "Week3_Evaluation_UZ-s9BP7F.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

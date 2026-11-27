@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-palindromes",
+  "name": "Palindromes",
+  "order": 56,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0010",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "['madam', 'level', 'python', 'noon']",
+          "['madam', 'level', 'noon']",
+          "['python']",
+          "['madam', 'noon']"
+        ],
+        "correct": 1,
+        "explanation": "w == w[::-1] palindromni tekshiradi.",
+        "code": "words = [\"madam\", \"level\", \"python\", \"noon\"]\nprint([w for w in words if w == w[::-1]])",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "palindrom",
+        "sourceFile": "Lambda Ifodalari.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

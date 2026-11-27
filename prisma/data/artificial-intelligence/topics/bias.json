@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-bias",
+  "name": "Bias",
+  "order": 20,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "AI-HARD-0005",
+        "text": "Ishga qabul qilish uchun yaratilgan AI vositasi ayol nomzodlarni tizimli ravishda past baholadi. Ma'ruzaga ko'ra asosiy sabab nima?",
+        "options": [
+          "Modelning juda kichik bo'lgani va kontekst oynasining yetarli emasligi",
+          "Modelni o'rgatishda ishlatilgan tarixiy ma'lumotlardagi noxolislik",
+          "Nomzodlar promptni noto'g'ri yozgani tufayli model chalkashgani",
+          "Modelning yangi voqealarni qidiruvsiz bilmagani (eskirgan ma'lumot)"
+        ],
+        "correct": 1,
+        "explanation": "2018-yildagi voqea: tarixiy ma'lumot shunday bo'lgani uchun AI noxolis xulosa chiqargan.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Bias: uchta real voqea",
+        "sourceFile": "Week6_Responsible_UZ-5w_Px-.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

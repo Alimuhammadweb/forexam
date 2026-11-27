@@ -1,0 +1,140 @@
+[
+  {
+    "id": "HIST-FINAL-0001",
+    "subject": "History",
+    "topic": "Turkiston muxtoriyati",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Umumxalq qo'llab-quvvatlagan Turkiston Muxtoriyatining bolsheviklar tomonidan ag'darilishi nimani ko'rsatadi?",
+    "code": null,
+    "options": {
+      "A": "Bolsheviklar muxtoriyatni Butunrossiya Ta'sis s'ezdigacha qo'llab-quvvatlagan",
+      "B": "Sovet hokimiyati milliy o'zini o'zi boshqarish g'oyasini tan olmay, hokimiyatni faqat Sovetlar qo'lida saqlashga intilgan",
+      "C": "Muxtoriyat hukumati ichki bo'linish tufayli o'z-o'zidan tugagan",
+      "D": "Muxtoriyat hukumati Rossiya imperatori farmoni bilan tugatilgan"
+    },
+    "correct_answer": "B",
+    "explanation": "Ma'ruzada muxtoriyat bolsheviklar tomonidan ma'qullanmagani, Turkiston XKS harbiy harakatlar boshlagani va hukumat 1918-yil fevralda ag'darilgani aytilgan.",
+    "source": {
+      "file": "3-mavzu tarix.pptx",
+      "topic": "Turkiston Muxtoriyati"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-FINAL-0002",
+    "subject": "History",
+    "topic": "Milliy-hududiy chegaralanish",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "1924-yildagi milliy-hududiy chegaralanishga ma'ruzada qanday baho berilgan?",
+    "code": null,
+    "options": {
+      "A": "U Turkiston xalqlarining o'z taqdirini o'zi belgilash huquqining to'liq ro'yobga chiqishi bo'lgan",
+      "B": "U Buxoro va Xorazm xalq respublikalarini mustahkamlagan",
+      "C": "U mustamlakachilikning \"Bo'lib tashla hukmronlik qil\" qoidasiga asosan o'tkazilgan",
+      "D": "U Turkiston ASSRni mustaqil davlatga aylantirgan"
+    },
+    "correct_answer": "C",
+    "explanation": "1924-yilda Turkiston ASSR, Buxoro va Xorazm respublikalari tugatilib, o'rnida O'zbekiston SSR va boshqa tuzilmalar tashkil etilgan.",
+    "source": {
+      "file": "3-mavzu tarix.pptx",
+      "topic": "1924-yil chegaralanish"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-FINAL-0003",
+    "subject": "History",
+    "topic": "Mustaqillik",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "GKChP voqealari davrida O'zbekiston pozitsiyasi mustaqillikka erishishda qanday rol o'ynagani ma'ruzada qanday izohlanadi?",
+    "code": null,
+    "options": {
+      "A": "O'zbekiston bu voqealarda betaraf qolib, qaror qabul qilmagan",
+      "B": "O'zbekiston rahbariyati GKChP qarorlarini so'zsiz qo'llab-quvvatlagan",
+      "C": "Respublika SSSR tarkibida qolish haqida referendum e'lon qilgan",
+      "D": "Respublika rahbariyati Markazning qonunga xilof ko'rsatmalarini bajarish mumkin emasligini e'lon qilib, mustaqillik yo'li o'zgarmasligi haqida Bayonot qabul qilgan"
+    },
+    "correct_answer": "D",
+    "explanation": "19-avgust kuni Prezident Karimov qat'iy pozitsiyani bildirdi; 20-avgustdagi qo'shma majlisda Bayonot qabul qilindi.",
+    "source": {
+      "file": "4-мавзу ппти миллат умиди универ.ppt",
+      "topic": "1991-yil avgust voqealari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-FINAL-0004",
+    "subject": "History",
+    "topic": "Iqtisodiy islohotlar",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Karimov \"o'zbek modeli\"ni asoslashda sovet davridan meros qolgan \"boqimandalik kayfiyati\"ni qaysi omil sifatida ko'rsatgan?",
+    "code": null,
+    "options": {
+      "A": "Bozor munosabatlariga o'tishda hisobga olinishi lozim bo'lgan ijtimoiy ong va ijtimoiy psixologiya omili",
+      "B": "Geografik-siyosiy joylashuv omili",
+      "C": "Aholining mehnat resurslari yetishmasligi omili",
+      "D": "Diniy munosabatni o'zgartirish omili"
+    },
+    "correct_answer": "A",
+    "explanation": "To'rtinchi xususiyat: shoʻrolar davrida shakllangan boqimandalik kayfiyati – ijtimoiy ong va psixologiyani hisobga olish zarurligi.",
+    "source": {
+      "file": "5-mavzu ppt millat umidi.pptx",
+      "topic": "O'zbekiston taraqqiyot yo'lining o'ziga xos xususiyatlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-FINAL-0005",
+    "subject": "History",
+    "topic": "Siyosiy islohotlar",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Sh. Mirziyoyev g'alaba qozongan prezidentlik saylovlarini ovoz foizi bo'yicha kamayish tartibida (eng yuqoridan eng pastigacha) joylashtiring:",
+    "code": null,
+    "options": {
+      "A": "2023 (87,05%) → 2016 (88,61%) → 2021 (80,12%)",
+      "B": "2016 (88,61%) → 2023 (87,05%) → 2021 (80,12%)",
+      "C": "2016 (88,61%) → 2021 (80,12%) → 2023 (87,05%)",
+      "D": "2021 (80,12%) → 2023 (87,05%) → 2016 (88,61%)"
+    },
+    "correct_answer": "B",
+    "explanation": "88,61 > 87,05 > 80,12.",
+    "source": {
+      "file": "7- Mavzu ppt millat umidi.pptx",
+      "topic": "Prezident saylovlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-FINAL-0006",
+    "subject": "History",
+    "topic": "Orol fojiasi",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Ma'ruzaga ko'ra Orol dengizi muammosiga olib kelgan omillardan qaysi biri to'g'ri ko'rsatilgan?",
+    "code": null,
+    "options": {
+      "A": "Kollektor-zovur tizimlarining umuman qurilmagani",
+      "B": "Yangi yerlarning o'zlashtirilishi to'xtatilgani",
+      "C": "Kanal va lotoklardan sug'orish uchun suvning muttasil yuqori hajmlarda olinishi hamda paxta yakkahokimligi",
+      "D": "Sanoat va chorvachilik komplekslarining qisqartirilishi"
+    },
+    "correct_answer": "C",
+    "explanation": "Ma'ruzada 60-yillardan yangi yerlar keng o'zlashtirilgani, sanoat va chorvachilik komplekslari ekstensiv rivojlantirilgani va suv sug'orishga yuqori hajmda olingani aytilgan.",
+    "source": {
+      "file": "4-мавзу ппти миллат умиди универ.ppt",
+      "topic": "Orol fojiasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-kontekst",
+  "name": "Kontekst",
+  "order": 12,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "AI-MEDIUM-0003",
+        "text": "Suhbat 40-xabarga yetib, AI oldingi shartlarni unutib qo'ydi. Ma'ruzada nima tavsiya etilgan?",
+        "options": [
+          "Xulosa chiqarib, yangi chatga o'tish va doimiy shartlarni Project ko'rsatmasiga yozish",
+          "Modelni avtomatik ravishda eng kichigiga almashtirib, suhbatni to'xtatmay davom ettirish",
+          "Katta faylni suhbat o'rtasida yuklab, modelga yana bir bor eslatish",
+          "Xuddi shu chatni davom ettirib, shartlarni har xabarda qayta-qayta takrorlash"
+        ],
+        "correct": 0,
+        "explanation": "Uzun ish: har 10–15 xabarda xulosa; vazifa o'zgarsa yangi chat; doimiy shartlar – Project ko'rsatmasida.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Uzun suhbat muammosi",
+        "sourceFile": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

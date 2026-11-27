@@ -1,0 +1,232 @@
+[
+  {
+    "id": "HIST-MEDIUM-0001",
+    "subject": "History",
+    "topic": "Tarix metodologiyasi",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Dunyoda yoki jamiyatda sodir bo'layotgan voqealarni bir vaqtning o'zida o'rganish usuli qanday ataladi?",
+    "code": null,
+    "options": {
+      "A": "Davriylashtirish usuli",
+      "B": "Sinxron tadqiqot usuli",
+      "C": "Retrospektiv tahlil",
+      "D": "Xronologik usul"
+    },
+    "correct_answer": "B",
+    "explanation": "Sinxron usul – voqealarni bir vaqtning o'zida o'rganish; xronologik usul esa materiallarni vaqt tartibida taqdim etadi.",
+    "source": {
+      "file": "1 mavzu tarix.pptx",
+      "topic": "Tarixiy tadqiqot usullari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0002",
+    "subject": "History",
+    "topic": "Tarix metodologiyasi",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Mustaqillik yillarida tarixga yangicha yondashuvning ikkinchi asosi nima?",
+    "code": null,
+    "options": {
+      "A": "O'zbekistonni jahon xaritasida yangi paydo bo'lgan mamlakat sifatida ko'rsatish",
+      "B": "Tarixni faqat yozma manbalar asosida o'rganish",
+      "C": "Sovet davrida soxtalashtirilgan tarixni ilmiy haqiqat asosida qayta tiklash",
+      "D": "Tarixiy voqealarni faqat xronologik tartibda bayon qilish"
+    },
+    "correct_answer": "C",
+    "explanation": "Birinchi asos – ildizlarning qadimiyligi, ikkinchi – soxtalashtirilgan tarixni qayta tiklash, uchinchi – milliy g'urur.",
+    "source": {
+      "file": "1 mavzu tarix.pptx",
+      "topic": "Tarixga yangicha yondashuv"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0003",
+    "subject": "History",
+    "topic": "Qadimgi davlatchilik",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Baqtriya podsholigi qanday davlat tipiga ega bo'lgan?",
+    "code": null,
+    "options": {
+      "A": "Teokratik respublika",
+      "B": "Markazlashgan monarxiya",
+      "C": "Feodal protektorat",
+      "D": "Harbiy-demokratik tipdagi konfederatsiya"
+    },
+    "correct_answer": "D",
+    "explanation": "Ma'ruzada Baqtriya podsholigi harbiy-demokratik tipdagi konfederasiyadan iborat bo'lgani aytilgan.",
+    "source": {
+      "file": "2-mavzu tarix.pptx",
+      "topic": "Qadimgi davlatlar"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0004",
+    "subject": "History",
+    "topic": "Xorazmshohlar",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Xorazm 1127–1156-yillarda hukmronlik qilgan qaysi hukmdor davrida kuchli davlatga aylandi?",
+    "code": null,
+    "options": {
+      "A": "Otsiz",
+      "B": "Alauddin Takash",
+      "C": "Elarslon",
+      "D": "Jaloliddin Manguberdi"
+    },
+    "correct_answer": "A",
+    "explanation": "Otsiz davrida Xorazm kuchli davlatga aylandi; Elarslon (1156–1172) va Takash (1172–1200) davrida yanada kengaydi.",
+    "source": {
+      "file": "2-mavzu tarix.pptx",
+      "topic": "Xorazmshohlar davlati"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0005",
+    "subject": "History",
+    "topic": "Mo'g'ullar istilosi",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "1238-yilda Buxoroning Torob qishlog'ida bosqinchilar va mahalliy mulkdorlar zulmiga qarshi ko'tarilgan qo'zg'olonga kim boshchilik qilgan?",
+    "code": null,
+    "options": {
+      "A": "Mulla Alimqul",
+      "B": "G'alvir yasovchi hunarmand Mahmud",
+      "C": "Jaloliddin Manguberdi",
+      "D": "Temur Malik"
+    },
+    "correct_answer": "B",
+    "explanation": "Torob qo'zg'olonining rahbari – toroblik g'alvir yasovchi hunarmand Mahmud.",
+    "source": {
+      "file": "2-mavzu tarix.pptx",
+      "topic": "Mo'g'ullar bosqiniga qarshi kurash"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0006",
+    "subject": "History",
+    "topic": "Rossiya istilosi",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "1873-yil 12-avgustda Gandimiyon qishlog'ida imzolangan shartnoma bilan qaysi davlat Rossiyaning vassaliga aylantirildi?",
+    "code": null,
+    "options": {
+      "A": "Buxoro amirligi",
+      "B": "Qo'qon xonligi",
+      "C": "Xiva xonligi",
+      "D": "Xorazm Xalq Sovet Respublikasi"
+    },
+    "correct_answer": "C",
+    "explanation": "Kaufman va Xiva xoni Muhammad Rahimxon o'rtasidagi shartnoma Xiva xonligini Rossiya vassaliga aylantirdi.",
+    "source": {
+      "file": "3-mavzu tarix.pptx",
+      "topic": "Turkistonning Rossiya tomonidan bosib olinishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0007",
+    "subject": "History",
+    "topic": "Rossiya istilosi",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Zirabuloq jangidan keyin 1868-yil 22-iyunda tuzilgan sulhga ko'ra Buxoro amirligi qanday maqomga ega bo'ldi?",
+    "code": null,
+    "options": {
+      "A": "Rossiya gubernatorligi",
+      "B": "Turkiston general-gubernatorligining viloyati",
+      "C": "To'liq mustaqil davlat",
+      "D": "Qaram davlat – protektorat"
+    },
+    "correct_answer": "D",
+    "explanation": "Kaufman va amir Muzaffar o'rtasidagi sulhga ko'ra Buxoro amirligi qaram davlat – protektoratga aylantirildi.",
+    "source": {
+      "file": "3-mavzu tarix.pptx",
+      "topic": "Turkistonning Rossiya tomonidan bosib olinishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0008",
+    "subject": "History",
+    "topic": "1984-1989 yillar",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "1984–1987-yillarda Moskva, Leningrad va Rossiyaning boshqa shaharlaridan O'zbekistonning partiya, sovet va xo'jalik organlariga taxminan nechta kishi rahbar lavozimlarga yuborilgan?",
+    "code": null,
+    "options": {
+      "A": "400 dan ortiq",
+      "B": "4 mingdan ortiq",
+      "C": "40 ga yaqin",
+      "D": "40 mingdan ortiq"
+    },
+    "correct_answer": "A",
+    "explanation": "Ma'ruzada: 1984–1987-yillarda 400 dan ortiq kishi yuborilgani qayd etilgan (\"kadrlar desanti\").",
+    "source": {
+      "file": "4-мавзу ппти миллат умиди универ.ppt",
+      "topic": "Markazning qatag'on siyosati"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0009",
+    "subject": "History",
+    "topic": "Milliy iqtisodiy islohotlar",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "1996-yildan 16 yoshgacha bolalari bo'lgan oilalarga oylik nafaqa miqdori ikki bolali oila uchun eng kam ish haqining necha foizi etib belgilangan?",
+    "code": null,
+    "options": {
+      "A": "120 foizi",
+      "B": "60 foizi",
+      "C": "30 foizi",
+      "D": "80 foizi"
+    },
+    "correct_answer": "B",
+    "explanation": "Bir bolali – 30%, ikki bolali – 60%, uch bolali – 80%, to'rt bolali – 100%, besh va undan ko'p – 120%.",
+    "source": {
+      "file": "10-mavzu ppt millat umidi.pptx",
+      "topic": "Ijtimoiy himoya va nafaqalar"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-MEDIUM-0010",
+    "subject": "History",
+    "topic": "Siyosiy islohotlar",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Ma'ruzaga ko'ra Oliy Majlisning quyi palatasi – Qonunchilik palatasida nechta deputat faoliyat ko'rsatadi?",
+    "code": null,
+    "options": {
+      "A": "100 nafar",
+      "B": "250 nafar",
+      "C": "150 nafar",
+      "D": "84 nafar"
+    },
+    "correct_answer": "C",
+    "explanation": "Parlamentda jami 250 kishi: quyi palatada 150 deputat, Senatda 100 senator.",
+    "source": {
+      "file": "7- Mavzu ppt millat umidi.pptx",
+      "topic": "Oliy Majlis tuzilishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

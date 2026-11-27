@@ -1,0 +1,52 @@
+{
+  "id": "t-business-communication-shaxsiy-rivojlanish",
+  "name": "Shaxsiy rivojlanish",
+  "order": 4,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "BIZ-EASY-0006",
+        "text": "SWOT tahlili qaysi to'rt jihatni aniqlaydi?",
+        "options": [
+          "Kuchli tomonlar, zaif tomonlar, imkoniyatlar va xatarlar",
+          "Siyosiy, iqtisodiy, ijtimoiy va texnologik omillar",
+          "Maqsadlar, vazifalar, natijalar va muddatlar",
+          "Reja, tashkil etish, nazorat va baholash"
+        ],
+        "correct": 0,
+        "explanation": "SWOT – Strengths, Weaknesses, Opportunities, Threats. (Oxirgi variant PEST tahliliga mos keladi.)",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Shaxsiy SWOT tahlil",
+        "sourceFile": "7-maruza_personal_development.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": [
+      {
+        "id": "BIZ-EXPERT-0002",
+        "text": "Shaxsiy SWOT tahlilida \"Boshqalarda bor qaysi tajriba, resurs yoki aloqa sizda yetishmaydi?\" savoli qaysi katakni to'ldirishga yordam beradi?",
+        "options": [
+          "Zaif tomonlar",
+          "Kuchli tomonlar",
+          "Xatarlar",
+          "Imkoniyatlar"
+        ],
+        "correct": 0,
+        "explanation": "Ushbu savol ma'ruzada \"Zaif tomonlar\" bo'limida berilgan.",
+        "code": null,
+        "sourceLevel": "expert",
+        "sourceTopic": "Shaxsiy SWOT – zaif tomonlar",
+        "sourceFile": "7-maruza_personal_development.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

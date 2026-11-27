@@ -11,6 +11,6 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ exams });
   } catch (e) {
     console.error(e);
-    return NextResponse.json({ error: "Failed to load exams" }, { status: 500 });
+    return NextResponse.json({ error: "Imtihonlarni yuklab bo‘lmadi" }, { status: 500 });
   }
 }

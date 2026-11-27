@@ -1,0 +1,51 @@
+{
+  "id": "t-history-iqtisodiy-islohotlar",
+  "name": "Iqtisodiy islohotlar",
+  "order": 19,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "HIST-HARD-0008",
+        "text": "Quyidagi \"o'zbek modeli\" tamoyillaridan qaysi biri \"avval iqtisod, keyin siyosat\" g'oyasini ifodalaydi?",
+        "options": [
+          "Islohotlarni bosqichma-bosqich amalga oshirish",
+          "Davlatning bosh islohotchi bo'lishi",
+          "Iqtisodiyotning mafkuradan xoliligi va uning siyosatdan ustunligi",
+          "Qonun ustuvorligi"
+        ],
+        "correct": 2,
+        "explanation": "Birinchi tamoyil: iqtisodiyotning mafkuradan xoliligi va siyosatdan ustunligi.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Taraqqiyotning \"o'zbek modeli\" – besh tamoyil",
+        "sourceFile": "6 мавзу слайд иктисод.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "HIST-FINAL-0004",
+        "text": "Karimov \"o'zbek modeli\"ni asoslashda sovet davridan meros qolgan \"boqimandalik kayfiyati\"ni qaysi omil sifatida ko'rsatgan?",
+        "options": [
+          "Bozor munosabatlariga o'tishda hisobga olinishi lozim bo'lgan ijtimoiy ong va ijtimoiy psixologiya omili",
+          "Geografik-siyosiy joylashuv omili",
+          "Aholining mehnat resurslari yetishmasligi omili",
+          "Diniy munosabatni o'zgartirish omili"
+        ],
+        "correct": 0,
+        "explanation": "To'rtinchi xususiyat: shoʻrolar davrida shakllangan boqimandalik kayfiyati – ijtimoiy ong va psixologiyani hisobga olish zarurligi.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "O'zbekiston taraqqiyot yo'lining o'ziga xos xususiyatlari",
+        "sourceFile": "5-mavzu ppt millat umidi.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-history-final"
+      }
+    ]
+  }
+}

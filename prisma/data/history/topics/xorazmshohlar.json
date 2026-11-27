@@ -1,0 +1,31 @@
+{
+  "id": "t-history-xorazmshohlar",
+  "name": "Xorazmshohlar",
+  "order": 9,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "HIST-MEDIUM-0004",
+        "text": "Xorazm 1127–1156-yillarda hukmronlik qilgan qaysi hukmdor davrida kuchli davlatga aylandi?",
+        "options": [
+          "Otsiz",
+          "Alauddin Takash",
+          "Elarslon",
+          "Jaloliddin Manguberdi"
+        ],
+        "correct": 0,
+        "explanation": "Otsiz davrida Xorazm kuchli davlatga aylandi; Elarslon (1156–1172) va Takash (1172–1200) davrida yanada kengaydi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Xorazmshohlar davlati",
+        "sourceFile": "2-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

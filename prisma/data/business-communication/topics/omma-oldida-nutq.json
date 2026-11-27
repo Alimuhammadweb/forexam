@@ -1,0 +1,113 @@
+{
+  "id": "t-business-communication-omma-oldida-nutq",
+  "name": "Omma oldida nutq",
+  "order": 7,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "BIZ-EASY-0010",
+        "text": "Qadimgi yunonlar notiqlik san'atining ishontirish vositalarini qanday uch uslubga ajratgan (ma'ruzadagi atamalar)?",
+        "options": [
+          "Ethos, pathos, logos",
+          "Kirish, asosiy qism, xulosa",
+          "Mimika, ohang, ishora",
+          "Fakt, fikr, xulosa"
+        ],
+        "correct": 0,
+        "explanation": "Ethos – axloq, pathos – his-tuyg'u, logos – mantiq va aql-zakovatga murojaat.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Notiqlik san'atining uslublari",
+        "sourceFile": "8-maruza_OralPresentation.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "BIZ-MEDIUM-0005",
+        "text": "Notiq: \"Daraxtlar kesilishi tufayli har kuni uylarini yo'qotayotgan hayvonlar haqida o'ylang\" dedi. Bu qaysi uslubga misol?",
+        "options": [
+          "Logos",
+          "Pathos",
+          "Aniq tahliliy uslub",
+          "Ethos"
+        ],
+        "correct": 1,
+        "explanation": "Pathos – tinglovchilarning his-tuyg'ulariga murojaat.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Notiqlik uslublari",
+        "sourceFile": "8-maruza_OralPresentation.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-MEDIUM-0006",
+        "text": "Notiq: \"Qayta ishlash – to'g'ri ish; cheklangan resurslarni isrof qilish kelajak avlodlardan o'g'irlashdir\" dedi. Bu qaysi uslubga misol?",
+        "options": [
+          "Logos",
+          "Gestikulyatsiya",
+          "Ethos",
+          "Pathos"
+        ],
+        "correct": 2,
+        "explanation": "Ethos – auditoriyaning axloqiy me'yorlariga murojaat.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Notiqlik uslublari",
+        "sourceFile": "8-maruza_OralPresentation.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": [
+      {
+        "id": "BIZ-HARD-0006",
+        "text": "Iqtisodchi hamkasblari oldida nutq so'zlaydi, boshqa kasb egalari oldida esa shu mavzuda gapiradi. Auditoriyani hisobga olish tamoyiliga ko'ra to'g'ri xulosa qaysi?",
+        "options": [
+          "Hamkasblari oldida maxsus terminlarni tushuntirish shart emas, boshqa kasb egalari oldida tushuntirish o'rinli",
+          "Faqat hamkasblar oldida terminlarni tushuntirish kerak",
+          "Auditoriya nutq mazmuniga ta'sir qilmaydi",
+          "Har ikki holatda ham terminlarni tushuntirmaslik kerak"
+        ],
+        "correct": 0,
+        "explanation": "Ma'ruzada aynan shu misol keltirilgan.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Nutqqa tayyorgarlik",
+        "sourceFile": "8-maruza_OralPresentation.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-FINAL-0002",
+        "text": "Quyidagi uch gapni to'g'ri uslublarga moslang: (a) \"Biz resurslarimiz cheklangan ekanini bilamiz; qayta ishlash ularni uzoqroq saqlaydi\"; (b) \"Isrofgarchilik – axloqsizlik\"; (c) \"O'rmonlarini yo'qotayotgan hayvonlarni o'ylab ko'ring\".",
+        "options": [
+          "(a) pathos; (b) ethos; (c) logos",
+          "(a) logos; (b) pathos; (c) ethos",
+          "(a) logos; (b) ethos; (c) pathos",
+          "(a) ethos; (b) logos; (c) pathos"
+        ],
+        "correct": 2,
+        "explanation": "Logos – mantiq, ethos – axloq, pathos – his-tuyg'u.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Notiqlik uslublari",
+        "sourceFile": "8-maruza_OralPresentation.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-business-communication-final"
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@ import { QuizView } from "@/components/quiz/quiz-view";
 import { loadCatalog } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Quiz" };
+export const metadata: Metadata = { title: "Test ishlash" };
 
 export default async function QuizPage({ searchParams }: { searchParams: Promise<{ subject?: string; topic?: string; resume?: string }> }) {
   const sp = await searchParams;

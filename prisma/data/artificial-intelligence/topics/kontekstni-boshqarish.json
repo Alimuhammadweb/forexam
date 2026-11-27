@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-kontekstni-boshqarish",
+  "name": "Kontekstni boshqarish",
+  "order": 27,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "AI-FINAL-0002",
+        "text": "Doimiy takrorlanadigan ish uchun (har hafta bir xil turdagi vazifa) ma'ruzaga ko'ra qaysi funksiya eng mos?",
+        "options": [
+          "Artifacts – chunki natija doim tayyor hujjat bo'lishi kerak",
+          "Projects – ko'rsatma va manbalar bir marta sozlanadi",
+          "Chat – har safar yangi suhbat ochib, ko'rsatmalarni qayta yozish",
+          "Research – chunki har hafta yangi manbalar topish kerak"
+        ],
+        "correct": 1,
+        "explanation": "Bir martalik savol – Chat; takroriy ish – Projects; tayyor mahsulot – Artifacts; manbali qidiruv – Research; ko'p bosqichli ish – Cowork/agent.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Vazifaga qarab funksiya tanlash",
+        "sourceFile": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-artificial-intelligence-final"
+      }
+    ]
+  }
+}

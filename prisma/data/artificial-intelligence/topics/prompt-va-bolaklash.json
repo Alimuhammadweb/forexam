@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-prompt-va-bolaklash",
+  "name": "Prompt va bo'laklash",
+  "order": 26,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "AI-FINAL-0001",
+        "text": "Talaba \"Kurs ishi yoz\" deb bitta prompt yozmoqchi. Ma'ruzadagi yondashuvga ko'ra eng yaxshi strategiya qaysi?",
+        "options": [
+          "Vazifani bosqichlarga bo'lish (mavzu → reja → manbalar → qoralama → tekshiruv) va har bosqichni o'zi tekshirish",
+          "Eng katta modelni tanlab, barcha ko'rsatmalarni bitta xabarga joylash",
+          "Natijani AI'ning o'ziga tekshirtirib, tekshiruvni shu bilan yakunlash",
+          "Bitta katta prompt yozib, natijani o'zgartirmay topshirish, chunki bu eng tez yo'l"
+        ],
+        "correct": 0,
+        "explanation": "Bitta katta prompt – nazoratsiz, ko'p xatoli natija; zanjirda har bosqichni siz nazorat qilasiz.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Vazifani bo'laklash",
+        "sourceFile": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-artificial-intelligence-final"
+      }
+    ]
+  }
+}

@@ -1,0 +1,370 @@
+[
+  {
+    "id": "PROG-MEDIUM-0001",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Unpacking",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "values = (10, 20, 30, 40)\nfirst, *middle, last = values\nprint(middle)",
+    "options": {
+      "A": "[20, 30]",
+      "B": "[10, 20]",
+      "C": "(20, 30)",
+      "D": "[20, 30, 40]"
+    },
+    "correct_answer": "A",
+    "explanation": "*middle o'rtadagi elementlarni ro'yxat sifatida yig'adi.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "*"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0002",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "zip",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "students = [\"Ali\", \"Sara\", \"John\", \"Bob\"]\nscores = [90, 85, 78]\nfor s, sc in zip(students, scores):\n    print(s, sc)",
+    "options": {
+      "A": "Ali 90\nSara 85\nJohn 78\nBob 0",
+      "B": "Ali 90\nSara 85\nJohn 78",
+      "C": "Ali 90\nSara 85",
+      "D": "Ali 90\nSara 85\nJohn 78\nBob None"
+    },
+    "correct_answer": "B",
+    "explanation": "zip() eng qisqa ketma-ketlikda to'xtaydi; 'Bob' juftlik topmaydi.",
+    "source": {
+      "file": "Examples Unpacking, Enumeration, and the zip Function.docx",
+      "topic": "zip"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0003",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Nested loops",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "c = 0\nfor i in range(3):\n    for j in range(i + 1):\n        c += 1\nprint(c)",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "6",
+      "D": "9"
+    },
+    "correct_answer": "C",
+    "explanation": "Ichki sikl i+1 marta ishlaydi: 1+2+3 = 6.",
+    "source": {
+      "file": "Nested loop nima_ UZB.docx",
+      "topic": "nested"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0004",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "While",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "n = 4\nwhile n > 0:\n    print(\"n =\", n)\n    if n == 2:\n        break\n    n -= 1\nprint(\"after loop:\", n)",
+    "options": {
+      "A": "n = 4\nn = 3\nn = 2\nn = 1\nafter loop: 0",
+      "B": "n = 4\nn = 3\nn = 2\nafter loop: 1",
+      "C": "n = 4\nn = 3\nafter loop: 3",
+      "D": "n = 4\nn = 3\nn = 2\nafter loop: 2"
+    },
+    "correct_answer": "D",
+    "explanation": "n == 2 bo'lganda break ishlaydi; n kamaytirilmaydi, shuning uchun 'after loop: 2'.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "while"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0005",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Dictionary",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "grades = {\"Ali\": 90, \"Sara\": 85, \"John\": 78}\ngrades[\"John\"] = 88\ngrades[\"Bob\"] = 70\nprint(len(grades), grades[\"John\"], \"Sara\" in grades)",
+    "options": {
+      "A": "4 88 True",
+      "B": "3 88 True",
+      "C": "4 78 True",
+      "D": "4 88 False"
+    },
+    "correct_answer": "A",
+    "explanation": "Mavjud kalit yangilanadi, yangi kalit qo'shiladi: 4 ta kalit; 'in' kalitlarni tekshiradi.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "dict"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0006",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Comprehension",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "names = [\"mary\", \"Richard\", \"Noah\", \"KATE\"]\nprint([n.title() for n in names])",
+    "options": {
+      "A": "['MARY', 'RICHARD', 'NOAH', 'KATE']",
+      "B": "['Mary', 'Richard', 'Noah', 'Kate']",
+      "C": "['Mary', 'Richard', 'Noah', 'KATE']",
+      "D": "['mary', 'Richard', 'Noah', 'KATE']"
+    },
+    "correct_answer": "B",
+    "explanation": "title() har so'zning birinchi harfini bosh, qolganini kichik qiladi.",
+    "source": {
+      "file": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+      "topic": "title()"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0007",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Comprehension",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "print([x * x for x in range(6) if x % 2 == 0])",
+    "options": {
+      "A": "[0, 1, 4, 9, 16, 25]",
+      "B": "[1, 9, 25]",
+      "C": "[0, 4, 16]",
+      "D": "[0, 4, 16, 36]"
+    },
+    "correct_answer": "C",
+    "explanation": "Filtr juft x larni tanlaydi: 0, 2, 4 → 0, 4, 16.",
+    "source": {
+      "file": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+      "topic": "comprehension"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0008",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Sets",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "set1 = {1, 2, 3, 4}\nset2 = {3, 4, 5, 6}\nprint(sorted(set1 ^ set2))",
+    "options": {
+      "A": "[3, 4]",
+      "B": "[1, 2, 3, 4, 5, 6]",
+      "C": "[1, 2]",
+      "D": "[1, 2, 5, 6]"
+    },
+    "correct_answer": "D",
+    "explanation": "^ simmetrik farq: faqat bittasida bor elementlar.",
+    "source": {
+      "file": "Midterm savollar.docx",
+      "topic": "to'plam"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0009",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Sets",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(sorted(a & b), sorted(a | b))",
+    "options": {
+      "A": "[2, 3] [1, 2, 3, 4]",
+      "B": "[2, 3, 4] [1, 2, 3, 4]",
+      "C": "[2, 3] [1, 4]",
+      "D": "[1, 4] [2, 3]"
+    },
+    "correct_answer": "A",
+    "explanation": "& kesishma, | birlashma.",
+    "source": {
+      "file": "To‘plamlar (Sets) - Lesson 11.docx",
+      "topic": "to'plam"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0010",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "*args",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def kind(*args):\n    return type(args).__name__\nprint(kind(1, 2))",
+    "options": {
+      "A": "list",
+      "B": "tuple",
+      "C": "dict",
+      "D": "set"
+    },
+    "correct_answer": "B",
+    "explanation": "*args pozitsion argumentlarni kortej (tuple) sifatida yig'adi.",
+    "source": {
+      "file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+      "topic": "args"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0011",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "**kwargs",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def kind(**kwargs):\n    return type(kwargs).__name__\nprint(kind(a=1))",
+    "options": {
+      "A": "set",
+      "B": "list",
+      "C": "dict",
+      "D": "tuple"
+    },
+    "correct_answer": "C",
+    "explanation": "**kwargs kalit so'zli argumentlarni lug'at sifatida yig'adi.",
+    "source": {
+      "file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+      "topic": "kwargs"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0012",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Return",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def f(x):\n    x + 1\nprint(f(3))",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "0",
+      "D": "None"
+    },
+    "correct_answer": "D",
+    "explanation": "return yo'q: funksiya None qaytaradi.",
+    "source": {
+      "file": "Examples_Returning_Values_from_Functions.docx",
+      "topic": "return"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0013",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Exceptions",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "try:\n    x = int(\"7\")\nexcept ValueError:\n    print(\"error\")\nelse:\n    print(\"ok\", x)\nfinally:\n    print(\"done\")",
+    "options": {
+      "A": "ok 7\ndone",
+      "B": "error\ndone",
+      "C": "done",
+      "D": "ok 7"
+    },
+    "correct_answer": "A",
+    "explanation": "Xato bo'lmasa else, so'ng har doim finally bajariladi.",
+    "source": {
+      "file": "Exception Handling Full.docx",
+      "topic": "finally"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0014",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "String methods",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "print(\"Hello\".isalpha(), \"Hello123\".isalpha(), \"abc\".count(\"b\"))",
+    "options": {
+      "A": "False False 1",
+      "B": "True False 1",
+      "C": "True False 3",
+      "D": "True True 1"
+    },
+    "correct_answer": "B",
+    "explanation": "isalpha() faqat harflar bo'lsa True; count('b') = 1.",
+    "source": {
+      "file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+      "topic": "isalpha"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0015",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Join",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Raqamlar ro'yxatidan to'g'ridan-to'g'ri \", \".join(numbers) chaqirilsa nima uchun xato chiqadi?",
+    "code": null,
+    "options": {
+      "A": "join() faqat kortejlar bilan ishlaydi",
+      "B": "Raqamlar ro'yxati hech qachon takrorlanmaydi",
+      "C": "join() faqat satrlar to'plami bilan ishlaydi; avval har bir raqamni satrga aylantirish kerak",
+      "D": "join() bo'sh ajratgichni qabul qilmaydi"
+    },
+    "correct_answer": "C",
+    "explanation": "Ma'ruzada: join faqat satrlar to'plamini birlashtira oladi.",
+    "source": {
+      "file": "Lecture 7 - Split, Join, and Slices.pptx",
+      "topic": "Join"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-MEDIUM-0016",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Lambda",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Lambda ifodasining asosiy cheklovi nima?",
+    "code": null,
+    "options": {
+      "A": "U faqat bitta argument qabul qiladi",
+      "B": "U faqat sonlar bilan ishlaydi",
+      "C": "U return so'zini majburiy talab qiladi",
+      "D": "U bir nechta argument qabul qila oladi, lekin faqat bitta ifodadan iborat bo'ladi"
+    },
+    "correct_answer": "D",
+    "explanation": "Lambda – bir qatorli anonim funksiya; natijani avtomatik qaytaradi.",
+    "source": {
+      "file": "Lambda Ifodalari.docx",
+      "topic": "lambda"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

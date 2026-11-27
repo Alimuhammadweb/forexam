@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-functions-args-kwargs",
+  "name": "Functions: *args/**kwargs",
+  "order": 49,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0003",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "6 6",
+          "6 18",
+          "6 12",
+          "12 12"
+        ],
+        "correct": 2,
+        "explanation": "opts.get('double') True bo'lsa yig'indi 2 ga ko'paytiriladi.",
+        "code": "def summary(*nums, **opts):\n    total = sum(nums)\n    if opts.get(\"double\"):\n        total *= 2\n    return total\nprint(summary(1, 2, 3), summary(1, 2, 3, double=True))",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "kwargs",
+        "sourceFile": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+[
+  {
+    "id": "PROG-EXPERT-0001",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Sets of sets",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda qaysi xato yuz beradi?",
+    "code": "sets = {{1, 3}, {3, 4}, {5, 6}}",
+    "options": {
+      "A": "ValueError",
+      "B": "SyntaxError",
+      "C": "TypeError",
+      "D": "KeyError"
+    },
+    "correct_answer": "C",
+    "explanation": "To'plam o'zgaruvchan (unhashable), shuning uchun boshqa to'plam ichiga qo'yib bo'lmaydi – TypeError. (Midterm savollar №3dagi kutilgan natija shu sabab olinmaydi.)",
+    "source": {
+      "file": "To‘plamlar (Sets) - Lesson 11.docx",
+      "topic": "set"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false,
+    "discrepancy_note": "\"Midterm savollar.docx\" №3 da {{1,3},{3,4},{5,6}} ko'rinishida yozilgan; bu kod Python'da TypeError beradi (to'plamlar to'plam ichiga qo'yilmaydi)."
+  },
+  {
+    "id": "PROG-EXPERT-0002",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Return in loop",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def total(nums):\n    s = 0\n    for n in nums:\n        s += n\n        return s\nprint(total([1, 2, 3]))",
+    "options": {
+      "A": "6",
+      "B": "0",
+      "C": "None",
+      "D": "1"
+    },
+    "correct_answer": "D",
+    "explanation": "return sikl ichida birinchi iteratsiyadayoq ishlaydi: 1.",
+    "source": {
+      "file": "Examples_Returning_Values_from_Functions.docx",
+      "topic": "return"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0003",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "sort() returns None",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "a = [3, 1, 2]\nb = a.sort()\nprint(b)",
+    "options": {
+      "A": "None",
+      "B": "0",
+      "C": "[1, 2, 3]",
+      "D": "[3, 1, 2]"
+    },
+    "correct_answer": "A",
+    "explanation": "sort() ro'yxatni joyida saralaydi va None qaytaradi.",
+    "source": {
+      "file": "_Dictionary (lug‘at) nima_ UZB.docx",
+      "topic": "sort"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0004",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Tuple immutability",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda qaysi xato yuz beradi?",
+    "code": "t = (1, 2, 3)\nt[0] = 9",
+    "options": {
+      "A": "IndexError",
+      "B": "TypeError",
+      "C": "NameError",
+      "D": "ValueError"
+    },
+    "correct_answer": "B",
+    "explanation": "Kortej o'zgarmas (immutable): elementini o'zgartirib bo'lmaydi – TypeError.",
+    "source": {
+      "file": "Examples Unpacking, Enumeration, and the zip Function.docx",
+      "topic": "tuple"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0005",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Matrix comprehension",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "matritsa = [[1, 2], [3, 4]]\nprint([[v ** 2 for v in row] for row in matritsa])",
+    "options": {
+      "A": "[1, 4, 9, 16]",
+      "B": "[[1, 2], [9, 16]]",
+      "C": "[[1, 4], [9, 16]]",
+      "D": "[[1, 4], [3, 16]]"
+    },
+    "correct_answer": "C",
+    "explanation": "Ichma-ich comprehension har qator va har qiymatni kvadratga ko'taradi.",
+    "source": {
+      "file": "Midterm savollar.docx",
+      "topic": "comprehension"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0006",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Sets + comprehension",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "s1 = {\"hi\", \"python\", \"cat\"}\ns2 = {\"hi\", \"python\", \"dog\"}\nprint(sorted(w for w in s1 & s2 if len(w) % 2 == 0))",
+    "options": {
+      "A": "['hi']",
+      "B": "['cat', 'dog']",
+      "C": "['hi', 'python', 'cat']",
+      "D": "['hi', 'python']"
+    },
+    "correct_answer": "D",
+    "explanation": "Umumiy: hi, python; ikkalasining uzunligi juft (2, 6).",
+    "source": {
+      "file": "Midterm savollar.docx",
+      "topic": "to'plam"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0007",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Counter",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "from collections import Counter\nc = Counter(['olma', 'banan', 'olma', 'apelsin', 'banan', 'banan'])\nprint(c.most_common(1))",
+    "options": {
+      "A": "[('banan', 3)]",
+      "B": "[('olma', 2)]",
+      "C": "[('apelsin', 1)]",
+      "D": "[('banan', 2)]"
+    },
+    "correct_answer": "A",
+    "explanation": "Counter elementlarni sanaydi: 'banan' 3 marta.",
+    "source": {
+      "file": "Python_ning_O'rnatilgan_Kutubxonalari_import_Modullari_To'liq_Ro'yxati.docx",
+      "topic": "Counter"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0008",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Exception order",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "a_list = ['welcome', 'to', 'datagy']\ntry:\n    print(a_list[1], a_ist[1])\nexcept IndexError:\n    print(\"index\")\nexcept NameError:\n    print(\"name\")",
+    "options": {
+      "A": "to\nname",
+      "B": "name",
+      "C": "to\nindex",
+      "D": "index"
+    },
+    "correct_answer": "B",
+    "explanation": "print argumentlari avval hisoblanadi; a_ist mavjud emas → NameError, hech narsa chop etilmay 'name' chiqadi.",
+    "source": {
+      "file": "Exception Handling Full.docx",
+      "topic": "NameError"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0009",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "IndexError in loop",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "a_list = ['welcome', 'to', 'datagy']\ntry:\n    for i in range(len(a_list) + 1):\n        print(a_list[i])\nexcept IndexError:\n    print(\"IndexError\")",
+    "options": {
+      "A": "welcome\nto\ndatagy",
+      "B": "IndexError",
+      "C": "welcome\nto\ndatagy\nIndexError",
+      "D": "welcome\nto\nIndexError"
+    },
+    "correct_answer": "C",
+    "explanation": "range(len+1) oxirgi iteratsiyada chegaradan chiqadi; avval uchta element chop etiladi.",
+    "source": {
+      "file": "Exception Handling Full.docx",
+      "topic": "IndexError"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0010",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "enumerate + zip",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "names = [\"a\", \"b\", \"c\"]\nvals = [1, 2]\nprint(list(enumerate(zip(names, vals), start=1)))",
+    "options": {
+      "A": "[(1, 'a', 1), (2, 'b', 2)]",
+      "B": "[(1, ('a', 1)), (2, ('b', 2)), (3, ('c', None))]",
+      "C": "[(0, ('a', 1)), (1, ('b', 2))]",
+      "D": "[(1, ('a', 1)), (2, ('b', 2))]"
+    },
+    "correct_answer": "D",
+    "explanation": "zip qisqa ketma-ketlikda to'xtaydi; enumerate juftlikni (indeks, (nom, qiymat)) ko'rinishida beradi.",
+    "source": {
+      "file": "Examples Unpacking, Enumeration, and the zip Function.docx",
+      "topic": "enumerate"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0011",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Lambda palindrome",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "is_pal = lambda w: w == w[::-1]\nprint([is_pal(x) for x in [\"madam\", \"hello\", \"a\"]])",
+    "options": {
+      "A": "[True, False, True]",
+      "B": "[True, True, True]",
+      "C": "[True, False, False]",
+      "D": "[False, False, True]"
+    },
+    "correct_answer": "A",
+    "explanation": "'madam' va 'a' palindrom, 'hello' emas.",
+    "source": {
+      "file": "Lambda Ifodalari.docx",
+      "topic": "palindrom"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0012",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "replace + slicing",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "s = \"a-b-c\"\nprint(s.replace(\"-\", \"\").upper()[::-1])",
+    "options": {
+      "A": "cba",
+      "B": "CBA",
+      "C": "CBA-",
+      "D": "ABC"
+    },
+    "correct_answer": "B",
+    "explanation": "replace → 'abc', upper → 'ABC', [::-1] → 'CBA'.",
+    "source": {
+      "file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+      "topic": "replace"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0013",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "any / all",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "print(any([]), all([]))",
+    "options": {
+      "A": "True True",
+      "B": "True False",
+      "C": "False True",
+      "D": "False False"
+    },
+    "correct_answer": "C",
+    "explanation": "any(bo'sh) = False; all(bo'sh) = True.",
+    "source": {
+      "file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+      "topic": "any/all"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-EXPERT-0014",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "abs",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "print(abs(-7.5), abs(3))",
+    "options": {
+      "A": "7.5 -3",
+      "B": "-7.5 3",
+      "C": "7 3",
+      "D": "7.5 3"
+    },
+    "correct_answer": "D",
+    "explanation": "abs() modulni qaytaradi.",
+    "source": {
+      "file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+      "topic": "abs("
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  }
+]

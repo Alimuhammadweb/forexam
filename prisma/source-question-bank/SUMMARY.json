@@ -1,0 +1,65 @@
+{
+  "generated": "2026-11-27",
+  "total_questions": 192,
+  "per_subject": {
+    "History": 39,
+    "Business Communication Skills": 41,
+    "Artificial Intelligence": 42,
+    "Introduction to Programming (Python)": 70
+  },
+  "per_difficulty": {
+    "easy": 43,
+    "medium": 47,
+    "hard": 38,
+    "expert": 33,
+    "final_exam": 31
+  },
+  "per_subject_difficulty": {
+    "HISTORY/EASY": 9,
+    "HISTORY/MEDIUM": 10,
+    "HISTORY/HARD": 8,
+    "HISTORY/EXPERT": 6,
+    "HISTORY/FINAL_EXAM": 6,
+    "BUSINESS_COMMUNICATION/EASY": 10,
+    "BUSINESS_COMMUNICATION/MEDIUM": 10,
+    "BUSINESS_COMMUNICATION/HARD": 8,
+    "BUSINESS_COMMUNICATION/EXPERT": 6,
+    "BUSINESS_COMMUNICATION/FINAL_EXAM": 7,
+    "ARTIFICIAL_INTELLIGENCE/EASY": 10,
+    "ARTIFICIAL_INTELLIGENCE/MEDIUM": 11,
+    "ARTIFICIAL_INTELLIGENCE/HARD": 8,
+    "ARTIFICIAL_INTELLIGENCE/EXPERT": 7,
+    "ARTIFICIAL_INTELLIGENCE/FINAL_EXAM": 6,
+    "INTRODUCTION_TO_PROGRAMMING/EASY": 14,
+    "INTRODUCTION_TO_PROGRAMMING/MEDIUM": 16,
+    "INTRODUCTION_TO_PROGRAMMING/HARD": 14,
+    "INTRODUCTION_TO_PROGRAMMING/EXPERT": 14,
+    "INTRODUCTION_TO_PROGRAMMING/FINAL_EXAM": 12
+  },
+  "answer_position_balance": {
+    "HISTORY": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 9
+    },
+    "BUSINESS_COMMUNICATION": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 11
+    },
+    "ARTIFICIAL_INTELLIGENCE": {
+      "A": 11,
+      "B": 11,
+      "C": 10,
+      "D": 10
+    },
+    "INTRODUCTION_TO_PROGRAMMING": {
+      "A": 17,
+      "B": 17,
+      "C": 18,
+      "D": 18
+    }
+  }
+}

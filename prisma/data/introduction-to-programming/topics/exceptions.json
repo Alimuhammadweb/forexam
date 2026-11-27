@@ -1,0 +1,52 @@
+{
+  "id": "t-introduction-to-programming-exceptions",
+  "name": "Exceptions",
+  "order": 13,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "PROG-EASY-0014",
+        "text": "try/except tuzilmasida try bloki nima uchun ishlatiladi?",
+        "options": [
+          "Xatoni qayta ishlash uchun",
+          "Funksiyani aniqlash uchun",
+          "Faylni yopish uchun",
+          "Kodni xatolikka tekshirib ko'rish uchun"
+        ],
+        "correct": 3,
+        "explanation": "try bloki kodni xatolarga sinash imkonini beradi; except xatoni qayta ishlaydi.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "try/except",
+        "sourceFile": "Exception Handling Full.docx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0013",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "ok 7\ndone",
+          "error\ndone",
+          "done",
+          "ok 7"
+        ],
+        "correct": 0,
+        "explanation": "Xato bo'lmasa else, so'ng har doim finally bajariladi.",
+        "code": "try:\n    x = int(\"7\")\nexcept ValueError:\n    print(\"error\")\nelse:\n    print(\"ok\", x)\nfinally:\n    print(\"done\")",
+        "sourceLevel": "medium",
+        "sourceTopic": "finally",
+        "sourceFile": "Exception Handling Full.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

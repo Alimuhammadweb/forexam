@@ -1,0 +1,173 @@
+{
+  "id": "t-business-communication-vaqtni-boshqarish",
+  "name": "Vaqtni boshqarish",
+  "order": 6,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "BIZ-EASY-0008",
+        "text": "Eisenhower matritsasi vazifalarni qaysi ikki mezon bo'yicha tartiblaydi?",
+        "options": [
+          "Murakkablik va xarajat",
+          "Davomiylik va muddat",
+          "Muhimlik va shoshilinchlik",
+          "Foyda va xavf"
+        ],
+        "correct": 2,
+        "explanation": "Matritsa to'rt kvadratdan iborat: shoshilinch va muhim, muhim lekin shoshilinch emas, shoshilinch lekin muhim emas, ikkalasi ham emas.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Eisenhower matritsasi",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-EASY-0009",
+        "text": "Pareto printsipi (80/20 qoidasi) nimani bildiradi?",
+        "options": [
+          "Vazifalarning 80 foizini topshirish kerak",
+          "Vaqtning 80 foizini dam olishga ajratish kerak",
+          "Maqsadlarning 20 foizi amalga oshmaydi",
+          "Natijalarning 80 foizi sabablarning 20 foizidan kelib chiqadi"
+        ],
+        "correct": 3,
+        "explanation": "Ishda vazifalarning 20% i 80% natijani beradi – eng samarali ishlarga e'tibor qaratish kerak.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Pareto printsipi",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "BIZ-MEDIUM-0008",
+        "text": "Elektron xatlarga javob berish va kichik telefon qo'ng'iroqlari Eisenhower matritsasida qaysi kvadratga kiradi?",
+        "options": [
+          "Shoshilinch, lekin muhim emas (topshir)",
+          "Muhim, lekin shoshilinch emas (rejalashtir)",
+          "Shoshilinch ham, muhim ham emas (o'chir)",
+          "Shoshilinch va muhim (darhol bajar)"
+        ],
+        "correct": 0,
+        "explanation": "Ma'ruzadagi misol: elektron xatlar, uchrashuvlar, kichik telefon qo'ng'iroqlari – topshirish mumkin bo'lgan ishlar.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Eisenhower matritsasi",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": [
+      {
+        "id": "BIZ-HARD-0002",
+        "text": "Quyidagi juftliklardan qaysi biri Eisenhower matritsasiga to'g'ri mos keladi?",
+        "options": [
+          "Ijtimoiy tarmoqlarda behuda vaqt o'tkazish – o'chir",
+          "Ertaga topshiriladigan muhim loyiha – topshir",
+          "Kichik telefon qo'ng'iroqlari – darhol bajar",
+          "Uzoq muddatli maqsadlar va yangi ko'nikmalarni o'rganish – o'chir"
+        ],
+        "correct": 0,
+        "explanation": "Ertangi loyiha – darhol bajar; uzoq muddatli maqsad – rejalashtir; kichik qo'ng'iroqlar – topshir; behuda yurish – o'chir.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Eisenhower matritsasi",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-HARD-0003",
+        "text": "Quyidagi maqsadlardan qaysi biri SMART printsipiga eng ko'p mos keladi?",
+        "options": [
+          "Ko'proq o'qiyman",
+          "Keyingi 4 hafta davomida har kuni 30 daqiqa Python masalalari yechib, oxirigacha 20 ta masalani bajaraman",
+          "Dasturchi bo'lishni xohlayman",
+          "Python'ni yaxshiroq bilishga harakat qilaman"
+        ],
+        "correct": 1,
+        "explanation": "SMART: aniq (Specific), o'lchanadigan (Measurable), real, mos va vaqt bilan chegaralangan (Time-bound) maqsad.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "SMART maqsadlar",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-EXPERT-0005",
+        "text": "Do'konning 50 ta doimiy mijozi bor. Pareto printsipiga ko'ra daromadning taxminan 80 foizini nechta mijoz berishi kutiladi?",
+        "options": [
+          "40 ta",
+          "20 ta",
+          "25 ta",
+          "10 ta"
+        ],
+        "correct": 3,
+        "explanation": "Mijozlarning 20% i daromadning 80% ini beradi: 50 × 0,2 = 10.",
+        "code": null,
+        "sourceLevel": "expert",
+        "sourceTopic": "Pareto printsipi",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-FINAL-0001",
+        "text": "Talabaning vazifalari: (1) ertaga topshiriladigan loyiha; (2) guruh chatidagi muhim bo'lmagan xabarlarga javob; (3) kelasi semestr uchun yangi ko'nikmani o'rganish rejasi; (4) ijtimoiy tarmoqlarda vaqt o'tkazish. Eisenhower matritsasi bo'yicha to'g'ri taqsimot qaysi?",
+        "options": [
+          "(1) rejalashtir; (2) darhol bajar; (3) o'chir; (4) topshir",
+          "(1) darhol bajar; (2) topshir; (3) rejalashtir; (4) o'chir",
+          "(1) topshir; (2) o'chir; (3) darhol bajar; (4) rejalashtir",
+          "(1) darhol bajar; (2) rejalashtir; (3) topshir; (4) o'chir"
+        ],
+        "correct": 1,
+        "explanation": "Shoshilinch+muhim – darhol; shoshilinch lekin muhim emas – topshir; muhim lekin shoshilinch emas – rejalashtir (maqsad: ko'proq shu kvadratda ishlash); ikkalasi ham emas – o'chir.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Eisenhower matritsasi",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-business-communication-final"
+      },
+      {
+        "id": "BIZ-FINAL-0006",
+        "text": "Quyidagilardan qaysi biri vaqtni samarali boshqarishning ma'ruzadagi 7 bosqichiga kirmaydi?",
+        "options": [
+          "Chegaralaringizni qabul qiling",
+          "Vazifalar ro'yxatini yozing",
+          "Chegaralaringizni inkor qilib, hamma vazifaga ulguring",
+          "Katta vazifalarni kichik bo'laklarga ajrating"
+        ],
+        "correct": 2,
+        "explanation": "7 bosqichdan biri aynan chegaralarni qabul qilish: hammaga hammasini ulgura olmaydi.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Vaqtni samarali boshqarishning 7 bosqichi",
+        "sourceFile": "6-maruza_TIME-MANAGEMENT.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-business-communication-final"
+      }
+    ]
+  }
+}

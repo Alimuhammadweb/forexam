@@ -1,0 +1,163 @@
+[
+  {
+    "id": "AI-EXPERT-0001",
+    "subject": "Artificial Intelligence",
+    "topic": "Maxfiylik",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Talaba 30 kishilik guruhning ism-familiyasi va baholari jadvalini AI'dan tahlil qildirmoqchi. Ma'ruzaga ko'ra eng to'g'ri yo'l qaysi?",
+    "code": null,
+    "options": {
+      "A": "Faqat telefon raqamlarini o'chirib, ism-familiya va baholarni qoldirish",
+      "B": "Ismlarni \"Talaba A\", \"Talaba B\" kabi anonim belgilarga almashtirib, keyin yuklash",
+      "C": "Ismlarni qoldirib, baholarni ochiq AI vositasiga yuklash va natijani guruhga yuborish",
+      "D": "Jadvalni o'zgartirmay yuklash, chunki vazifa baribir bajariladi"
+    },
+    "correct_answer": "B",
+    "explanation": "Universitet ma'lumotlari (baholar, kontaktlar) shaxsiy; AI'ga faqat anonimlashtirilgan holda beriladi.",
+    "source": {
+      "file": "Week6_Responsible_UZ-5w_Px-.pptx",
+      "topic": "Shaxsiy ma'lumot va qonun"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EXPERT-0002",
+    "subject": "Artificial Intelligence",
+    "topic": "Prompt zanjiri",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi prompt zanjiri bosqichlarini to'g'ri tartibda joylashtiring:",
+    "code": null,
+    "options": {
+      "A": "Tahlil → Yig'ish → Format → Qoralama → Tekshirish",
+      "B": "Yig'ish → Qoralama → Format → Tahlil → Tekshirish",
+      "C": "Yig'ish → Tahlil → Qoralama → Tekshirish → Format",
+      "D": "Qoralama → Yig'ish → Tahlil → Format → Tekshirish"
+    },
+    "correct_answer": "C",
+    "explanation": "Har qadamning chiqishi keyingi qadamning kirishi bo'ladi.",
+    "source": {
+      "file": "Week5_Workflows_UZ-Y8ztad.pptx",
+      "topic": "Prompt zanjiri"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EXPERT-0003",
+    "subject": "Artificial Intelligence",
+    "topic": "O'quv analitikasi",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Erta ogohlantirish qoidasi: \"davomat 70% dan past VA 2 hafta topshiriq yo'q → tyutor talaba bilan bog'lanadi\". Natija qanday talqin qilinishi kerak?",
+    "code": null,
+    "options": {
+      "A": "Faqat AI qarori sifatida",
+      "B": "Talabaning qobiliyati haqidagi yakuniy xulosa sifatida",
+      "C": "Talabani avtomatik chetlatish asosi sifatida",
+      "D": "Suhbat uchun signal sifatida, talaba haqida hukm sifatida emas"
+    },
+    "correct_answer": "D",
+    "explanation": "Ma'ruzada: \"Bu suhbat uchun signal, hukm emas.\"",
+    "source": {
+      "file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+      "topic": "Universitetda o'quv analitikasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EXPERT-0004",
+    "subject": "Artificial Intelligence",
+    "topic": "KPI",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagilardan qaysi biri ma'ruzadagi ma'noda haqiqiy KPI?",
+    "code": null,
+    "options": {
+      "A": "Haftalik portfolioni o'z vaqtida topshirgan talabalar ulushi – 71% (maqsad 85%)",
+      "B": "Talabalar soni bir yilda 15% oshgan – umumiy o'sish ko'rsatkichi",
+      "C": "MU Hub bu oy 12 000 marta ko'rildi – katta va yoqimli raqam",
+      "D": "O'quv materiallari 40 ta fayldan iborat – hajm ko'rsatkichi"
+    },
+    "correct_answer": "A",
+    "explanation": "KPI maqsadga bog'langan, maqsadli qiymati bor va tushsa harakat qilinadi; \"bezak\" ko'rsatkich qarorni o'zgartirmaydi.",
+    "source": {
+      "file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+      "topic": "KPI yoki 'bezak' ko'rsatkichmi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EXPERT-0005",
+    "subject": "Artificial Intelligence",
+    "topic": "Akademik halollik",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagilardan qaysi biri ma'ruzaga ko'ra akademik halollik qoidasining buzilishi hisoblanadi?",
+    "code": null,
+    "options": {
+      "A": "G'oya yig'ish uchun AI'dan foydalanib, buni deklaratsiyada ko'rsatish",
+      "B": "Deklaratsiyasiz, tekshirilmagan AI matnini topshiriq sifatida topshirish",
+      "C": "Tahrir va tarjima uchun AI'dan deklaratsiya bilan foydalanish",
+      "D": "AI bergan faktlarni manbadan tekshirish"
+    },
+    "correct_answer": "B",
+    "explanation": "Ruxsat: g'oya, reja, tahrir, tarjima, o'z-o'zini tekshirish – deklaratsiya bilan. Buzilish: topshiriqni yozdirib o'zinikidek topshirish, deklaratsiyasiz AI matni, tekshirilmagan manbalar.",
+    "source": {
+      "file": "Week6_Responsible_UZ-5w_Px-.pptx",
+      "topic": "Akademik halollik: AI deklaratsiyasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EXPERT-0006",
+    "subject": "Artificial Intelligence",
+    "topic": "AI baholovchi",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "AI-baholovchining ishlarni tartibini o'zgartirib baholatish orqali tekshiriladigan xususiyat nima?",
+    "code": null,
+    "options": {
+      "A": "Rubrikadan chetlashish – AI o'z mezonlarini qo'shishi",
+      "B": "Noxolislik – muallif ismi yoki jinsi bahoga ta'sir qilishi",
+      "C": "Tartib ta'siri – baho ishlar tartibiga bog'liq emasligi (ishonchlilik)",
+      "D": "Matn uzunligiga moyillik – uzunroq matn yuqoriroq baho olishi"
+    },
+    "correct_answer": "C",
+    "explanation": "Tartib testi: ishlar tartibini o'zgartirish – baho o'zgaradimi?",
+    "source": {
+      "file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+      "topic": "Ishonchlilikni tekshirish: 5 test"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EXPERT-0007",
+    "subject": "Artificial Intelligence",
+    "topic": "Hallucination",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Advokat sudga AI topgan 6 ta sud ishiga havola qildi; AI \"bu ishlar haqiqiymi?\" degan savolga \"ha\" deb javob bergan edi. Bu voqeadan olinadigan eng muhim saboq qaysi?",
+    "code": null,
+    "options": {
+      "A": "AI doim haqiqatni aytadi; xato faqat sud ishlariga xos bo'lgan mavzularda chiqadi",
+      "B": "Javobgarlik AI'da emas, balki uni yaratgan kompaniyada bo'ladi",
+      "C": "AI bergan manba nomi mavjud bo'lsa, uning haqiqiyligi isbotlangan hisoblanadi",
+      "D": "AI o'z uydirmasini \"tasdiqlay\" oladi – undan tekshirtirish haqiqiy tekshiruv emas; manbani o'zingiz ochib ko'rishingiz kerak"
+    },
+    "correct_answer": "D",
+    "explanation": "Ma'ruzadagi uch saboqning birinchisi va ikkinchisi; javobgarlik hujjatga imzo chekkan odamda.",
+    "source": {
+      "file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+      "topic": "Real voqea: uydirma sud ishlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

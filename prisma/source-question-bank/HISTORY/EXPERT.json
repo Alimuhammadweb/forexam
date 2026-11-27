@@ -1,0 +1,141 @@
+[
+  {
+    "id": "HIST-EXPERT-0001",
+    "subject": "History",
+    "topic": "Rossiya istilosi",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi juftliklardan qaysi biri noto'g'ri moslashtirilgan?",
+    "code": null,
+    "options": {
+      "A": "Zirabuloq jangi – Buxoro amirligi qo'shinlarining mag'lubiyati",
+      "B": "Raim qal'asi – 1847-yilda egallanib, o'rnida Orol harbiy qal'asi qurilgan",
+      "C": "Gandimiyon shartnomasi – Xiva xonligining Rossiya vassaliga aylanishi",
+      "D": "Po'latxon qo'zg'oloni – Toshkentning 1865-yilda bosib olinishi"
+    },
+    "correct_answer": "D",
+    "explanation": "Po'latxon qo'zg'oloni 1873–1876-yillarda Qo'qon xonligida bo'lgan; u Toshkentning bosib olinishi (1865) bilan bog'liq emas.",
+    "source": {
+      "file": "3-mavzu tarix.pptx",
+      "topic": "Rossiya istilosi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false,
+    "discrepancy_note": "Toshkentning bosib olinish sanasi manbalarda farq qiladi (hujumning boshlanishi 15-iyun; shahar taslim bo'lishi 17-iyun yoki 29-iyun yangi sana bilan). Shuning uchun bu bankda aniq kun so'ralmaydi."
+  },
+  {
+    "id": "HIST-EXPERT-0002",
+    "subject": "History",
+    "topic": "Mustaqillik",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi fikrlardan qaysi biri ma'ruza materialiga zid?",
+    "code": null,
+    "options": {
+      "A": "O'zbekiston mustaqilligi 1991-yil 20-avgustda Oliy Kengashning navbatdan tashqari VI sessiyasida e'lon qilindi",
+      "B": "Prezident I. Karimov 1991-yil 19-avgust kuni Hindistondan qaytgach GKChPga nisbatan qat'iy pozitsiya bildirdi",
+      "C": "O'zbekiston SSRning nomi O'zbekiston Respublikasi deb o'zgartirildi",
+      "D": "Mustaqillik 1991-yil 31-avgustda Oliy Kengashning navbatdan tashqari VI sessiyasida e'lon qilindi"
+    },
+    "correct_answer": "A",
+    "explanation": "Mustaqillik 31-avgustda e'lon qilingan; 20-avgustda esa mustaqillik yo'li o'zgarmasligi haqida Bayonot qabul qilingan edi.",
+    "source": {
+      "file": "5-mavzu ppt millat umidi.pptx",
+      "topic": "Mustaqillikning e'lon qilinishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EXPERT-0003",
+    "subject": "History",
+    "topic": "Ijtimoiy siyosat",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "1994-yil 24-avgustdagi Prezident Farmoni va 1996-yilgi nafaqa tizimi \"o'zbek modeli\"ning qaysi tamoyilini amalda ko'rsatadi?",
+    "code": null,
+    "options": {
+      "A": "Qonun ustuvorligi",
+      "B": "Kuchli ijtimoiy siyosat olib borish va ehtiyojmand qatlamlarni davlat tomonidan qo'llab-quvvatlash",
+      "C": "Iqtisodiyotning mafkuradan xoliligi",
+      "D": "Islohotlarni bosqichma-bosqich amalga oshirish"
+    },
+    "correct_answer": "B",
+    "explanation": "Kam ta'minlangan oilalarni himoya qilish va bolali oilalarga nafaqa belgilash – kuchli ijtimoiy siyosat tamoyilining ifodasi.",
+    "source": {
+      "file": "10-mavzu ppt millat umidi.pptx",
+      "topic": "Ijtimoiy himoya (T10) va \"o'zbek modeli\" (T6)"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EXPERT-0004",
+    "subject": "History",
+    "topic": "Siyosiy partiyalar",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Quyidagi tuzilmalarni tashkil topgan vaqti bo'yicha eng avvalgisidan eng keyingisigacha joylashtiring:",
+    "code": null,
+    "options": {
+      "A": "\"Adolat\" SDP → O'zLiDeP → Milliy tiklanish DP → Ekologik harakat",
+      "B": "O'zLiDeP → \"Adolat\" SDP → Milliy tiklanish DP → Ekologik harakat",
+      "C": "\"Adolat\" SDP (1995-fevral) → Milliy tiklanish DP (1995-iyun) → O'zLiDeP (2003-noyabr) → Ekologik harakat (2008-avgust)",
+      "D": "Milliy tiklanish DP → \"Adolat\" SDP → O'zLiDeP → Ekologik harakat"
+    },
+    "correct_answer": "C",
+    "explanation": "1995-yil 18-fevral; 1995-yil 3-iyun; 2003-yil 15-noyabr; 2008-yil avgust.",
+    "source": {
+      "file": "7- Mavzu ppt millat umidi.pptx",
+      "topic": "Siyosiy partiyalar"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EXPERT-0005",
+    "subject": "History",
+    "topic": "Siyosiy islohotlar",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "Hokim (viloyat, tuman, shahar) vakolatlari ma'ruzada qaysi qatorda to'g'ri keltirilgan?",
+    "code": null,
+    "options": {
+      "A": "Mahalliy byudjetni qabul qilish va hokimni lavozimga tasdiqlash",
+      "B": "Qonunlar qabul qilish va Prezidentni saylash",
+      "C": "Hududiy dasturlarni tasdiqlash va hokim hisobotini eshitish",
+      "D": "Konstitutsiya va qonunlarni bajarish; hududni iqtisodiy, ijtimoiy, madaniy va ekologik rivojlantirish choralarini amalga oshirish; mahalliy byudjetni shakllantirish va ijro etish"
+    },
+    "correct_answer": "D",
+    "explanation": "Byudjetni ko'rib chiqish/qabul qilish, hokimni tasdiqlash va hisobotini eshitish – xalq deputatlari Kengashlarining vakolatlari; hokim esa ijroiya hokimiyat sifatida byudjetni ijro etadi.",
+    "source": {
+      "file": "7- Mavzu ppt millat umidi.pptx",
+      "topic": "Mahalliy hokimiyat (122-, 123-moddalar)"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EXPERT-0006",
+    "subject": "History",
+    "topic": "Eng yangi tarix",
+    "difficulty": "expert",
+    "language": "uz",
+    "question": "1980-yillar o'rtalarida O'zbekistonda qaysi hodisalar zanjiri ma'ruzaga ko'ra ketma-ket kuzatilgan?",
+    "code": null,
+    "options": {
+      "A": "1984-yildagi MK plenumi → \"Paxta ishi\" va \"O'zbeklar ishi\" tergovlari → 1989-yil 21-oktyabrda o'zbek tiliga davlat tili maqomi berilishi",
+      "B": "1985-yil \"qayta qurish\" → 1984-yil MK plenumi → 1989-yil Farg'ona voqealari → 1983-yil \"Paxta ishi\"",
+      "C": "\"Paxta ishi\" tergovlari → 1991-yil GKChP → 1984-yil MK plenumi",
+      "D": "1989-yil davlat tili maqomi → 1984-yil MK plenumi → \"Paxta ishi\" tergovlari"
+    },
+    "correct_answer": "A",
+    "explanation": "1984-yil 23-iyun – MK XVI plenumi; keyin tergovlar; 1989-yil 21-oktyabr – davlat tili to'g'risidagi qonun.",
+    "source": {
+      "file": "4-мавзу ппти миллат умиди универ.ppt",
+      "topic": "1980-yillar o'rtalaridagi inqiroz"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

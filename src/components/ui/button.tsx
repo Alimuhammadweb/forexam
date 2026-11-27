@@ -8,10 +8,10 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         primary: "bg-gradient-to-r from-primary to-accent text-white shadow-sm hover:shadow-lift hover:brightness-110",
-        secondary: "bg-card text-foreground border border-border hover:bg-muted",
+        secondary: "bg-card text-foreground border border-border hover:bg-muted hover:border-[#34416a]",
         ghost: "text-muted-foreground hover:bg-muted hover:text-foreground",
-        danger: "bg-danger text-white hover:brightness-110",
-        success: "bg-success text-white hover:brightness-110",
+        danger: "bg-danger-solid text-white hover:brightness-110",
+        success: "bg-success text-[#06210f] hover:brightness-110",
       },
       size: { sm: "h-9 px-3.5", md: "h-11 px-5", lg: "h-12 px-7 text-base", icon: "h-10 w-10" },
     },

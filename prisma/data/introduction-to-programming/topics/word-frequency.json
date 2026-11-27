@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-word-frequency",
+  "name": "Word frequency",
+  "order": 47,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0001",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "{'red': 3, 'blue': 2, 'green': 1}\nred 3",
+          "{'red': 1, 'blue': 1, 'green': 1}\nred 1",
+          "{'red': 3, 'blue': 2, 'green': 1}\nblue 2",
+          "{'red': 3, 'blue': 2, 'green': 1}\nred 2"
+        ],
+        "correct": 0,
+        "explanation": "get(w, 0) bilan sanash; eng ko'p uchragan: red (3).",
+        "code": "text = \"red blue red green blue red\"\nfreq = {}\nfor w in text.split():\n    freq[w] = freq.get(w, 0) + 1\nbest = \"\"\nfor w in freq:\n    if best == \"\" or freq[w] > freq[best]:\n        best = w\nprint(freq)\nprint(best, freq[best])",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "dict",
+        "sourceFile": "_Dictionary (lug‘at) nima_ UZB.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

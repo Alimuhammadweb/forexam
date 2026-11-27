@@ -1,0 +1,187 @@
+[
+  {
+    "id": "HIST-HARD-0001",
+    "subject": "History",
+    "topic": "Turkiston xronologiyasi",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi voqealarni xronologik tartibda joylashtiring:\nA) Turkiston ASSR tuzilishi\nB) Turkiston Muxtoriyatining e'lon qilinishi\nC) O'zbekiston SSRning SSSR tarkibiga kiritilishi\nD) Buxoro Xalq Sovet Respublikasining e'lon qilinishi",
+    "code": null,
+    "options": {
+      "A": "A – B – D – C",
+      "B": "B – A – C – D",
+      "C": "B – D – A – C",
+      "D": "B – A – D – C"
+    },
+    "correct_answer": "D",
+    "explanation": "B: 1917-noyabr; A: 1918-aprel; D: 1920-oktyabr; C: 1925-may.",
+    "source": {
+      "file": "3-mavzu tarix.pptx",
+      "topic": "1917–1925 yillar voqealari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-HARD-0002",
+    "subject": "History",
+    "topic": "Mustaqillik xronologiyasi",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi voqealar qaysi ketma-ketlikda sodir bo'lgan?",
+    "code": null,
+    "options": {
+      "A": "Prezidentlik lavozimi ta'sisi (1990-mart) → Mustaqillik deklaratsiyasi (1990-iyun) → GKChP (1991-avgust) → Mustaqillikning e'lon qilinishi (1991, 31-avgust)",
+      "B": "Mustaqillik deklaratsiyasi → Prezidentlik lavozimi ta'sisi → Mustaqillikning e'lon qilinishi → GKChP",
+      "C": "GKChP → Prezidentlik lavozimi ta'sisi → Mustaqillik deklaratsiyasi → Mustaqillikning e'lon qilinishi",
+      "D": "Prezidentlik lavozimi ta'sisi → GKChP → Mustaqillik deklaratsiyasi → Mustaqillikning e'lon qilinishi"
+    },
+    "correct_answer": "A",
+    "explanation": "1990 yil 24 mart – prezidentlik ta'sis etildi; 20 iyun – deklaratsiya; 1991 yil 19–21 avgust – GKChP; 31 avgust – mustaqillik e'lon qilindi.",
+    "source": {
+      "file": "4-мавзу ппти миллат умиди универ.ppt",
+      "topic": "Mustaqillik arafasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false,
+    "discrepancy_note": "Hujjat nomi (\"Mustaqillik deklaratsiyasi\") ma'ruzadagi atamaga muvofiq; tarixiy adabiyotda 1990-yil 20-iyundagi hujjat ko'pincha \"Davlat suvereniteti to'g'risidagi deklaratsiya\" deb ataladi."
+  },
+  {
+    "id": "HIST-HARD-0003",
+    "subject": "History",
+    "topic": "Farg'ona voqealari",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Ma'ruzada Farg'ona voqealarining sabablari sifatida ko'rsatilgan omil qaysi?",
+    "code": null,
+    "options": {
+      "A": "O'zbek tiliga davlat tili maqomining berilishi",
+      "B": "Farg'ona vodiysi aholisining og'ir ijtimoiy-iqtisodiy ahvoli va ishsizlik",
+      "C": "Mustaqillik deklaratsiyasining qabul qilinishi",
+      "D": "GKChPning tuzilishi"
+    },
+    "correct_answer": "B",
+    "explanation": "Deklaratsiya (1990) va GKChP (1991) 1989-yildagi voqealardan keyin sodir bo'lgan, shuning uchun sabab bo'la olmaydi. Ma'ruzada ijtimoiy-iqtisodiy ahvol va ishsizlik asosiy sabab deb ko'rsatilgan.",
+    "source": {
+      "file": "4-мавзу ппти миллат умиди универ.ppt",
+      "topic": "Farg'ona voqealari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-HARD-0004",
+    "subject": "History",
+    "topic": "Siyosiy islohotlar",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "2023-yildagi Konstitutsiyaviy o'zgartirishlarga ko'ra Senatda 14 ta hududdan 4 nafardan senator saylanadi, Prezident esa 9 nafar senator tayinlaydi. Senatning umumiy tarkibi necha kishi bo'ladi?",
+    "code": null,
+    "options": {
+      "A": "100",
+      "B": "56",
+      "C": "65",
+      "D": "84"
+    },
+    "correct_answer": "C",
+    "explanation": "14 × 4 = 56 saylanadigan senator + 9 tayinlanadigan = 65 (ma'ruzada ham senatorlar soni 100 dan 65 ga tushishi aytilgan).",
+    "source": {
+      "file": "7- Mavzu ppt millat umidi.pptx",
+      "topic": "Oliy Majlis tuzilishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-HARD-0005",
+    "subject": "History",
+    "topic": "Siyosiy islohotlar",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Qonunchilik palatasi deputatlari soni o'zgarishsiz (150) qolsa, 2024-yilgi parlament islohotidan keyin Oliy Majlis jami nechta a'zodan iborat bo'ladi?",
+    "code": null,
+    "options": {
+      "A": "235",
+      "B": "250",
+      "C": "200",
+      "D": "215"
+    },
+    "correct_answer": "D",
+    "explanation": "150 deputat + 65 senator = 215.",
+    "source": {
+      "file": "7- Mavzu ppt millat umidi.pptx",
+      "topic": "Oliy Majlis tuzilishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-HARD-0006",
+    "subject": "History",
+    "topic": "Ijtimoiy himoya",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Eng kam ish haqi 50 000 so'm deb faraz qilinsa, 1996-yildan 16 yoshgacha uch bolali oilaga beriladigan oylik nafaqa necha so'mni tashkil etadi?",
+    "code": null,
+    "options": {
+      "A": "40 000 so'm",
+      "B": "60 000 so'm",
+      "C": "50 000 so'm",
+      "D": "30 000 so'm"
+    },
+    "correct_answer": "A",
+    "explanation": "Uch bolali oila uchun nafaqa eng kam ish haqining 80% iga teng: 50 000 × 0,8 = 40 000.",
+    "source": {
+      "file": "10-mavzu ppt millat umidi.pptx",
+      "topic": "Ijtimoiy himoya va nafaqalar"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-HARD-0007",
+    "subject": "History",
+    "topic": "Sog'liqni saqlash",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Ma'ruzaga ko'ra o'rtacha umr ko'rish darajasi 1990-yildagi 67 yoshdan 2015-yilda 74 yoshga yetdi. U necha yoshga oshgan?",
+    "code": null,
+    "options": {
+      "A": "17 yoshga",
+      "B": "7 yoshga",
+      "C": "6 yoshga",
+      "D": "8 yoshga"
+    },
+    "correct_answer": "B",
+    "explanation": "74 − 67 = 7.",
+    "source": {
+      "file": "10-mavzu ppt millat umidi.pptx",
+      "topic": "Sog'liqni saqlash islohotlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-HARD-0008",
+    "subject": "History",
+    "topic": "Iqtisodiy islohotlar",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi \"o'zbek modeli\" tamoyillaridan qaysi biri \"avval iqtisod, keyin siyosat\" g'oyasini ifodalaydi?",
+    "code": null,
+    "options": {
+      "A": "Islohotlarni bosqichma-bosqich amalga oshirish",
+      "B": "Davlatning bosh islohotchi bo'lishi",
+      "C": "Iqtisodiyotning mafkuradan xoliligi va uning siyosatdan ustunligi",
+      "D": "Qonun ustuvorligi"
+    },
+    "correct_answer": "C",
+    "explanation": "Birinchi tamoyil: iqtisodiyotning mafkuradan xoliligi va siyosatdan ustunligi.",
+    "source": {
+      "file": "6 мавзу слайд иктисод.pptx",
+      "topic": "Taraqqiyotning \"o'zbek modeli\" – besh tamoyil"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

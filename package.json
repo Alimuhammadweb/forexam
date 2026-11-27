@@ -8,10 +8,19 @@
     "start": "next start",
     "lint": "tsc --noEmit",
     "db:generate": "prisma generate",
-    "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "tsx prisma/seed.ts",
-    "postinstall": "prisma generate"
+    "postinstall": "prisma generate",
+    "typecheck": "tsc --noEmit",
+    "test:notes": "tsx scripts/tests/notes.test.mts",
+    "db:target": "tsx scripts/db-inspect.ts --offline",
+    "db:inspect": "tsx scripts/db-inspect.ts",
+    "db:status": "prisma migrate status",
+    "db:validate": "tsx prisma/seed.ts --validate-only",
+    "bank:build": "tsx scripts/convert-question-bank.ts",
+    "bank:verify": "tsx scripts/verify-question-bank.ts",
+    "prisma:validate": "prisma validate",
+    "db:migrate:dev": "prisma migrate dev"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",

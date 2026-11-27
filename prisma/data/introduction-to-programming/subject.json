@@ -1,0 +1,9 @@
+{
+  "id": "s-introduction-to-programming",
+  "slug": "introduction-to-programming",
+  "name": "Dasturlashga kirish (Python)",
+  "description": "Python asoslari: ma’lumot turlari, sikllar, funksiyalar va to‘plamlar",
+  "icon": "code",
+  "color": "blue",
+  "order": 4
+}

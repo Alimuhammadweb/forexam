@@ -1,0 +1,232 @@
+[
+  {
+    "id": "AI-EASY-0001",
+    "subject": "Artificial Intelligence",
+    "topic": "Generativ AI",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Generativ AI nimasi bilan \"o'rganadigan\" (masalan, spam filtri) AI dan farq qiladi?",
+    "code": null,
+    "options": {
+      "A": "U yangi matn, kod yoki rasm yaratadi",
+      "B": "U internetga ulanmasdan ishlay olmaydi",
+      "C": "U faqat yuz tanish bilan shug'ullanadi",
+      "D": "U faqat qoidalar asosida bir xil javob qaytaradi"
+    },
+    "correct_answer": "A",
+    "explanation": "O'rganadigan AI javob beradi, lekin yangi narsa yaratmaydi; generativ AI esa yangi matn, kod, rasm yaratadi.",
+    "source": {
+      "file": "Week1_Introduction_UZ-gQpNlz.vnd.openxmlformats-officedocument.presentationml.presentation",
+      "topic": "Oddiy dastur, o'rganadigan AI va generativ AI"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0002",
+    "subject": "Artificial Intelligence",
+    "topic": "Hallucination",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "AI konteksida \"hallucination\" nima?",
+    "code": null,
+    "options": {
+      "A": "Modelning internetdan topilgan manbalarni to'g'ri sitata qilib keltirishi",
+      "B": "Modelning ishonchli ohangda noto'g'ri yoki uydirma ma'lumot berishi",
+      "C": "Modelning bir xil savolga har safar aynan bir xil javob qaytarishi",
+      "D": "Modelning murakkab so'rovlarga javob berishni to'xtatib, xato xabarini ko'rsatishi"
+    },
+    "correct_answer": "B",
+    "explanation": "Model \"to'g'ri\" emas, \"ehtimolli\" javob beradi, shuning uchun ba'zan ishonch bilan xato gapiradi.",
+    "source": {
+      "file": "Week1_Introduction_UZ-gQpNlz.vnd.openxmlformats-officedocument.presentationml.presentation",
+      "topic": "Katta til modeli qanday ishlaydi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0003",
+    "subject": "Artificial Intelligence",
+    "topic": "Prompt",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Samarali promptning 5 elementidan \"Rol\" nimani belgilaydi?",
+    "code": null,
+    "options": {
+      "A": "AI qaysi modelda ishlashini",
+      "B": "Javobning tilini va uzunligini faqat",
+      "C": "Javobning uslubi va chuqurligini",
+      "D": "Natijaning fayl formatini faqat"
+    },
+    "correct_answer": "C",
+    "explanation": "\"Sen tajribali buxgaltersan\" kabi rol javob uslubi va chuqurligini belgilaydi.",
+    "source": {
+      "file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+      "topic": "Prompt – 5 element"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0004",
+    "subject": "Artificial Intelligence",
+    "topic": "AI ekotizimi",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Claude yordamchisini qaysi kompaniya yaratgan?",
+    "code": null,
+    "options": {
+      "A": "Microsoft",
+      "B": "Google",
+      "C": "OpenAI",
+      "D": "Anthropic"
+    },
+    "correct_answer": "D",
+    "explanation": "ChatGPT – OpenAI, Gemini – Google, Copilot – Microsoft, Claude – Anthropic.",
+    "source": {
+      "file": "Week1_Introduction_UZ-gQpNlz.vnd.openxmlformats-officedocument.presentationml.presentation",
+      "topic": "To'rt yetakchi yordamchi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0005",
+    "subject": "Artificial Intelligence",
+    "topic": "Modellar",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Claude oilasida \"kichik va tez\" model qaysi?",
+    "code": null,
+    "options": {
+      "A": "Haiku",
+      "B": "Gemini Flash",
+      "C": "Opus",
+      "D": "Sonnet"
+    },
+    "correct_answer": "A",
+    "explanation": "Haiku – kichik, tez; Sonnet – o'rta, kundalik; Opus – katta, chuqur.",
+    "source": {
+      "file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+      "topic": "Bir oila, uch model"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0006",
+    "subject": "Artificial Intelligence",
+    "topic": "Token va kontekst",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Token nima?",
+    "code": null,
+    "options": {
+      "A": "Modelning bir so'rovda qaytara oladigan javoblari soni (tarif chegarasi)",
+      "B": "So'zning bo'lagi (model matnni shunday bo'laklab \"ko'radi\")",
+      "C": "Foydalanuvchi hisobini tasdiqlash uchun beriladigan kirish kaliti",
+      "D": "Model o'rgatilgan matnlar to'plamining umumiy hajmi (so'zlar soni)"
+    },
+    "correct_answer": "B",
+    "explanation": "Token ≈ so'zning bo'lagi; kontekst oynasi esa model bir vaqtda ushlab turadigan matn hajmidir.",
+    "source": {
+      "file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+      "topic": "Token va kontekst oynasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0007",
+    "subject": "Artificial Intelligence",
+    "topic": "Mas'uliyatli foydalanish",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Ism va telefon raqami, baholar, tibbiy ma'lumot ma'ruzadagi qaysi ma'lumot toifasiga kiradi?",
+    "code": null,
+    "options": {
+      "A": "Maxfiy",
+      "B": "Ochiq",
+      "C": "Shaxsiy",
+      "D": "Ichki"
+    },
+    "correct_answer": "C",
+    "explanation": "Shaxsiy ma'lumot egasining roziligisiz va qonuniy asossiz AI'ga berilmaydi.",
+    "source": {
+      "file": "Week6_Responsible_UZ-5w_Px-.pptx",
+      "topic": "Ma'lumotlar toifalari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0008",
+    "subject": "Artificial Intelligence",
+    "topic": "Agentlar",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Chatdan farqli ravishda agentga siz nimani aytasiz?",
+    "code": null,
+    "options": {
+      "A": "Har bir qadamni ketma-ket aytib turasiz; agent faqat matn qaytaradi",
+      "B": "Faqat savolni yozasiz; agent bitta matnli javob qaytaradi, boshqa amal bajarmaydi",
+      "C": "Faqat natija formatini aytasiz; maqsadni agent o'zi taxmin qiladi",
+      "D": "Maqsadni; agent o'zi reja tuzib, qadamlarni bajaradi"
+    },
+    "correct_answer": "D",
+    "explanation": "Chat: savol → javob. Agent: maqsad → reja → harakatlar → natija.",
+    "source": {
+      "file": "Week5_Workflows_UZ-Y8ztad.pptx",
+      "topic": "Agent nima"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0009",
+    "subject": "Artificial Intelligence",
+    "topic": "Ma'lumot tahlili",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Tavsifiy analitika qaysi savolga javob beradi?",
+    "code": null,
+    "options": {
+      "A": "Nima bo'ldi?",
+      "B": "Nima bo'ladi?",
+      "C": "Nega bo'ldi?",
+      "D": "Nima qilish kerak?"
+    },
+    "correct_answer": "A",
+    "explanation": "Tavsifiy – nima bo'ldi; diagnostik – nega; bashoratli – nima bo'ladi; tavsiyaviy – nima qilish kerak.",
+    "source": {
+      "file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+      "topic": "Analitikaning to'rt turi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-EASY-0010",
+    "subject": "Artificial Intelligence",
+    "topic": "AI ta'limda",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Oraliqli takror (spaced repetition) usulining mohiyati nima?",
+    "code": null,
+    "options": {
+      "A": "Turli mavzularni bir seansda aralashtirib mashq qilish",
+      "B": "Materialni bir kunda emas, bir necha kunga bo'lib takrorlash",
+      "C": "Javobni o'qib chiqib, o'z so'zingiz bilan qaytarmasdan o'tib ketish",
+      "D": "Materialni imtihondan bir kecha oldin ketma-ket bir necha marta takrorlash"
+    },
+    "correct_answer": "B",
+    "explanation": "Ma'ruzadagi AI misoli: \"3 kundan keyin yana so'ra\".",
+    "source": {
+      "file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+      "topic": "O'rganish uchun 4 ilmiy usul"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

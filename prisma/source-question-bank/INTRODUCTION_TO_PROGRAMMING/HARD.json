@@ -1,0 +1,324 @@
+[
+  {
+    "id": "PROG-HARD-0001",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Nested while",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "i = 1\nwhile i <= 3:\n    j = 1\n    while j <= i:\n        print(i, j)\n        j += 1\n    i += 1",
+    "options": {
+      "A": "1 1\n2 1\n2 2\n3 1\n3 2\n3 3",
+      "B": "1 1\n2 1\n2 2\n3 1\n3 2\n3 3\n4 1",
+      "C": "1 1\n2 1\n3 1",
+      "D": "1 1\n1 2\n1 3\n2 1\n2 2\n3 1"
+    },
+    "correct_answer": "A",
+    "explanation": "Ichki sikl i marta ishlaydi: 1+2+3 = 6 qator.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "while"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0002",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Parsing + dict",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "line = \"Ali 90, Sara 85, John 78\"\nparts = line.split(\", \")\nnames = []\nscores = []\nfor part in parts:\n    name, score = part.split()\n    names.append(name)\n    scores.append(int(score))\ngrades = dict(zip(names, scores))\nprint(grades)\nfor idx, (name, score) in enumerate(grades.items(), start=1):\n    print(idx, name, \"->\", score)",
+    "options": {
+      "A": "{'Ali': 90, 'Sara': 85, 'John': 78}\n0 Ali -> 90\n1 Sara -> 85\n2 John -> 78",
+      "B": "{'Ali': 90, 'Sara': 85, 'John': 78}\n1 Ali -> 90\n2 Sara -> 85\n3 John -> 78",
+      "C": "{'Ali': '90', 'Sara': '85', 'John': '78'}\n1 Ali -> 90\n2 Sara -> 85\n3 John -> 78",
+      "D": "{'Ali': 90, 'Sara': 85}\n1 Ali -> 90\n2 Sara -> 85"
+    },
+    "correct_answer": "B",
+    "explanation": "int(score) qiymatlarni songa aylantiradi; enumerate 1 dan boshlanadi.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "enumerate"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0003",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "While + slicing",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "word = \"PYTHON\"\ni = 0\nwhile i < len(word):\n    j = 0\n    line = \"\"\n    while j <= i:\n        line += word[j]\n        j += 1\n    print(line.lower())\n    i += 1",
+    "options": {
+      "A": "p\npy\npyt\npyth\npytho",
+      "B": "P\nPY\nPYT\nPYTH\nPYTHO\nPYTHON",
+      "C": "p\npy\npyt\npyth\npytho\npython",
+      "D": "python\npython\npython\npython\npython\npython"
+    },
+    "correct_answer": "C",
+    "explanation": "Har qatorda so'zning birinchi i+1 ta harfi kichik harflarda chop etiladi.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "while"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0004",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Split, enumerate, f-string",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "data = [\"Ali-90\", \"Sara-85\", \"John-78\"]\nnames = []\nscores = []\nfor item in data:\n    name, score = item.split(\"-\")\n    names.append(name)\n    scores.append(int(score))\nfirst, *middle, last = names\nprint(first, last)\nprint(middle)\nfor i, (n, s) in enumerate(zip(names, scores), start=1):\n    print(f\"{i}) {n[:2]} -> {str(s)[:2]}\")",
+    "options": {
+      "A": "Ali John\n('Sara',)\n1) Al -> 90\n2) Sa -> 85\n3) Jo -> 78",
+      "B": "Ali John\n['Sara']\n1) Ali -> 90\n2) Sara -> 85\n3) John -> 78",
+      "C": "Ali Sara\n['John']\n0) Al -> 90\n1) Sa -> 85\n2) Jo -> 78",
+      "D": "Ali John\n['Sara']\n1) Al -> 90\n2) Sa -> 85\n3) Jo -> 78"
+    },
+    "correct_answer": "D",
+    "explanation": "first/last chekka, middle – ro'yxat; n[:2] ismning ikki harfi, str(s)[:2] ballning ikki raqami.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "enumerate"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0005",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Slice + join",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "sentence = \"I love learning Python\"\nwords = sentence.split()\nfor i in range(len(words)):\n    part = words[:i + 1]\n    print(\" \".join(part))",
+    "options": {
+      "A": "I\nI love\nI love learning\nI love learning Python",
+      "B": "I\nlove\nlearning\nPython",
+      "C": "I love learning Python\nlove learning Python\nlearning Python\nPython",
+      "D": "I\nI love\nI love learning"
+    },
+    "correct_answer": "A",
+    "explanation": "Har qadamda birinchi i+1 ta so'z birlashtiriladi.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "join"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0006",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Dict loop",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "names = [\"Ali\", \"Sara\", \"John\"]\nscores = [90, 85, 78]\ngrades = dict(zip(names, scores))\ngrades[\"Sara\"] = 95\ngrades[\"Bob\"] = 60\nfor name, score in grades.items():\n    if score >= 80:\n        print(name, \"OK\")\n    else:\n        print(name, \"LOW\")",
+    "options": {
+      "A": "Ali OK\nSara LOW\nJohn LOW\nBob LOW",
+      "B": "Ali OK\nSara OK\nJohn LOW\nBob LOW",
+      "C": "Ali OK\nSara OK\nJohn LOW\nBob OK",
+      "D": "Ali OK\nSara OK\nJohn OK\nBob LOW"
+    },
+    "correct_answer": "B",
+    "explanation": "Sara 95 ga yangilanadi; John 78 < 80 → LOW; Bob 60 → LOW.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "dict"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0007",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Slices",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "colors = \"red,green,blue,yellow\".split(\",\")\nfor i, color in enumerate(colors, start=1):\n    print(i, color[:3], \"*\".join(color[1:4]))",
+    "options": {
+      "A": "1 red r*e*d\n2 gre r*e*e\n3 blu l*u*e\n4 yel y*e*l",
+      "B": "1 red e*d*\n2 gre r*e*e\n3 blu l*u*e\n4 yel e*l*l",
+      "C": "1 red e*d\n2 gre r*e*e\n3 blu l*u*e\n4 yel e*l*l",
+      "D": "0 red e*d\n1 gre r*e*e\n2 blu l*u*e\n3 yel e*l*l"
+    },
+    "correct_answer": "C",
+    "explanation": "color[1:4] 1,2,3-indekslar; 'red'[1:4] = 'ed' → 'e*d'. join harflarni '*' bilan bog'laydi.",
+    "source": {
+      "file": "Intro to Pro Final Exam Examples.docx",
+      "topic": "slice"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0008",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Scope",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "x = 10\ndef f():\n    x = 5\n    return x\nprint(f(), x)",
+    "options": {
+      "A": "5 5",
+      "B": "10 10",
+      "C": "10 5",
+      "D": "5 10"
+    },
+    "correct_answer": "D",
+    "explanation": "Funksiya ichidagi x – lokal; global x o'zgarmaydi.",
+    "source": {
+      "file": "Return_Funksiya_doirasi_Scope_va_funksiyalardan_qiymat_qaytarish.docx",
+      "topic": "scope"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0009",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Lambda ternary",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "f = lambda a: \"even\" if a % 2 == 0 else \"odd\"\nprint([f(i) for i in range(4)])",
+    "options": {
+      "A": "['even', 'odd', 'even', 'odd']",
+      "B": "['odd', 'even', 'odd', 'even']",
+      "C": "['even', 'even', 'odd', 'odd']",
+      "D": "['even', 'odd', 'even']"
+    },
+    "correct_answer": "A",
+    "explanation": "range(4): 0,1,2,3 → even, odd, even, odd.",
+    "source": {
+      "file": "Lambda Ifodalari.docx",
+      "topic": "lambda"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0010",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "*args + **kwargs",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def person_info(*args, **kwargs):\n    print(args)\n    print(kwargs)\nperson_info(\"Aziz\", \"Dasturchi\", age=30, city=\"Samarqand\")",
+    "options": {
+      "A": "('Aziz', 'Dasturchi')\n('age', 30, 'city', 'Samarqand')",
+      "B": "('Aziz', 'Dasturchi')\n{'age': 30, 'city': 'Samarqand'}",
+      "C": "('Aziz', 'Dasturchi', 30, 'Samarqand')\n{}",
+      "D": "['Aziz', 'Dasturchi']\n{'age': 30, 'city': 'Samarqand'}"
+    },
+    "correct_answer": "B",
+    "explanation": "args – kortej, kwargs – lug'at.",
+    "source": {
+      "file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+      "topic": "kwargs"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0011",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Argument unpacking",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def multiply(a, b, c):\n    return a * b * c\nnums = [2, 3, 4]\nd = {\"a\": 2, \"b\": 3, \"c\": 5}\nprint(multiply(*nums), multiply(**d))",
+    "options": {
+      "A": "30 30",
+      "B": "24 24",
+      "C": "24 30",
+      "D": "24 10"
+    },
+    "correct_answer": "C",
+    "explanation": "*nums elementlarni pozitsion, **d kalit so'zli argument sifatida uzatadi: 24 va 30.",
+    "source": {
+      "file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+      "topic": "args"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0012",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "try/finally",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "def f(v):\n    try:\n        return 10 // v\n    except ZeroDivisionError:\n        return -1\n    finally:\n        print(\"fin\")\nprint(f(0))\nprint(f(5))",
+    "options": {
+      "A": "fin\n-1\nfin\n5",
+      "B": "fin\n-1\n2",
+      "C": "-1\nfin\n2\nfin",
+      "D": "fin\n-1\nfin\n2"
+    },
+    "correct_answer": "D",
+    "explanation": "finally return'dan oldin ham bajariladi; 10 // 5 = 2.",
+    "source": {
+      "file": "Exception Handling Full.docx",
+      "topic": "finally"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0013",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "Dict of lists",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "words = ['bat', 'cat', 'dog', 'kiwi', 'pear', 'apple', 'banana']\nd = {}\nfor w in words:\n    if len(w) not in d:\n        d[len(w)] = []\n    d[len(w)].append(w)\nprint(d)",
+    "options": {
+      "A": "{3: ['bat', 'cat', 'dog'], 4: ['kiwi', 'pear'], 5: ['apple'], 6: ['banana']}",
+      "B": "{3: ['bat', 'cat', 'dog'], 4: ['kiwi', 'pear'], 5: ['apple', 'banana']}",
+      "C": "{3: ['bat', 'cat', 'dog'], 4: ['kiwi'], 5: ['pear', 'apple'], 6: ['banana']}",
+      "D": "{'bat': 3, 'cat': 3, 'dog': 3, 'kiwi': 4, 'pear': 4, 'apple': 5, 'banana': 6}"
+    },
+    "correct_answer": "A",
+    "explanation": "So'z uzunligi bo'yicha guruhlash.",
+    "source": {
+      "file": "Midterm savollar.docx",
+      "topic": "dict"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  },
+  {
+    "id": "PROG-HARD-0014",
+    "subject": "Introduction to Programming (Python)",
+    "topic": "for-else",
+    "difficulty": "hard",
+    "language": "uz",
+    "question": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+    "code": "for i in range(10):\n    if i == 7:\n        break\nelse:\n    print(\"no break\")\nprint(\"end\", i)",
+    "options": {
+      "A": "no break\nend 9",
+      "B": "end 7",
+      "C": "no break\nend 7",
+      "D": "end 9"
+    },
+    "correct_answer": "B",
+    "explanation": "break ishlagani uchun else bajarilmaydi; i = 7 da to'xtaydi.",
+    "source": {
+      "file": "Nested loop nima_ UZB.docx",
+      "topic": "for-else"
+    },
+    "verification_status": "verified_code_executed",
+    "supplementary": false
+  }
+]

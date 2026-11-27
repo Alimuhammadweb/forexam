@@ -1,0 +1,73 @@
+{
+  "id": "t-business-communication-ishga-joylashish",
+  "name": "Ishga joylashish",
+  "order": 5,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "BIZ-EASY-0007",
+        "text": "Intervyuda STAR texnikasidagi harflar nimani anglatadi?",
+        "options": [
+          "Skill, Talent, Ambition, Reward",
+          "Situation, Task, Action, Result",
+          "Strategy, Tactic, Analysis, Review",
+          "Start, Think, Act, Reflect"
+        ],
+        "correct": 1,
+        "explanation": "STAR: vaziyat, vazifa, harakat va natija – tajribani real misol bilan asoslash usuli.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "STAR texnikasi",
+        "sourceFile": "12-maruza_Ishga joylashish.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "BIZ-MEDIUM-0010",
+        "text": "Texnik intervyu (Technical Interview) asosan nimani sinovdan o'tkazadi?",
+        "options": [
+          "Nomzodning shaxsiyati va motivatsiyasini",
+          "Kompaniya haqidagi umumiy ma'lumotlarini",
+          "Bilim va amaliy ko'nikmalarni (dasturlash tushunchalari, DSA, ma'lumotlar bazasi so'rovlari)",
+          "Kiyinish madaniyatini"
+        ],
+        "correct": 2,
+        "explanation": "HR intervyu shaxsiyat va motivatsiyaga, texnik intervyu bilim va amaliy ko'nikmalarga e'tibor qaratadi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Intervyu turlari",
+        "sourceFile": "12-maruza_Ishga joylashish.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": [
+      {
+        "id": "BIZ-FINAL-0007",
+        "text": "Nomzod intervyuda: \"Loyihamizda server tez-tez ishdan chiqardi. Men backend mas'uli edim. Keshlashni joriy qildim. Natijada javob vaqti ikki barobar qisqardi.\" dedi. STAR bo'yicha \"Keshlashni joriy qildim\" qaysi elementga mos?",
+        "options": [
+          "Situation (vaziyat)",
+          "Result (natija)",
+          "Task (vazifa)",
+          "Action (harakat)"
+        ],
+        "correct": 3,
+        "explanation": "Situation – server muammosi; Task – backend mas'uliyati; Action – keshlash; Result – javob vaqti 2 barobar qisqargani.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "STAR texnikasi",
+        "sourceFile": "12-maruza_Ishga joylashish.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-business-communication-final"
+      }
+    ]
+  }
+}

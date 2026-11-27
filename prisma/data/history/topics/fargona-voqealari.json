@@ -1,0 +1,31 @@
+{
+  "id": "t-history-fargona-voqealari",
+  "name": "Farg'ona voqealari",
+  "order": 16,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "HIST-HARD-0003",
+        "text": "Ma'ruzada Farg'ona voqealarining sabablari sifatida ko'rsatilgan omil qaysi?",
+        "options": [
+          "O'zbek tiliga davlat tili maqomining berilishi",
+          "Farg'ona vodiysi aholisining og'ir ijtimoiy-iqtisodiy ahvoli va ishsizlik",
+          "Mustaqillik deklaratsiyasining qabul qilinishi",
+          "GKChPning tuzilishi"
+        ],
+        "correct": 1,
+        "explanation": "Deklaratsiya (1990) va GKChP (1991) 1989-yildagi voqealardan keyin sodir bo'lgan, shuning uchun sabab bo'la olmaydi. Ma'ruzada ijtimoiy-iqtisodiy ahvol va ishsizlik asosiy sabab deb ko'rsatilgan.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Farg'ona voqealari",
+        "sourceFile": "4-мавзу ппти миллат умиди универ.ppt",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

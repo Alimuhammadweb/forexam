@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-nested-loop-pattern",
+  "name": "Nested loop pattern",
+  "order": 52,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0006",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "1\n12\n123\n1234",
+          "1\n12\n123",
+          "1\n22\n333",
+          "0\n01\n012"
+        ],
+        "correct": 1,
+        "explanation": "Har qatorda 1 dan i gacha raqamlar.",
+        "code": "for i in range(1, 4):\n    line = \"\"\n    for j in range(i):\n        line += str(j + 1)\n    print(line)",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "nested",
+        "sourceFile": "Nested loop nima_ UZB.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

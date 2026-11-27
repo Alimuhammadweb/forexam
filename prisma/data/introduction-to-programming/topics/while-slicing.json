@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-while-slicing",
+  "name": "While + slicing",
+  "order": 23,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0003",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "p\npy\npyt\npyth\npytho",
+          "P\nPY\nPYT\nPYTH\nPYTHO\nPYTHON",
+          "p\npy\npyt\npyth\npytho\npython",
+          "python\npython\npython\npython\npython\npython"
+        ],
+        "correct": 2,
+        "explanation": "Har qatorda so'zning birinchi i+1 ta harfi kichik harflarda chop etiladi.",
+        "code": "word = \"PYTHON\"\ni = 0\nwhile i < len(word):\n    j = 0\n    line = \"\"\n    while j <= i:\n        line += word[j]\n        j += 1\n    print(line.lower())\n    i += 1",
+        "sourceLevel": "hard",
+        "sourceTopic": "while",
+        "sourceFile": "Intro to Pro Final Exam Examples.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

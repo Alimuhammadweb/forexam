@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "HIST-EASY-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1370-yilgacha Movarounnahrni birlashtirib"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "dargoh va vazirlik"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "devonbegi (bosh vazir)"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "tashkil topayotgan davlatning nomi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1-sentyabr",
+      "mustaqillik kuni"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "yanaev boshchiligida"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "shoir abdulla oripov"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "7- Mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "5 yildan 7 yilga"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EASY-0009",
+    "status": "verified_against_lecture_text",
+    "source_file": "1 mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "karimov i.a. tarixiy xotirasiz kelajak yo'q"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "1 mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "sinxron tadqiqot usuli"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "1 mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "soxtalashtirilgan tarixni o'z o'rniga qo'yish"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "harbiy-demokratik tipdagi konfederasiya"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1127-1156 yillarda xukmronlik qilgan otsiz"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "mahmud boshchilik qiladi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "gandimiyon qishlog'ida"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "protektoratga"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-мавзу ппти миллат умиди универ.ppt",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "400 dan ortiq kishi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0009",
+    "status": "verified_against_lecture_text",
+    "source_file": "10-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ikki bolali oilalarga",
+      "eng kam ish haqining 60%i"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-MEDIUM-0010",
+    "status": "verified_against_lecture_text",
+    "source_file": "7- Mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "quyi palata – qonunchilik palatasida 150 deputat"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1918 yil 30 aprelda rossiya sovet federatsiyasi turkiston avtonom",
+      "1920 yilning 6-8 oktyabr",
+      "1925 yil may oyida",
+      "28 noyabrda tashkil topayotgan davlatning nomi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-мавзу ппти миллат умиди универ.ppt",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1990 yil 24 martda",
+      "1990 yil 20 iyunda",
+      "1991 yil avgust voqealari"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-мавзу ппти миллат умиди универ.ppt",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "og'ir ijtimoiy-iqtisodiy ahvoli",
+      "ishsizlik"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "7- Mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "100 nafardan 65 nafarga",
+      "4 nafardan senator saylanadi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "7- Mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "100 nafardan 65 nafarga",
+      "(150 nafar)"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "10-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "uch bolali oilalarga",
+      "eng kam ish haqining 80%i"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "10-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1990-yilda 67 yoshni tashkil etgan",
+      "2015-yilda 74 yoshni"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-HARD-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "6 мавзу слайд иктисод.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "Биринчи – иқтисодиётнинг мафкурадан холилиги"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EXPERT-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "po'latxon boshchiligidagi 1873-yilda ko'tarilgan qo'zg'olon 1876-yilda bostirildi",
+      "zirabuloqda rus qo'shinlaridan yengilgandan",
+      "raim harbiy qal'asi"
+    ],
+    "external_check": "Tashkent 1865 (context only, no date asked)"
+  },
+  {
+    "id": "HIST-EXPERT-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1991-yil 31-avgust kuni",
+      "navbatdan tashqari oltinchi sessiyasi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EXPERT-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "10-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1994-yil 24-avgustda prezidentning"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EXPERT-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "7- Mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1995-yil 18-fevralda",
+      "1995-yil 3-iyunda",
+      "2003-yil 15-noyabrda",
+      "2008-yil avgustda"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EXPERT-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "7- Mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "hokimni lavozimga tasdiqlash",
+      "mahalliy budjetni shakllantirish va ijro etish"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-EXPERT-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-мавзу ппти миллат умиди универ.ppt",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1984 yil 23 iyunda",
+      "1989 yil 21 oktyabrda"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-FINAL-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "turkiston muxtoriyati bolsheviklar tomonidan ma'qullanmadi",
+      "1918 yil 30 yanvarda turkiston xks muxtoriyat hukumatini tugatish uchun harbiy harakatlar boshladi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-FINAL-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-mavzu tarix.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "bo'lib tashla hukumronlik qil"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-FINAL-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-мавзу ппти миллат умиди универ.ppt",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "qonunga xilof ko'rsatmalarni bajarish mumkin emas",
+      "mustaqillikka erishish yo'li o'zgarmasligi haqida bayonot"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-FINAL-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "boqimandalik kayfiyatiga"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-FINAL-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "7- Mavzu ppt millat umidi.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "88,61% ovoz",
+      "80,12% ovoz",
+      "87,05 foiz ovoz"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "HIST-FINAL-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-мавзу ппти миллат умиди универ.ppt",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "muttasil yuqori hajmlarda olindi",
+      "paxta yakkahokimligi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ikki yoki undan ortiq shaxslar o'rtasida axborot almashish jarayoni"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "maqsadlilik"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "muloqotning chiziqli modeli"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-maruza_six_thinking hat.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "raqamlar va faktlar"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-maruza_six_thinking hat.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "jarayonni boshqarish"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "7-maruza_personal_development.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "kuchli va zaif tomonlarini (strengths and weakness)"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "12-maruza_Ishga joylashish.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "t – task: o'z rolingiz"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "muhimligi va shoshilinchligiga qarab"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0009",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "natijalarning 80 foizi 20 foiz sabablardan"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EASY-0010",
+    "status": "verified_against_lecture_text",
+    "source_file": "8-maruza_OralPresentation.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ethos",
+      "pathos",
+      "logos"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "muayyan bir harakatni bajarishini talab qilish maqsadida"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-maruza_Muloqot turlari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "mimika (yuz ifodalari)"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-maruza_Biznesda_Muloqot_tusiqlari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "atamalarning ikki xil ma'nosi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-maruza_Biznesda_Muloqot_tusiqlari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "muhim yig'ilishlarni shovqinsiz muhitga"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "8-maruza_OralPresentation.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "pathos"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "8-maruza_OralPresentation.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ethos"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-maruza_six_thinking hat.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "yashil shlyapa - ijodiy yondoshuv"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "shoshilinch, lekin muhim emas (topshir)"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0009",
+    "status": "verified_against_lecture_text",
+    "source_file": "9-maruza_Written_communication.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "yozuvni keyinroq tahrirlash"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-MEDIUM-0010",
+    "status": "verified_against_lecture_text",
+    "source_file": "12-maruza_Ishga joylashish.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "bilim va amaliy ko'nikmalarni sinovdan o'tkazadi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-maruza_six_thinking hat.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "yechimni aniqlash blue, white, black, green, blue"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ijtimoiy tarmoqlarda behuda yurish",
+      "uzoq muddatli maqsadlar"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "time-bound",
+      "measurable"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "muloqot qayta aloqaga asoslangan, rivojlanayotgan va dinamik jarayondir"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "2-maruza_Biznesda_Muloqot_tusiqlari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "standart platforma va protokollarni joriy etish",
+      "zaxira rejalar"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "8-maruza_OralPresentation.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "maxsus terminlar ma'nosini tushuntirib o'tirishga hojat yo'q"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-maruza_tanqidiy_fikrlash.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "3. tahlil va taqqoslash 4. xulosa chiqarish"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-HARD-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "9-maruza_Written_communication.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "3. talab qiluvchi yozma muloqot"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EXPERT-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-maruza_six_thinking hat.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "strategik rejalashtirish blue, yellow, black, white, blue, green, blue"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EXPERT-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "7-maruza_personal_development.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "boshqalarda bor qaysi tajriba, resurs yoki aloqa sizda yetishmaydi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EXPERT-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-maruza_six_thinking hat.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "sariq shlyapa - mantiqiy ijobiy",
+      "qora shlyapa - tanqidiy fikrlashdir",
+      "bunga dalil kerak emas"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EXPERT-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "3-maruza_Muloqot turlari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "imloviy xatolarga yo'l qo'ymaslik, qisqartmalardan foydalanmaslik"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EXPERT-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "mijozlarning 20% i daromadning 80% ini beradi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-EXPERT-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "shovqin - xabarni yuborilgan narsa sifatida qabul qiluvchiga etib borishiga"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-FINAL-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "shoshilinch va muhim (darhol bajar)",
+      "muhim, lekin shoshilinch emas (rejalashtir)",
+      "shoshilinch ham, muhim ham emas (o'chir)"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-FINAL-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "8-maruza_OralPresentation.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "logos",
+      "ethos",
+      "pathos"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-FINAL-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "5-maruza_six_thinking hat.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "blue, red, white, yellow, black, green, blue"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-FINAL-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "9-maruza_Written_communication.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "misollar: ma'lumotnoma",
+      "misollar: buyruq",
+      "misollar: shartnoma"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-FINAL-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "4-maruza_tanqidiy_fikrlash.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "muvozanatli yondashuv"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-FINAL-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "6-maruza_TIME-MANAGEMENT.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "chegaralaringizni qabul qiling"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "BIZ-FINAL-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "12-maruza_Ishga joylashish.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "a – action: nima amal bajarganingizni tushuntiring"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week1_Introduction_UZ-gQpNlz.vnd.openxmlformats-officedocument.presentationml.presentation",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "yangi matn, kod, rasm yaratadi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week1_Introduction_UZ-gQpNlz.vnd.openxmlformats-officedocument.presentationml.presentation",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ba'zan ishonch bilan xato gapiradi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "javob uslubi va chuqurligini belgilaydi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week1_Introduction_UZ-gQpNlz.vnd.openxmlformats-officedocument.presentationml.presentation",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "anthropic"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "haiku — kichik, tez"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "so'zning bo'lagi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week6_Responsible_UZ-5w_Px-.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ism+telefon, baholar, tibbiy ma'lumot, pasport"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week5_Workflows_UZ-Y8ztad.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "siz maqsadni aytasiz"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0009",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "nima bo'ldi?"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EASY-0010",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "bir kunda emas, bir necha kunda"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "uydirma manba"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1000 ta mijoz sharhini"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "vazifa o'zgarganda — yangi chat"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "manbani oching"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "past xavf"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week6_Responsible_UZ-5w_Px-.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "shartnomalar, moliyaviy natijalar, kod, parollar"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "kerak emas"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week5_Workflows_UZ-Y8ztad.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "takroriy + past xavf"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0009",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "misol — uslub, uzunlik va tuzilmani so'zsiz tushuntiradi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0010",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "xato qimmat — talaba taqdiriga ta'sir"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-MEDIUM-0011",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "javob emas, savol"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "32 000 so'm",
+      "36 000 so'm"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week6_Responsible_UZ-5w_Px-.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "prompt → kontekst → ma'lumot → model"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week5_Workflows_UZ-Y8ztad.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "tasdiqlash, yuborish, to'lov"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week5_Workflows_UZ-Y8ztad.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "maqsad",
+      "chegara",
+      "tekshirish nuqtasi",
+      "natija formati"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week6_Responsible_UZ-5w_Px-.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "tarixiy ma'lumot shunday edi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week8_Learning_Seminar_UZ-X2L5OC8fnJ6x (2).docx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "uzunlik: matn 2"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "korrelyatsiya sabab emas"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-HARD-0008",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "50 sahifali shartnomani tahlil qilib xavflarni topish"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EXPERT-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week6_Responsible_UZ-5w_Px-.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ism o'rniga ‘talaba a’"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EXPERT-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week5_Workflows_UZ-Y8ztad.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "1",
+      "yig'ish",
+      "tahlil",
+      "qoralama",
+      "tekshirish",
+      "format"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EXPERT-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "bu suhbat uchun signal, hukm emas"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EXPERT-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "haftalik portfolioni o'z vaqtida topshirgan talabalar ulushi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EXPERT-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week6_Responsible_UZ-5w_Px-.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "deklaratsiyasiz ai matni"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EXPERT-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "tartib testi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-EXPERT-0007",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week3_Evaluation_UZ-s9BP7F.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "ai o'z uydirmasini ‘tasdiqlay’ oladi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-FINAL-0001",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "katta vazifa — bitta prompt emas, bosqichlar zanjiri"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-FINAL-0002",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "takrorlanadigan ish: har hafta bir xil turdagi vazifa"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-FINAL-0003",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "‘bilish illyuziyasi’"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-FINAL-0004",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "uzunroq javob — yuqoriroq baho",
+      "xato qimmat — talaba taqdiriga ta'sir"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-FINAL-0005",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "s001"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "AI-FINAL-0006",
+    "status": "verified_against_lecture_text",
+    "source_file": "Week5_Workflows_UZ-Y8ztad.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "qaytarib bo'lmaydigan amaldan oldin"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "PROG-EASY-0001",
+    "status": "verified_code_executed",
+    "source_file": "Examples Split, Join, and Slices.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "Python\n5",
+    "topic_keyword_found_in_source": "split"
+  },
+  {
+    "id": "PROG-EASY-0002",
+    "status": "verified_code_executed",
+    "source_file": "Examples Split, Join, and Slices.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "a-b-c",
+    "topic_keyword_found_in_source": "join"
+  },
+  {
+    "id": "PROG-EASY-0003",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "Progra",
+    "topic_keyword_found_in_source": "s[0:6]"
+  },
+  {
+    "id": "PROG-EASY-0004",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "London - Alice",
+    "topic_keyword_found_in_source": "name, age, job, city = data"
+  },
+  {
+    "id": "PROG-EASY-0005",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "Not found",
+    "topic_keyword_found_in_source": "get"
+  },
+  {
+    "id": "PROG-EASY-0006",
+    "status": "verified_code_executed",
+    "source_file": "Examples Unpacking, Enumeration, and the zip Function.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "5 Mike\n6 Peter",
+    "topic_keyword_found_in_source": "enumerate"
+  },
+  {
+    "id": "PROG-EASY-0007",
+    "status": "verified_code_executed",
+    "source_file": "Examples and Tasks For Loop.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "2\n5\n8",
+    "topic_keyword_found_in_source": "range"
+  },
+  {
+    "id": "PROG-EASY-0008",
+    "status": "verified_code_executed",
+    "source_file": "To‘plamlar (Sets) - Lesson 11.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "3",
+    "topic_keyword_found_in_source": "unikal"
+  },
+  {
+    "id": "PROG-EASY-0009",
+    "status": "verified_code_executed",
+    "source_file": "To‘plamlar (Sets) - Lesson 11.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "<class 'dict'>",
+    "topic_keyword_found_in_source": "set()"
+  },
+  {
+    "id": "PROG-EASY-0010",
+    "status": "verified_code_executed",
+    "source_file": "Lambda Ifodalari.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "8",
+    "topic_keyword_found_in_source": "lambda"
+  },
+  {
+    "id": "PROG-EASY-0011",
+    "status": "verified_code_executed",
+    "source_file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "orange apple apple",
+    "topic_keyword_found_in_source": "replace"
+  },
+  {
+    "id": "PROG-EASY-0012",
+    "status": "verified_code_executed",
+    "source_file": "Return_Funksiya_doirasi_Scope_va_funksiyalardan_qiymat_qaytarish.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured exception class.",
+    "executed_result": "NameError: name 'greeting' is not defined",
+    "topic_keyword_found_in_source": "scope"
+  },
+  {
+    "id": "PROG-EASY-0013",
+    "status": "verified_against_lecture_text",
+    "source_file": "Python’da Fayllar bilan Ishlash.docx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "agar fayl mavjud bo'lsa xato beradi"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "PROG-EASY-0014",
+    "status": "verified_against_lecture_text",
+    "source_file": "Exception Handling Full.docx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "the try block lets you test a block of code for errors"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "PROG-MEDIUM-0001",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[20, 30]",
+    "topic_keyword_found_in_source": "first, *middle"
+  },
+  {
+    "id": "PROG-MEDIUM-0002",
+    "status": "verified_code_executed",
+    "source_file": "Examples Unpacking, Enumeration, and the zip Function.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "Ali 90\nSara 85\nJohn 78",
+    "topic_keyword_found_in_source": "zip"
+  },
+  {
+    "id": "PROG-MEDIUM-0003",
+    "status": "verified_code_executed",
+    "source_file": "Nested loop nima_ UZB.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "6",
+    "topic_keyword_found_in_source": "for j in range(i + 1)"
+  },
+  {
+    "id": "PROG-MEDIUM-0004",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "n = 4\nn = 3\nn = 2\nafter loop: 2",
+    "topic_keyword_found_in_source": "break"
+  },
+  {
+    "id": "PROG-MEDIUM-0005",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "4 88 True",
+    "topic_keyword_found_in_source": "grades"
+  },
+  {
+    "id": "PROG-MEDIUM-0006",
+    "status": "verified_code_executed",
+    "source_file": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "['Mary', 'Richard', 'Noah', 'Kate']",
+    "topic_keyword_found_in_source": "title()"
+  },
+  {
+    "id": "PROG-MEDIUM-0007",
+    "status": "verified_code_executed",
+    "source_file": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[0, 4, 16]",
+    "topic_keyword_found_in_source": "comprehension"
+  },
+  {
+    "id": "PROG-MEDIUM-0008",
+    "status": "verified_code_executed",
+    "source_file": "Midterm savollar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[1, 2, 5, 6]",
+    "topic_keyword_found_in_source": "simmetrik farqi"
+  },
+  {
+    "id": "PROG-MEDIUM-0009",
+    "status": "verified_code_executed",
+    "source_file": "To‘plamlar (Sets) - Lesson 11.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[2, 3] [1, 2, 3, 4]",
+    "topic_keyword_found_in_source": "to'plam"
+  },
+  {
+    "id": "PROG-MEDIUM-0010",
+    "status": "verified_code_executed",
+    "source_file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "tuple",
+    "topic_keyword_found_in_source": "kortej"
+  },
+  {
+    "id": "PROG-MEDIUM-0011",
+    "status": "verified_code_executed",
+    "source_file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "dict",
+    "topic_keyword_found_in_source": "lug'at"
+  },
+  {
+    "id": "PROG-MEDIUM-0012",
+    "status": "verified_code_executed",
+    "source_file": "Examples_Returning_Values_from_Functions.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "None",
+    "topic_keyword_found_in_source": "return"
+  },
+  {
+    "id": "PROG-MEDIUM-0013",
+    "status": "verified_code_executed",
+    "source_file": "Exception Handling Full.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "ok 7\ndone",
+    "topic_keyword_found_in_source": "finally"
+  },
+  {
+    "id": "PROG-MEDIUM-0014",
+    "status": "verified_code_executed",
+    "source_file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "True False 1",
+    "topic_keyword_found_in_source": "isalpha"
+  },
+  {
+    "id": "PROG-MEDIUM-0015",
+    "status": "verified_against_lecture_text",
+    "source_file": "Lecture 7 - Split, Join, and Slices.pptx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "only join collections of strings"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "PROG-MEDIUM-0016",
+    "status": "verified_against_lecture_text",
+    "source_file": "Lambda Ifodalari.docx",
+    "method": "Lecture-text cross-check: every quoted fragment below was found verbatim (after whitespace/apostrophe/case normalisation) in the extracted text of the source file.",
+    "evidence_fragments_found": [
+      "faqat bitta ifoda"
+    ],
+    "external_check": "none"
+  },
+  {
+    "id": "PROG-HARD-0001",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "1 1\n2 1\n2 2\n3 1\n3 2\n3 3",
+    "topic_keyword_found_in_source": "while"
+  },
+  {
+    "id": "PROG-HARD-0002",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "{'Ali': 90, 'Sara': 85, 'John': 78}\n1 Ali -> 90\n2 Sara -> 85\n3 John -> 78",
+    "topic_keyword_found_in_source": "grades"
+  },
+  {
+    "id": "PROG-HARD-0003",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "p\npy\npyt\npyth\npytho\npython",
+    "topic_keyword_found_in_source": "word"
+  },
+  {
+    "id": "PROG-HARD-0004",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "Ali John\n['Sara']\n1) Al -> 90\n2) Sa -> 85\n3) Jo -> 78",
+    "topic_keyword_found_in_source": "first, *middle"
+  },
+  {
+    "id": "PROG-HARD-0005",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "I\nI love\nI love learning\nI love learning Python",
+    "topic_keyword_found_in_source": "words[:i"
+  },
+  {
+    "id": "PROG-HARD-0006",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "Ali OK\nSara OK\nJohn LOW\nBob LOW",
+    "topic_keyword_found_in_source": "grades"
+  },
+  {
+    "id": "PROG-HARD-0007",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "1 red e*d\n2 gre r*e*e\n3 blu l*u*e\n4 yel e*l*l",
+    "topic_keyword_found_in_source": "color[:3]"
+  },
+  {
+    "id": "PROG-HARD-0008",
+    "status": "verified_code_executed",
+    "source_file": "Return_Funksiya_doirasi_Scope_va_funksiyalardan_qiymat_qaytarish.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "5 10",
+    "topic_keyword_found_in_source": "scope"
+  },
+  {
+    "id": "PROG-HARD-0009",
+    "status": "verified_code_executed",
+    "source_file": "Lambda Ifodalari.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "['even', 'odd', 'even', 'odd']",
+    "topic_keyword_found_in_source": "even"
+  },
+  {
+    "id": "PROG-HARD-0010",
+    "status": "verified_code_executed",
+    "source_file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "('Aziz', 'Dasturchi')\n{'age': 30, 'city': 'Samarqand'}",
+    "topic_keyword_found_in_source": "person_info"
+  },
+  {
+    "id": "PROG-HARD-0011",
+    "status": "verified_code_executed",
+    "source_file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "24 30",
+    "topic_keyword_found_in_source": "multiply"
+  },
+  {
+    "id": "PROG-HARD-0012",
+    "status": "verified_code_executed",
+    "source_file": "Exception Handling Full.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "fin\n-1\nfin\n2",
+    "topic_keyword_found_in_source": "finally"
+  },
+  {
+    "id": "PROG-HARD-0013",
+    "status": "verified_code_executed",
+    "source_file": "Midterm savollar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "{3: ['bat', 'cat', 'dog'], 4: ['kiwi', 'pear'], 5: ['apple'], 6: ['banana']}",
+    "topic_keyword_found_in_source": "so'z uzunligi"
+  },
+  {
+    "id": "PROG-HARD-0014",
+    "status": "verified_code_executed",
+    "source_file": "Nested loop nima_ UZB.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "end 7",
+    "topic_keyword_found_in_source": "for-else"
+  },
+  {
+    "id": "PROG-EXPERT-0001",
+    "status": "verified_code_executed",
+    "source_file": "To‘plamlar (Sets) - Lesson 11.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured exception class.",
+    "executed_result": "TypeError: unhashable type: 'set'",
+    "topic_keyword_found_in_source": "nested_sets"
+  },
+  {
+    "id": "PROG-EXPERT-0002",
+    "status": "verified_code_executed",
+    "source_file": "Examples_Returning_Values_from_Functions.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "1",
+    "topic_keyword_found_in_source": "return"
+  },
+  {
+    "id": "PROG-EXPERT-0003",
+    "status": "verified_code_executed",
+    "source_file": "_Dictionary (lug‘at) nima_ UZB.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "None",
+    "topic_keyword_found_in_source": "simpsons.sort()"
+  },
+  {
+    "id": "PROG-EXPERT-0004",
+    "status": "verified_code_executed",
+    "source_file": "Examples Unpacking, Enumeration, and the zip Function.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured exception class.",
+    "executed_result": "TypeError: 'tuple' object does not support item assignment",
+    "topic_keyword_found_in_source": "tuple"
+  },
+  {
+    "id": "PROG-EXPERT-0005",
+    "status": "verified_code_executed",
+    "source_file": "Midterm savollar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[[1, 4], [9, 16]]",
+    "topic_keyword_found_in_source": "matritsa"
+  },
+  {
+    "id": "PROG-EXPERT-0006",
+    "status": "verified_code_executed",
+    "source_file": "Midterm savollar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "['hi', 'python']",
+    "topic_keyword_found_in_source": "juft uzunlik"
+  },
+  {
+    "id": "PROG-EXPERT-0007",
+    "status": "verified_code_executed",
+    "source_file": "Python_ning_O'rnatilgan_Kutubxonalari_import_Modullari_To'liq_Ro'yxati.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[('banan', 3)]",
+    "topic_keyword_found_in_source": "counter = counter(data)"
+  },
+  {
+    "id": "PROG-EXPERT-0008",
+    "status": "verified_code_executed",
+    "source_file": "Exception Handling Full.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "name",
+    "topic_keyword_found_in_source": "a_ist"
+  },
+  {
+    "id": "PROG-EXPERT-0009",
+    "status": "verified_code_executed",
+    "source_file": "Exception Handling Full.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "welcome\nto\ndatagy\nIndexError",
+    "topic_keyword_found_in_source": "range(len(a_list) + 1)"
+  },
+  {
+    "id": "PROG-EXPERT-0010",
+    "status": "verified_code_executed",
+    "source_file": "Examples Unpacking, Enumeration, and the zip Function.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[(1, ('a', 1)), (2, ('b', 2))]",
+    "topic_keyword_found_in_source": "zip"
+  },
+  {
+    "id": "PROG-EXPERT-0011",
+    "status": "verified_code_executed",
+    "source_file": "Lambda Ifodalari.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[True, False, True]",
+    "topic_keyword_found_in_source": "is_palindrome"
+  },
+  {
+    "id": "PROG-EXPERT-0012",
+    "status": "verified_code_executed",
+    "source_file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "CBA",
+    "topic_keyword_found_in_source": "replace"
+  },
+  {
+    "id": "PROG-EXPERT-0013",
+    "status": "verified_code_executed",
+    "source_file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "False True",
+    "topic_keyword_found_in_source": "any()"
+  },
+  {
+    "id": "PROG-EXPERT-0014",
+    "status": "verified_code_executed",
+    "source_file": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "7.5 3",
+    "topic_keyword_found_in_source": "abs("
+  },
+  {
+    "id": "PROG-FINAL-0001",
+    "status": "verified_code_executed",
+    "source_file": "_Dictionary (lug‘at) nima_ UZB.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "{'red': 3, 'blue': 2, 'green': 1}\nred 3",
+    "topic_keyword_found_in_source": "get("
+  },
+  {
+    "id": "PROG-FINAL-0002",
+    "status": "verified_code_executed",
+    "source_file": "Intro to Pro Final Exam Examples.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "['Ali', 'Sara']\n84.3",
+    "topic_keyword_found_in_source": "grades"
+  },
+  {
+    "id": "PROG-FINAL-0003",
+    "status": "verified_code_executed",
+    "source_file": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "6 12",
+    "topic_keyword_found_in_source": "kwargs"
+  },
+  {
+    "id": "PROG-FINAL-0004",
+    "status": "verified_code_executed",
+    "source_file": "To‘plamlar (Sets) - Lesson 11.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "[2, 3, 6]",
+    "topic_keyword_found_in_source": "set"
+  },
+  {
+    "id": "PROG-FINAL-0005",
+    "status": "verified_code_executed",
+    "source_file": "Exception Handling Full.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "skip x\nzero\n30",
+    "topic_keyword_found_in_source": "ZeroDivisionError"
+  },
+  {
+    "id": "PROG-FINAL-0006",
+    "status": "verified_code_executed",
+    "source_file": "Nested loop nima_ UZB.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "1\n12\n123",
+    "topic_keyword_found_in_source": "nested"
+  },
+  {
+    "id": "PROG-FINAL-0007",
+    "status": "verified_code_executed",
+    "source_file": "Nested loop nima_ UZB.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "23",
+    "topic_keyword_found_in_source": "grid"
+  },
+  {
+    "id": "PROG-FINAL-0008",
+    "status": "verified_code_executed",
+    "source_file": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "{'Ali': 'OK', 'Bob': 'LOW'}\n{'Ali': 'LOW', 'Bob': 'LOW'}",
+    "topic_keyword_found_in_source": "comprehension"
+  },
+  {
+    "id": "PROG-FINAL-0009",
+    "status": "verified_code_executed",
+    "source_file": "Examples_Returning_Values_from_Functions.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "2",
+    "topic_keyword_found_in_source": "return"
+  },
+  {
+    "id": "PROG-FINAL-0010",
+    "status": "verified_code_executed",
+    "source_file": "Lambda Ifodalari.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "['madam', 'level', 'noon']",
+    "topic_keyword_found_in_source": "is_palindrome"
+  },
+  {
+    "id": "PROG-FINAL-0011",
+    "status": "verified_code_executed",
+    "source_file": "Python’da Fayllar bilan Ishlash.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "['hello', 'world']",
+    "topic_keyword_found_in_source": "open("
+  },
+  {
+    "id": "PROG-FINAL-0012",
+    "status": "verified_code_executed",
+    "source_file": "Python_ning_O'rnatilgan_Kutubxonalari_import_Modullari_To'liq_Ro'yxati.docx",
+    "method": "Code executed with Python 3.12.3; the correct option is the captured stdout.",
+    "executed_result": "4.0 3",
+    "topic_keyword_found_in_source": "math"
+  }
+]

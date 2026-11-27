@@ -1,0 +1,52 @@
+{
+  "id": "t-introduction-to-programming-join",
+  "name": "Join",
+  "order": 2,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "PROG-EASY-0002",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "a b c",
+          "abc",
+          "['a', 'b', 'c']",
+          "a-b-c"
+        ],
+        "correct": 3,
+        "explanation": "join() ajratgich satrni elementlar orasiga qo'yib, bitta satr hosil qiladi.",
+        "code": "items = [\"a\", \"b\", \"c\"]\nprint(\"-\".join(items))",
+        "sourceLevel": "easy",
+        "sourceTopic": "join()",
+        "sourceFile": "Examples Split, Join, and Slices.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0015",
+        "text": "Raqamlar ro'yxatidan to'g'ridan-to'g'ri \", \".join(numbers) chaqirilsa nima uchun xato chiqadi?",
+        "options": [
+          "join() faqat kortejlar bilan ishlaydi",
+          "Raqamlar ro'yxati hech qachon takrorlanmaydi",
+          "join() faqat satrlar to'plami bilan ishlaydi; avval har bir raqamni satrga aylantirish kerak",
+          "join() bo'sh ajratgichni qabul qilmaydi"
+        ],
+        "correct": 2,
+        "explanation": "Ma'ruzada: join faqat satrlar to'plamini birlashtira oladi.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Join",
+        "sourceFile": "Lecture 7 - Split, Join, and Slices.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

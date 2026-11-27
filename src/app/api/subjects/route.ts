@@ -8,6 +8,6 @@ export async function GET() {
     return NextResponse.json({ subjects: await getCatalog() });
   } catch (e) {
     console.error(e);
-    return NextResponse.json({ error: "Failed to load subjects" }, { status: 500 });
+    return NextResponse.json({ error: "Fanlarni yuklab bo‘lmadi" }, { status: 500 });
   }
 }

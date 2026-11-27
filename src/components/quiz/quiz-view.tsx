@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowRight, CheckCircle2, Clock, Loader2, PlayCircle, Timer } from "lucide-react";
+import { ArrowRight, CheckCircle2, Clock, Loader2, PlayCircle, Search, Timer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, SectionTitle } from "@/components/ui/card";
 import { ProgressBar } from "@/components/ui/progress";
@@ -10,15 +10,15 @@ import { QuizRunner } from "@/components/quiz/quiz-runner";
 import { ResultsView, type ReviewItem } from "@/components/shared/results-view";
 import { saveActiveQuiz, useProgress, type ActiveQuiz } from "@/lib/storage";
 import { iconFor, themeFor } from "@/lib/theme";
+import { DIFFICULTY_FILTER_LABEL } from "@/lib/uz";
+import { scopeToCatalog } from "@/lib/stats";
 import { cn, pct } from "@/lib/utils";
 import type { DifficultyCounts, DifficultyFilter, PublicQuestion, SubjectInfo } from "@/lib/types";
 
 type Phase = "setup" | "loading" | "running" | "results";
 interface Config { subjectId: string; topicId: string; difficulty: DifficultyFilter; count: number | "all"; timed: boolean }
 
-const DIFFS: { key: DifficultyFilter; label: string }[] = [
-  { key: "all", label: "All" }, { key: "easy", label: "Easy" }, { key: "medium", label: "Medium" }, { key: "hard", label: "Hard" },
-];
+const DIFFS: { key: DifficultyFilter; label: string }[] = (["all", "easy", "medium", "hard"] as const).map((key) => ({ key, label: DIFFICULTY_FILTER_LABEL[key] }));
 
 function DifficultyBar({ c }: { c: DifficultyCounts }) {
   if (c.total === 0) return null;
@@ -29,13 +29,14 @@ function DifficultyBar({ c }: { c: DifficultyCounts }) {
         <div className="bg-warning" style={{ width: `${pct(c.medium, c.total)}%` }} />
         <div className="bg-danger" style={{ width: `${pct(c.hard, c.total)}%` }} />
       </div>
-      <p className="mt-1.5 text-[11px] text-muted-foreground">{c.easy} easy · {c.medium} medium · {c.hard} hard</p>
+      <p className="mt-1.5 text-[11px] text-muted-foreground">{c.easy} oson · {c.medium} o‘rta · {c.hard} qiyin</p>
     </div>
   );
 }
 
 export function QuizView({ subjects, initialSubject, initialTopic, resume }: { subjects: SubjectInfo[]; initialSubject?: string; initialTopic?: string; resume: boolean }) {
-  const progress = useProgress();
+  const rawProgress = useProgress();
+  const progress = useMemo(() => scopeToCatalog(rawProgress, subjects), [rawProgress, subjects]);
   const firstSubject = subjects.find((s) => s.slug === initialSubject) ?? subjects.find((s) => s.questionCount > 0) ?? subjects[0];
   const topicInit = firstSubject.topics.some((t) => t.id === initialTopic) ? (initialTopic as string) : "all";
 
@@ -44,6 +45,7 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
   const [quiz, setQuiz] = useState<ActiveQuiz | null>(null);
   const [outcome, setOutcome] = useState<{ review: ReviewItem[]; duration: number } | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [topicQuery, setTopicQuery] = useState("");
   const resumed = useRef(false);
 
   const subject = subjects.find((s) => s.id === cfg.subjectId) ?? firstSubject;
@@ -72,8 +74,8 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
       if (tp) qs.set("topicId", tp.id); else qs.set("subjectId", subj.id);
       const res = await fetch(`/api/quiz/questions?${qs}`);
       const data = (await res.json()) as { questions?: PublicQuestion[]; error?: string };
-      if (!res.ok || !data.questions) throw new Error(data.error ?? "Failed to load questions");
-      if (data.questions.length === 0) throw new Error("No questions match these filters.");
+      if (!res.ok || !data.questions) throw new Error(data.error ?? "Savollarni yuklab bo‘lmadi");
+      if (data.questions.length === 0) throw new Error("Tanlangan filtrlarga mos savol topilmadi.");
       const aq: ActiveQuiz = {
         subjectId: subj.id, subjectName: subj.name, topicId: tp?.id ?? null, topicName: tp?.name ?? null, difficulty: c.difficulty,
         timed: c.timed, questions: data.questions, selected: {}, results: {}, index: 0, elapsedSeconds: 0, startedAt: new Date().toISOString(),
@@ -81,18 +83,18 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
       saveActiveQuiz(aq);
       setQuiz(aq); setOutcome(null); setPhase("running");
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Something went wrong"); setPhase("setup");
+      setError(e instanceof Error ? e.message : "Nimadir xato ketdi"); setPhase("setup");
     }
   }, [subjects]);
 
   const onFinished = useCallback((review: ReviewItem[], duration: number) => { setOutcome({ review, duration }); setPhase("results"); }, []);
 
-  if (phase === "loading") return <div className="flex flex-col items-center gap-3 py-24 text-muted-foreground"><Loader2 className="h-8 w-8 animate-spin text-primary" />Preparing your questions…</div>;
+  if (phase === "loading") return <div className="flex flex-col items-center gap-3 py-24 text-muted-foreground"><Loader2 className="h-8 w-8 animate-spin text-brand" />Savollar tayyorlanmoqda…</div>;
   if (phase === "running" && quiz) return <QuizRunner key={quiz.startedAt} initial={quiz} onExit={() => setPhase("setup")} onFinished={onFinished} />;
   if (phase === "results" && outcome) {
-    return <ResultsView heading="Quiz complete" subtitle={`${subject.name}${topic ? ` · ${topic.name}` : ""}`} review={outcome.review} durationSeconds={outcome.duration}
-      onRetry={() => void start(cfg)} retryLabel="Try again"
-      secondary={<Button variant="secondary" size="lg" onClick={() => setPhase("setup")}>Back to quizzes</Button>} />;
+    return <ResultsView heading="Test yakunlandi" subtitle={`${subject.name}${topic ? ` · ${topic.name}` : ""}`} review={outcome.review} durationSeconds={outcome.duration}
+      onRetry={() => void start(cfg)} retryLabel="Qayta urinish"
+      secondary={<Button variant="secondary" size="lg" onClick={() => setPhase("setup")}>Testlarga qaytish</Button>} />;
   }
 
   const active = progress.activeQuiz;
@@ -102,18 +104,18 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
     <div className="animate-fade-up space-y-8">
       {active && (
         <Card className="flex flex-col gap-4 border-primary/30 bg-gradient-to-r from-primary/8 to-accent/8 p-5 sm:flex-row sm:items-center">
-          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primary/15 text-primary"><PlayCircle className="h-6 w-6" /></span>
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primary/15 text-brand"><PlayCircle className="h-6 w-6" /></span>
           <div className="min-w-0 flex-1">
-            <p className="font-semibold">Unfinished quiz · {active.subjectName}</p>
-            <p className="truncate text-sm text-muted-foreground">{active.topicName ?? "All topics"} · {activeAnswered}/{active.questions.length} answered</p>
+            <p className="font-semibold">Tugallanmagan test · {active.subjectName}</p>
+            <p className="truncate text-sm text-muted-foreground">{active.topicName ?? "Barcha mavzular"} · {activeAnswered}/{active.questions.length} ta javob berilgan</p>
             <ProgressBar value={pct(activeAnswered, active.questions.length)} className="mt-2 h-1.5" />
           </div>
-          <Button onClick={() => { setQuiz(active); setPhase("running"); }}>Resume<ArrowRight className="h-4 w-4" /></Button>
+          <Button onClick={() => { setQuiz(active); setPhase("running"); }}>Davom ettirish<ArrowRight className="h-4 w-4" /></Button>
         </Card>
       )}
 
       <section>
-        <SectionTitle title="1. Select a subject" />
+        <SectionTitle title="1. Fanni tanlang" />
         <div className="flex flex-wrap gap-3">
           {subjects.map((s) => {
             const t = themeFor(s.color); const Icon = iconFor(s.icon); const on = s.id === cfg.subjectId;
@@ -122,7 +124,7 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
                 className={cn("flex cursor-pointer items-center gap-3 rounded-2xl border-2 bg-card px-4 py-3 text-left transition-all duration-200 hover:-translate-y-0.5",
                   on ? cn("shadow-lift", t.border, "ring-2", t.ring) : "border-border hover:border-primary/40")}>
                 <span className={cn("flex h-9 w-9 items-center justify-center rounded-xl", t.iconWrap)}><Icon className={cn("h-5 w-5", t.icon)} /></span>
-                <span><span className="block text-sm font-semibold leading-tight">{s.name}</span><span className="text-xs text-muted-foreground">{s.questionCount} questions</span></span>
+                <span><span className="block text-sm font-semibold leading-tight">{s.name}</span><span className="text-xs text-muted-foreground">{s.counts.total} ta savol</span></span>
               </button>
             );
           })}
@@ -130,15 +132,23 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
       </section>
 
       <section>
-        <SectionTitle title="2. Choose a topic" />
+        <SectionTitle title="2. Mavzuni tanlang" />
         {subject.topics.length === 0 || subject.questionCount === 0 ? (
-          <EmptyState title="No questions for this subject yet" text="Add questions to the database seed files and run npm run db:seed." />
+          <EmptyState title="Bu fan bo‘yicha test savollari hali yo‘q" text="Savollarni ma’lumotlar bazasiga import qiling (README_IMPORT.md)." />
         ) : (
+          <>
+          {subject.topics.length > 12 && (
+            <div className="relative mb-4 max-w-md">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+              <input value={topicQuery} onChange={(e) => setTopicQuery(e.target.value)} type="search" aria-label="Mavzularni qidirish" placeholder="Mavzularni qidirish…" className="field pl-10" />
+            </div>
+          )}
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {[{ id: "all", name: "All topics", counts: subject.counts }, ...subject.topics].map((tp) => {
+            {[{ id: "all", name: "Barcha mavzular", counts: subject.counts }, ...subject.topics.filter((t) => !topicQuery.trim() || t.name.toLowerCase().includes(topicQuery.trim().toLowerCase()))].map((tp) => {
               const on = cfg.topicId === tp.id;
               const done = Object.values(progress.completed).filter((c) => c.subjectId === subject.id && (tp.id === "all" || c.topicId === tp.id)).length;
-              const status = done === 0 ? "Not started" : done >= tp.counts.total ? "Completed" : `${done}/${tp.counts.total} done`;
+              const examOnly = tp.counts.total === 0;
+              const status = examOnly ? "Faqat imtihonda" : done === 0 ? "Boshlanmagan" : done >= tp.counts.total ? "Yakunlangan" : `${done}/${tp.counts.total} ishlangan`;
               const th = themeFor(subject.color);
               return (
                 <button key={tp.id} onClick={() => setCfg({ ...cfg, topicId: tp.id })} aria-pressed={on} disabled={tp.counts.total === 0}
@@ -149,27 +159,28 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
                     {on && <CheckCircle2 className={cn("h-5 w-5 shrink-0", th.icon)} />}
                   </div>
                   <div className="mt-1 flex items-center gap-2 text-xs text-muted-foreground">
-                    <span>{tp.counts.total} questions</span><span>•</span>
-                    <span className={cn(status === "Completed" && "font-semibold text-success")}>{status}</span>
+                    <span>{tp.counts.total} ta savol</span><span>•</span>
+                    <span className={cn(status === "Yakunlangan" && "font-semibold text-success")}>{status}</span>
                   </div>
                   <div className="mt-4"><DifficultyBar c={tp.counts} /></div>
                 </button>
               );
             })}
           </div>
+          </>
         )}
       </section>
 
       <section className="grid gap-6 lg:grid-cols-3">
         <Card className="p-5">
-          <h3 className="mb-3 font-semibold">3. Difficulty</h3>
+          <h3 className="mb-3 font-semibold">3. Qiyinlik darajasi</h3>
           <div className="grid grid-cols-2 gap-2">
             {DIFFS.map((d) => {
               const n = d.key === "all" ? counts.total : counts[d.key];
               return (
                 <button key={d.key} onClick={() => setCfg({ ...cfg, difficulty: d.key })} disabled={n === 0} aria-pressed={cfg.difficulty === d.key}
                   className={cn("cursor-pointer rounded-xl border-2 px-3 py-2.5 text-sm font-medium transition-all disabled:cursor-not-allowed disabled:opacity-40",
-                    cfg.difficulty === d.key ? "border-primary bg-primary/10 text-primary" : "border-border hover:border-primary/40")}>
+                    cfg.difficulty === d.key ? "border-primary bg-primary/10 text-brand" : "border-border hover:border-primary/40")}>
                   {d.label} <span className="text-xs text-muted-foreground">({n})</span>
                 </button>
               );
@@ -177,37 +188,37 @@ export function QuizView({ subjects, initialSubject, initialTopic, resume }: { s
           </div>
         </Card>
         <Card className="p-5">
-          <h3 className="mb-3 font-semibold">4. Number of questions</h3>
+          <h3 className="mb-3 font-semibold">4. Savollar soni</h3>
           <div className="flex flex-wrap gap-2">
             {[...countOptions, "all" as const].map((n) => {
               const on = (cfg.count === n) || (n === "all" && cfg.count !== "all" && !countOptions.includes(cfg.count as number));
               return (
                 <button key={String(n)} onClick={() => setCfg({ ...cfg, count: n })} disabled={available === 0} aria-pressed={on}
                   className={cn("cursor-pointer rounded-xl border-2 px-4 py-2.5 text-sm font-medium transition-all disabled:cursor-not-allowed disabled:opacity-40",
-                    on ? "border-primary bg-primary/10 text-primary" : "border-border hover:border-primary/40")}>
-                  {n === "all" ? `All (${available})` : n}
+                    on ? "border-primary bg-primary/10 text-brand" : "border-border hover:border-primary/40")}>
+                  {n === "all" ? `Hammasi (${available})` : n}
                 </button>
               );
             })}
           </div>
         </Card>
         <Card className="p-5">
-          <h3 className="mb-3 font-semibold">Timer</h3>
+          <h3 className="mb-3 font-semibold">Taymer</h3>
           <button onClick={() => setCfg({ ...cfg, timed: !cfg.timed })} role="switch" aria-checked={cfg.timed}
             className="flex w-full cursor-pointer items-center justify-between rounded-xl border-2 border-border px-4 py-3 text-left transition-colors hover:border-primary/40">
-            <span className="flex items-center gap-3"><Timer className="h-5 w-5 text-muted-foreground" /><span><span className="block text-sm font-medium">Time limit</span><span className="text-xs text-muted-foreground">1 minute per question</span></span></span>
-            <span className={cn("relative h-6 w-11 rounded-full transition-colors", cfg.timed ? "bg-primary" : "bg-muted")}><span className={cn("absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-all", cfg.timed ? "left-[22px]" : "left-0.5")} /></span>
+            <span className="flex items-center gap-3"><Timer className="h-5 w-5 text-muted-foreground" /><span><span className="block text-sm font-medium">Vaqt chegarasi</span><span className="text-xs text-muted-foreground">Har bir savol uchun 1 daqiqa</span></span></span>
+            <span className={cn("relative h-6 w-11 rounded-full transition-colors", cfg.timed ? "bg-primary" : "bg-[#2a3556]")}><span className={cn("absolute top-0.5 h-5 w-5 rounded-full bg-slate-100 shadow transition-all", cfg.timed ? "left-[22px]" : "left-0.5")} /></span>
           </button>
-          <p className="mt-3 flex items-center gap-2 text-xs text-muted-foreground"><Clock className="h-3.5 w-3.5" />Your time is always tracked for study statistics.</p>
+          <p className="mt-3 flex items-center gap-2 text-xs text-muted-foreground"><Clock className="h-3.5 w-3.5" />O‘qish vaqtingiz statistika uchun doim hisobga olinadi.</p>
         </Card>
       </section>
 
       {error && <ErrorNote message={error} />}
       <div className="sticky bottom-4 z-10 flex flex-col items-center justify-between gap-3 rounded-2xl border border-border bg-card/95 p-4 shadow-lift backdrop-blur sm:flex-row">
-        <p className="text-sm text-muted-foreground"><span className="font-semibold text-foreground">{effectiveCount} question{effectiveCount === 1 ? "" : "s"}</span> · {topic?.name ?? "All topics"} · {cfg.difficulty === "all" ? "All difficulties" : cfg.difficulty}{cfg.timed ? ` · ${effectiveCount} min limit` : ""}</p>
-        <Button size="lg" className="w-full sm:w-auto" disabled={effectiveCount < 1} onClick={() => void start(cfg)}>Start quiz<ArrowRight className="h-4 w-4" /></Button>
+        <p className="text-sm text-muted-foreground"><span className="font-semibold text-foreground">{effectiveCount} ta savol</span> · {topic?.name ?? "Barcha mavzular"} · {cfg.difficulty === "all" ? "Barcha darajalar" : DIFFICULTY_FILTER_LABEL[cfg.difficulty]}{cfg.timed ? ` · ${effectiveCount} daqiqa chegara` : ""}</p>
+        <Button size="lg" className="w-full sm:w-auto" disabled={effectiveCount < 1} onClick={() => void start(cfg)}>Testni boshlash<ArrowRight className="h-4 w-4" /></Button>
       </div>
-      <p className="text-center text-xs text-muted-foreground">Want a full simulation? Try <Link href="/exam" className="font-medium text-primary hover:underline">Exam Mode</Link>.</p>
+      <p className="text-center text-xs text-muted-foreground">To‘liq imtihon sinovini xohlaysizmi? <Link href="/exam" className="font-medium text-brand hover:underline">Imtihon rejimini</Link> sinab ko‘ring.</p>
     </div>
   );
 }

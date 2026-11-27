@@ -1,0 +1,31 @@
+{
+  "id": "t-business-communication-netiket",
+  "name": "Netiket",
+  "order": 13,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "BIZ-EXPERT-0004",
+        "text": "Quyidagi odatlardan qaysi biri ma'ruzadagi netiket tavsiyasiga zid?",
+        "options": [
+          "Xatni yuborishdan oldin o'qib chiqish",
+          "Xatda imloviy xatolarga yo'l qo'ymaslik",
+          "Elektron xatda ko'plab qisqartmalardan foydalanish",
+          "Qisqartmalardan foydalanmaslik"
+        ],
+        "correct": 2,
+        "explanation": "Ma'ruzada elektron pochta orqali yaxshi taassurot qoldirish uchun imloviy xatolar va qisqartmalardan qochish tavsiya etiladi.",
+        "code": null,
+        "sourceLevel": "expert",
+        "sourceTopic": "Tarmoq etikasi (netiket)",
+        "sourceFile": "3-maruza_Muloqot turlari.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

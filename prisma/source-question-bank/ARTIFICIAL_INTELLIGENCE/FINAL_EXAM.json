@@ -1,0 +1,140 @@
+[
+  {
+    "id": "AI-FINAL-0001",
+    "subject": "Artificial Intelligence",
+    "topic": "Prompt va bo'laklash",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Talaba \"Kurs ishi yoz\" deb bitta prompt yozmoqchi. Ma'ruzadagi yondashuvga ko'ra eng yaxshi strategiya qaysi?",
+    "code": null,
+    "options": {
+      "A": "Vazifani bosqichlarga bo'lish (mavzu → reja → manbalar → qoralama → tekshiruv) va har bosqichni o'zi tekshirish",
+      "B": "Eng katta modelni tanlab, barcha ko'rsatmalarni bitta xabarga joylash",
+      "C": "Natijani AI'ning o'ziga tekshirtirib, tekshiruvni shu bilan yakunlash",
+      "D": "Bitta katta prompt yozib, natijani o'zgartirmay topshirish, chunki bu eng tez yo'l"
+    },
+    "correct_answer": "A",
+    "explanation": "Bitta katta prompt – nazoratsiz, ko'p xatoli natija; zanjirda har bosqichni siz nazorat qilasiz.",
+    "source": {
+      "file": "Week2_Prompting_UZ-HybE0V.vnd.openxmlformats-officedocument.presentationml.presentation",
+      "topic": "Vazifani bo'laklash"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-FINAL-0002",
+    "subject": "Artificial Intelligence",
+    "topic": "Kontekstni boshqarish",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Doimiy takrorlanadigan ish uchun (har hafta bir xil turdagi vazifa) ma'ruzaga ko'ra qaysi funksiya eng mos?",
+    "code": null,
+    "options": {
+      "A": "Artifacts – chunki natija doim tayyor hujjat bo'lishi kerak",
+      "B": "Projects – ko'rsatma va manbalar bir marta sozlanadi",
+      "C": "Chat – har safar yangi suhbat ochib, ko'rsatmalarni qayta yozish",
+      "D": "Research – chunki har hafta yangi manbalar topish kerak"
+    },
+    "correct_answer": "B",
+    "explanation": "Bir martalik savol – Chat; takroriy ish – Projects; tayyor mahsulot – Artifacts; manbali qidiruv – Research; ko'p bosqichli ish – Cowork/agent.",
+    "source": {
+      "file": "Week4_ModelsProjects_UZ-vroFGP.pptx",
+      "topic": "Vazifaga qarab funksiya tanlash"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-FINAL-0003",
+    "subject": "Artificial Intelligence",
+    "topic": "AI ta'limda",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Talaba AI yordamida vazifani yaxshi bajardi, lekin keyingi mustaqil testda past natija ko'rsatdi. Bu hodisa ma'ruzada qanday ataladi va qanday himoya tavsiya etiladi?",
+    "code": null,
+    "options": {
+      "A": "\"Token chegarasi\"; modelni almashtirish va kontekst oynasini kengaytirish",
+      "B": "\"Bias\"; ismlarni anonimlashtirish va promptni qayta yozish",
+      "C": "\"Bilish illyuziyasi\"; avval o'zi urinib ko'rish, Sokratik rejim va AI'ni yopib o'z so'zlari bilan qaytarish",
+      "D": "\"Hallucination\"; manbalarni ko'paytirib, ikkinchi fikrni so'rash"
+    },
+    "correct_answer": "C",
+    "explanation": "AI o'ylash ishini oladi (kognitiv yuk ko'chirish); javobni o'qib tushungandek bo'lamiz, lekin qaytara olmaymiz.",
+    "source": {
+      "file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+      "topic": "Ortiqcha ishonish va bilish illyuziyasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-FINAL-0004",
+    "subject": "Artificial Intelligence",
+    "topic": "AI baholovchi",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "AI-baholovchi uzunroq insholarga yuqoriroq ball beryapti. Qaysi xulosa va qaysi harakat to'g'ri?",
+    "code": null,
+    "options": {
+      "A": "Bu normal holat: uzun inshoning sifati odatda yuqori, shuning uchun tekshirish shart emas",
+      "B": "Bu noxolislik emas; AI'ga ishonib, yakuniy bahoni ham avtomatlashtirish mumkin",
+      "C": "Bu faqat prompt xatosi: rubrikani olib tashlab, AI'ga erkin baholashni topshirish kerak",
+      "D": "Bu uzunlikka moyillik; odam–AI mosligi va uzunlik testlari bilan tekshirish, summativ bahoni odamga qoldirish"
+    },
+    "correct_answer": "D",
+    "explanation": "Uzunroq javob – yuqoriroq baho muammosi tadqiqotlarda qayta-qayta uchraydi; summativ baho qimmat xatoga olib keladi.",
+    "source": {
+      "file": "Week8_Learning_UZ-wT0G_w3DeMru.pptx",
+      "topic": "AI-baholovchining sifat muammolari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-FINAL-0005",
+    "subject": "Artificial Intelligence",
+    "topic": "Ma'lumot tahlili",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "AI'ga yuklash uchun quyidagi datasetlardan qaysi biri tayyor hisoblanadi?",
+    "code": null,
+    "options": {
+      "A": "Bitta varaq, bir sarlavha qatori, bir xil qiymatlar va ism o'rniga S001, S002 kabi psevdonimlar",
+      "B": "Birlashtirilgan kataklar bor, qiymatlar '78 %' va '0.78' ko'rinishida aralash",
+      "C": "Ma'lumot bir nechta varaqqa tarqalgan, har varaqda boshqa sarlavhalar bor",
+      "D": "Ism, ID va telefon ustunlari bor; jami qatori ma'lumot ichida, bitta varaqda"
+    },
+    "correct_answer": "A",
+    "explanation": "Dataset tayyorlash: bitta fayl/jadval, toza sarlavhalar, bir qator = bir yozuv, bir xil qiymatlar, shaxsiy ma'lumotsiz.",
+    "source": {
+      "file": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+      "topic": "Datasetni tayyorlash"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "AI-FINAL-0006",
+    "subject": "Artificial Intelligence",
+    "topic": "Ish jarayoni",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Ma'ruzadagi \"inson nazorat nuqtalari\" (human-in-the-loop) tamoyiliga eng mos amal qaysi?",
+    "code": null,
+    "options": {
+      "A": "Hamma qadamni AI avtomatik bajaradi, odam faqat natijani ko'radi",
+      "B": "Yuborish, nashr qilish, to'lash yoki o'chirishdan oldin faqat odam tasdiqlaydi",
+      "C": "Nazorat nuqtalari faqat boshida qo'yiladi",
+      "D": "Qaytarib bo'lmaydigan amallarni agentga ishonib topshirish"
+    },
+    "correct_answer": "B",
+    "explanation": "To'rt nazorat nuqtasi: kirishda, qaror nuqtasida, chiqishdan oldin, qaytarib bo'lmaydigan amaldan oldin.",
+    "source": {
+      "file": "Week5_Workflows_UZ-Y8ztad.pptx",
+      "topic": "Inson nazorat nuqtalari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

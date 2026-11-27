@@ -1,0 +1,31 @@
+{
+  "id": "t-artificial-intelligence-kpi",
+  "name": "KPI",
+  "order": 24,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "AI-EXPERT-0004",
+        "text": "Quyidagilardan qaysi biri ma'ruzadagi ma'noda haqiqiy KPI?",
+        "options": [
+          "Haftalik portfolioni o'z vaqtida topshirgan talabalar ulushi – 71% (maqsad 85%)",
+          "Talabalar soni bir yilda 15% oshgan – umumiy o'sish ko'rsatkichi",
+          "MU Hub bu oy 12 000 marta ko'rildi – katta va yoqimli raqam",
+          "O'quv materiallari 40 ta fayldan iborat – hajm ko'rsatkichi"
+        ],
+        "correct": 0,
+        "explanation": "KPI maqsadga bog'langan, maqsadli qiymati bor va tushsa harakat qilinadi; \"bezak\" ko'rsatkich qarorni o'zgartirmaydi.",
+        "code": null,
+        "sourceLevel": "expert",
+        "sourceTopic": "KPI yoki 'bezak' ko'rsatkichmi",
+        "sourceFile": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

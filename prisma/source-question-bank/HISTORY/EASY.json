@@ -1,0 +1,209 @@
+[
+  {
+    "id": "HIST-EASY-0001",
+    "subject": "History",
+    "topic": "Amir Temur davlati",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Amir Temur Movarounnahrni qaysi yilgacha birlashtirib, markazlashgan davlatga asos solgan?",
+    "code": null,
+    "options": {
+      "A": "1370-yilgacha",
+      "B": "1405-yilgacha",
+      "C": "1244-yilgacha",
+      "D": "1219-yilgacha"
+    },
+    "correct_answer": "A",
+    "explanation": "Ma'ruzada: Amir Temur 1370-yilgacha Movarounnahrni birlashtirib, markazlashgan davlatga asos soldi.",
+    "source": {
+      "file": "2-mavzu tarix.pptx",
+      "topic": "Amir Temur va temuriylar davrida milliy davlatchilik"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0002",
+    "subject": "History",
+    "topic": "Amir Temur davlati",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Amir Temur saltanatida davlat boshqaruvi qaysi ikki idoradan iborat bo'lgan?",
+    "code": null,
+    "options": {
+      "A": "Qurultoy va Kengash",
+      "B": "Dargoh va vazirlik (devon)",
+      "C": "Senat va Qonunchilik palatasi",
+      "D": "Majlis va Mahkama"
+    },
+    "correct_answer": "B",
+    "explanation": "Dargohni oliy hukmdor boshqargan, ijroiya hokimiyat esa devon edi.",
+    "source": {
+      "file": "2-mavzu tarix.pptx",
+      "topic": "Amir Temur saltanatida boshqaruv"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0003",
+    "subject": "History",
+    "topic": "Amir Temur davlati",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Amir Temur saltanatida ijroiya hokimiyat – devonni kim boshqargan?",
+    "code": null,
+    "options": {
+      "A": "Mirzo",
+      "B": "Sohibqiron",
+      "C": "Devonbegi (bosh vazir)",
+      "D": "Amir ul-umaro"
+    },
+    "correct_answer": "C",
+    "explanation": "Devonni devonbegi (bosh vazir) boshqargan; unga uchta qo'shimcha vazir hisobot berib turgan.",
+    "source": {
+      "file": "2-mavzu tarix.pptx",
+      "topic": "Amir Temur saltanatida boshqaruv"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0004",
+    "subject": "History",
+    "topic": "Turkiston muxtoriyati",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "1917-yil noyabrda Qo'qon shahrida qaysi davlat tuzilmasi e'lon qilindi?",
+    "code": null,
+    "options": {
+      "A": "Buxoro Xalq Sovet Respublikasi",
+      "B": "Turkiston ASSR",
+      "C": "Xorazm Xalq Sovet Respublikasi",
+      "D": "Turkiston Muxtoriyati"
+    },
+    "correct_answer": "D",
+    "explanation": "Qo'qondagi IV favqulodda qurultoy 28-noyabrda tashkil topayotgan davlatni \"Turkiston Muxtoriyati\" deb nomladi.",
+    "source": {
+      "file": "3-mavzu tarix.pptx",
+      "topic": "1917-yil voqealari va Turkiston Muxtoriyati"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0005",
+    "subject": "History",
+    "topic": "Mustaqillik",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "O'zbekiston Respublikasining Mustaqillik kuni qaysi sana sifatida belgilangan?",
+    "code": null,
+    "options": {
+      "A": "1-sentyabr",
+      "B": "8-dekabr",
+      "C": "20-iyun",
+      "D": "31-avgust"
+    },
+    "correct_answer": "A",
+    "explanation": "1-sentyabr – O'zbekiston Respublikasining Mustaqillik kuni – umumxalq bayrami deb e'lon qilindi.",
+    "source": {
+      "file": "5-mavzu ppt millat umidi.pptx",
+      "topic": "Mustaqillikning e'lon qilinishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0006",
+    "subject": "History",
+    "topic": "Mustaqillik",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "1991-yil 19–21-avgust kunlari Moskvada tuzilgan Favqulodda holat Davlat Qo'mitasi (GKChP) ga kim boshchilik qilgan?",
+    "code": null,
+    "options": {
+      "A": "M. Gorbachyov",
+      "B": "G. Yanayev",
+      "C": "V. Lenin",
+      "D": "B. Yeltsin"
+    },
+    "correct_answer": "B",
+    "explanation": "GKChP SSSR Prezidenti M. Gorbachyovni hokimiyatdan chetlashtirish maqsadida G. Yanayev boshchiligida tuzilgan.",
+    "source": {
+      "file": "5-mavzu ppt millat umidi.pptx",
+      "topic": "GKChP va SSSRning tanazzuli"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0007",
+    "subject": "History",
+    "topic": "Davlat ramzlari",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "O'zbekiston Respublikasi Davlat madhiyasi so'zlarini yozgan shoir kim?",
+    "code": null,
+    "options": {
+      "A": "Mutal Burhonov",
+      "B": "Alisher Navoiy",
+      "C": "Abdulla Oripov",
+      "D": "Abdulla Qodiriy"
+    },
+    "correct_answer": "C",
+    "explanation": "Madhiya varianti shoir Abdulla Oripov va bastakor Mutal Burhonov tomonidan tayyorlangan.",
+    "source": {
+      "file": "5-mavzu ppt millat umidi.pptx",
+      "topic": "Davlat ramzlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0008",
+    "subject": "History",
+    "topic": "Siyosiy islohotlar",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "2023-yil 30-aprelda Konstitutsiyaga kiritilgan o'zgartirishga ko'ra prezidentlik muddati necha yildan necha yilga o'zgartirildi?",
+    "code": null,
+    "options": {
+      "A": "5 yildan 10 yilga",
+      "B": "7 yildan 5 yilga",
+      "C": "4 yildan 5 yilga",
+      "D": "5 yildan 7 yilga"
+    },
+    "correct_answer": "D",
+    "explanation": "Ma'ruzada: prezidentlik muddati 5 yildan 7 yilga o'zgartirildi.",
+    "source": {
+      "file": "7- Mavzu ppt millat umidi.pptx",
+      "topic": "Prezident saylovlari va Oliy Majlis"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "HIST-EASY-0009",
+    "subject": "History",
+    "topic": "Tarix fanining asoslari",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "\"Tarixiy xotirasiz kelajak yo'q\" asarining muallifi kim?",
+    "code": null,
+    "options": {
+      "A": "I. A. Karimov",
+      "B": "A. Sobirov",
+      "C": "N. Jo'raev",
+      "D": "Sh. M. Mirziyoyev"
+    },
+    "correct_answer": "A",
+    "explanation": "Adabiyotlar ro'yxatida: Karimov I.A. Tarixiy xotirasiz kelajak yo'q. –T.: \"Sharq\", 1998.",
+    "source": {
+      "file": "1 mavzu tarix.pptx",
+      "topic": "Adabiyotlar ro'yxati"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

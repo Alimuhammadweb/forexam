@@ -1,0 +1,133 @@
+{
+  "id": "t-history-siyosiy-islohotlar",
+  "name": "Siyosiy islohotlar",
+  "order": 5,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "HIST-EASY-0008",
+        "text": "2023-yil 30-aprelda Konstitutsiyaga kiritilgan o'zgartirishga ko'ra prezidentlik muddati necha yildan necha yilga o'zgartirildi?",
+        "options": [
+          "5 yildan 10 yilga",
+          "7 yildan 5 yilga",
+          "4 yildan 5 yilga",
+          "5 yildan 7 yilga"
+        ],
+        "correct": 3,
+        "explanation": "Ma'ruzada: prezidentlik muddati 5 yildan 7 yilga o'zgartirildi.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Prezident saylovlari va Oliy Majlis",
+        "sourceFile": "7- Mavzu ppt millat umidi.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "HIST-MEDIUM-0010",
+        "text": "Ma'ruzaga ko'ra Oliy Majlisning quyi palatasi – Qonunchilik palatasida nechta deputat faoliyat ko'rsatadi?",
+        "options": [
+          "100 nafar",
+          "250 nafar",
+          "150 nafar",
+          "84 nafar"
+        ],
+        "correct": 2,
+        "explanation": "Parlamentda jami 250 kishi: quyi palatada 150 deputat, Senatda 100 senator.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Oliy Majlis tuzilishi",
+        "sourceFile": "7- Mavzu ppt millat umidi.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": [
+      {
+        "id": "HIST-HARD-0004",
+        "text": "2023-yildagi Konstitutsiyaviy o'zgartirishlarga ko'ra Senatda 14 ta hududdan 4 nafardan senator saylanadi, Prezident esa 9 nafar senator tayinlaydi. Senatning umumiy tarkibi necha kishi bo'ladi?",
+        "options": [
+          "100",
+          "56",
+          "65",
+          "84"
+        ],
+        "correct": 2,
+        "explanation": "14 × 4 = 56 saylanadigan senator + 9 tayinlanadigan = 65 (ma'ruzada ham senatorlar soni 100 dan 65 ga tushishi aytilgan).",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Oliy Majlis tuzilishi",
+        "sourceFile": "7- Mavzu ppt millat umidi.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "HIST-HARD-0005",
+        "text": "Qonunchilik palatasi deputatlari soni o'zgarishsiz (150) qolsa, 2024-yilgi parlament islohotidan keyin Oliy Majlis jami nechta a'zodan iborat bo'ladi?",
+        "options": [
+          "235",
+          "250",
+          "200",
+          "215"
+        ],
+        "correct": 3,
+        "explanation": "150 deputat + 65 senator = 215.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Oliy Majlis tuzilishi",
+        "sourceFile": "7- Mavzu ppt millat umidi.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "HIST-EXPERT-0005",
+        "text": "Hokim (viloyat, tuman, shahar) vakolatlari ma'ruzada qaysi qatorda to'g'ri keltirilgan?",
+        "options": [
+          "Mahalliy byudjetni qabul qilish va hokimni lavozimga tasdiqlash",
+          "Qonunlar qabul qilish va Prezidentni saylash",
+          "Hududiy dasturlarni tasdiqlash va hokim hisobotini eshitish",
+          "Konstitutsiya va qonunlarni bajarish; hududni iqtisodiy, ijtimoiy, madaniy va ekologik rivojlantirish choralarini amalga oshirish; mahalliy byudjetni shakllantirish va ijro etish"
+        ],
+        "correct": 3,
+        "explanation": "Byudjetni ko'rib chiqish/qabul qilish, hokimni tasdiqlash va hisobotini eshitish – xalq deputatlari Kengashlarining vakolatlari; hokim esa ijroiya hokimiyat sifatida byudjetni ijro etadi.",
+        "code": null,
+        "sourceLevel": "expert",
+        "sourceTopic": "Mahalliy hokimiyat (122-, 123-moddalar)",
+        "sourceFile": "7- Mavzu ppt millat umidi.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "HIST-FINAL-0005",
+        "text": "Sh. Mirziyoyev g'alaba qozongan prezidentlik saylovlarini ovoz foizi bo'yicha kamayish tartibida (eng yuqoridan eng pastigacha) joylashtiring:",
+        "options": [
+          "2023 (87,05%) → 2016 (88,61%) → 2021 (80,12%)",
+          "2016 (88,61%) → 2023 (87,05%) → 2021 (80,12%)",
+          "2016 (88,61%) → 2021 (80,12%) → 2023 (87,05%)",
+          "2021 (80,12%) → 2023 (87,05%) → 2016 (88,61%)"
+        ],
+        "correct": 1,
+        "explanation": "88,61 > 87,05 > 80,12.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Prezident saylovlari",
+        "sourceFile": "7- Mavzu ppt millat umidi.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-history-final"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "t-artificial-intelligence-malumot-tahlili",
+  "name": "Ma'lumot tahlili",
+  "order": 9,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "AI-EASY-0009",
+        "text": "Tavsifiy analitika qaysi savolga javob beradi?",
+        "options": [
+          "Nima bo'ldi?",
+          "Nima bo'ladi?",
+          "Nega bo'ldi?",
+          "Nima qilish kerak?"
+        ],
+        "correct": 0,
+        "explanation": "Tavsifiy – nima bo'ldi; diagnostik – nega; bashoratli – nima bo'ladi; tavsiyaviy – nima qilish kerak.",
+        "code": null,
+        "sourceLevel": "easy",
+        "sourceTopic": "Analitikaning to'rt turi",
+        "sourceFile": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": [
+      {
+        "id": "AI-HARD-0007",
+        "text": "MU Hub'ga ko'p kirgan talabalar yuqoriroq ball oldi. Xulosa: \"kirishlar sonini oshirsak, ballar ham oshadi\". Bu xulosadagi asosiy xato nima?",
+        "options": [
+          "Xulosa to'g'ri: korrelyatsiya sababiy bog'lanishni isbotlaydi",
+          "Kirishlar umuman o'lchanmaydi, shuning uchun hech qanday xulosa chiqarib bo'lmaydi",
+          "Xato faqat shundaki, bashoratli analitika qo'llanmagan",
+          "Korrelyatsiya sabab emas – bog'liqlik sababiy bog'lanishni isbotlamaydi"
+        ],
+        "correct": 3,
+        "explanation": "Ma'ruzada \"korrelyatsiya sabab emas\" alohida mavzu sifatida ko'rsatilgan.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Talqin qilish va harakat",
+        "sourceFile": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "AI-FINAL-0005",
+        "text": "AI'ga yuklash uchun quyidagi datasetlardan qaysi biri tayyor hisoblanadi?",
+        "options": [
+          "Bitta varaq, bir sarlavha qatori, bir xil qiymatlar va ism o'rniga S001, S002 kabi psevdonimlar",
+          "Birlashtirilgan kataklar bor, qiymatlar '78 %' va '0.78' ko'rinishida aralash",
+          "Ma'lumot bir nechta varaqqa tarqalgan, har varaqda boshqa sarlavhalar bor",
+          "Ism, ID va telefon ustunlari bor; jami qatori ma'lumot ichida, bitta varaqda"
+        ],
+        "correct": 0,
+        "explanation": "Dataset tayyorlash: bitta fayl/jadval, toza sarlavhalar, bir qator = bir yozuv, bir xil qiymatlar, shaxsiy ma'lumotsiz.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Datasetni tayyorlash",
+        "sourceFile": "Week9_Data_UZ-GI3PWz5-jLWf.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-artificial-intelligence-final"
+      }
+    ]
+  }
+}

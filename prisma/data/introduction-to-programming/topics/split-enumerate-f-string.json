@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-split-enumerate-f-string",
+  "name": "Split, enumerate, f-string",
+  "order": 24,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0004",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "Ali John\n('Sara',)\n1) Al -> 90\n2) Sa -> 85\n3) Jo -> 78",
+          "Ali John\n['Sara']\n1) Ali -> 90\n2) Sara -> 85\n3) John -> 78",
+          "Ali Sara\n['John']\n0) Al -> 90\n1) Sa -> 85\n2) Jo -> 78",
+          "Ali John\n['Sara']\n1) Al -> 90\n2) Sa -> 85\n3) Jo -> 78"
+        ],
+        "correct": 3,
+        "explanation": "first/last chekka, middle – ro'yxat; n[:2] ismning ikki harfi, str(s)[:2] ballning ikki raqami.",
+        "code": "data = [\"Ali-90\", \"Sara-85\", \"John-78\"]\nnames = []\nscores = []\nfor item in data:\n    name, score = item.split(\"-\")\n    names.append(name)\n    scores.append(int(score))\nfirst, *middle, last = names\nprint(first, last)\nprint(middle)\nfor i, (n, s) in enumerate(zip(names, scores), start=1):\n    print(f\"{i}) {n[:2]} -> {str(s)[:2]}\")",
+        "sourceLevel": "hard",
+        "sourceTopic": "enumerate",
+        "sourceFile": "Intro to Pro Final Exam Examples.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "t-business-communication-yozma-muloqot",
+  "name": "Yozma muloqot",
+  "order": 11,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "BIZ-MEDIUM-0009",
+        "text": "Yozma muloqotning og'zaki muloqotdan afzalligi nimada?",
+        "options": [
+          "U faqat suhbatdoshlar o'rtasida qoladi",
+          "Uni saqlab qo'yish, keyinroq tahrirlash va ko'p nusxada ulashish mumkin",
+          "Uni qaytarib yoki tahrirlab bo'lmaydi",
+          "U doim tezroq tushuniladi"
+        ],
+        "correct": 1,
+        "explanation": "Yozma muloqot xususiyatlari: doimiylik, aniqlik, rasmiy struktura, tahrirlash va ulashish imkoniyati.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Yozma muloqotning xususiyatlari",
+        "sourceFile": "9-maruza_Written_communication.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": [
+      {
+        "id": "BIZ-HARD-0008",
+        "text": "Xodim ta'til so'rab ariza yozdi. Ma'ruzadagi tasnifga ko'ra bu qaysi turdagi rasmiy yozma muloqot?",
+        "options": [
+          "Shartnoma va huquqiy yozma muloqot",
+          "Buyruq beruvchi yozma muloqot",
+          "Talab qiluvchi yozma muloqot",
+          "Ma'lumot beruvchi yozma muloqot"
+        ],
+        "correct": 2,
+        "explanation": "Talab qiluvchi turga ariza, so'rov xati, tushuntirish xati, talabnoma kiradi.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "Rasmiy yozma muloqot turlari",
+        "sourceFile": "9-maruza_Written_communication.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "BIZ-FINAL-0004",
+        "text": "Quyidagi hujjatlarni ma'ruzadagi turlarga moslang: (a) buyruq; (b) ma'lumotnoma; (c) shartnoma.",
+        "options": [
+          "(a) buyruq beruvchi/farmoyish; (b) ma'lumot beruvchi; (c) huquqiy",
+          "(a) talab qiluvchi; (b) huquqiy; (c) buyruq beruvchi",
+          "(a) ma'lumot beruvchi; (b) buyruq beruvchi; (c) huquqiy",
+          "(a) huquqiy; (b) talab qiluvchi; (c) ma'lumot beruvchi"
+        ],
+        "correct": 0,
+        "explanation": "Ma'lumot beruvchi: ma'lumotnoma, bildirishnoma; buyruq beruvchi: buyruq, farmoyish; huquqiy: shartnoma, bitim.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "Rasmiy yozma muloqot turlari",
+        "sourceFile": "9-maruza_Written_communication.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-business-communication-final"
+      }
+    ]
+  }
+}

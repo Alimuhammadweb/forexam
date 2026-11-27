@@ -1,0 +1,31 @@
+{
+  "id": "t-history-turkiston-xronologiyasi",
+  "name": "Turkiston xronologiyasi",
+  "order": 14,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "HIST-HARD-0001",
+        "text": "Quyidagi voqealarni xronologik tartibda joylashtiring:\nA) Turkiston ASSR tuzilishi\nB) Turkiston Muxtoriyatining e'lon qilinishi\nC) O'zbekiston SSRning SSSR tarkibiga kiritilishi\nD) Buxoro Xalq Sovet Respublikasining e'lon qilinishi",
+        "options": [
+          "A – B – D – C",
+          "B – A – C – D",
+          "B – D – A – C",
+          "B – A – D – C"
+        ],
+        "correct": 3,
+        "explanation": "B: 1917-noyabr; A: 1918-aprel; D: 1920-oktyabr; C: 1925-may.",
+        "code": null,
+        "sourceLevel": "hard",
+        "sourceTopic": "1917–1925 yillar voqealari",
+        "sourceFile": "3-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

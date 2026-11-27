@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-try-finally",
+  "name": "try/finally",
+  "order": 30,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0012",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "fin\n-1\nfin\n5",
+          "fin\n-1\n2",
+          "-1\nfin\n2\nfin",
+          "fin\n-1\nfin\n2"
+        ],
+        "correct": 3,
+        "explanation": "finally return'dan oldin ham bajariladi; 10 // 5 = 2.",
+        "code": "def f(v):\n    try:\n        return 10 // v\n    except ZeroDivisionError:\n        return -1\n    finally:\n        print(\"fin\")\nprint(f(0))\nprint(f(5))",
+        "sourceLevel": "hard",
+        "sourceTopic": "finally",
+        "sourceFile": "Exception Handling Full.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

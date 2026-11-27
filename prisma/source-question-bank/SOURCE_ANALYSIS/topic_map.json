@@ -1,0 +1,189 @@
+{
+  "History": {
+    "topic_groups": {
+      "1-mavzu": [
+        "Fanning predmeti, maqsadi va vazifalari",
+        "Nazariy-metodologik tamoyillar",
+        "Tarixga yangicha yondashuvning 3 asosi",
+        "Tarixiy tadqiqot usullari (qiyosiy, aniq tahliliy, mantiqiy tahliliy, xronologik, sinxron, davriylashtirish, retrospektiv)"
+      ],
+      "2-mavzu": [
+        "Baqtriya va qadimgi davlatlar",
+        "Xorazmshohlar davlati va IX-XII asrlar renessansi",
+        "Mo'g'ullar bosqini va Torob qo'zg'oloni",
+        "Amir Temur davlat boshqaruvi"
+      ],
+      "3-mavzu": [
+        "Rossiya istilosi (1717-1895)",
+        "1917-yil, Turkiston Muxtoriyati",
+        "Turkiston ASSR, Xorazm va Buxoro respublikalari",
+        "1924-yil milliy-hududiy chegaralanish, 1925-27 konstitutsiyalar"
+      ],
+      "4-mavzu": [
+        "80-yillar inqirozi, kadrlar siyosati",
+        "Paxta ishi va O'zbeklar ishi",
+        "Orol fojiasi va turmush darajasi",
+        "Farg'ona voqealari (1989)",
+        "Karimov, prezidentlik lavozimi, deklaratsiya (1990)",
+        "1991-yil avgust, GKChP"
+      ],
+      "5-mavzu": [
+        "Mustaqillikning e'lon qilinishi (1991)",
+        "Konstitutsiyaviy tamoyillar va davlat ramzlari",
+        "\"O'zbek modeli\" va 6 ustuvor yo'nalish",
+        "Taraqqiyot yo'lining o'ziga xos xususiyatlari"
+      ],
+      "6-mavzu": [
+        "Bozor iqtisodiyoti belgilari",
+        "Besh tamoyil",
+        "Xususiylashtirish va bozor infratuzilmasi",
+        "Agrar islohotlar",
+        "Avtomobil sanoati va infratuzilma (Kirill yozuvida)"
+      ],
+      "7-mavzu": [
+        "Prezident saylovlari",
+        "Oliy Majlis (2005 va 2023 o'zgarishlari)",
+        "Sud tizimi, mahalliy vakillik va ijro hokimiyati",
+        "Mahalla, siyosiy partiyalar, NNTlar"
+      ],
+      "9-mavzu": [
+        "Iqtisodiy islohot yo'nalishlari, birjalar",
+        "Sug'urta kompaniyalari, bandlik",
+        "Xorijiy investitsiyalar"
+      ],
+      "10-mavzu": [
+        "Ijtimoiy himoya, nafaqalar",
+        "Imtiyozlar",
+        "Sog'liqni saqlash, davlat dasturlari",
+        "2017-2021 Harakatlar strategiyasi"
+      ]
+    },
+    "topic_count": 38
+  },
+  "Business Communication Skills": {
+    "topic_groups": {
+      "1-ma'ruza": [
+        "Muloqot tushunchasi, elementlari, maqsadlari",
+        "Biznes muloqot xususiyatlari",
+        "Muloqot modellari (Lasswell, Shannon-Weaver, Berlo, Dance)"
+      ],
+      "2-ma'ruza": [
+        "Muloqot to'siqlari turlari",
+        "To'siqlarni bartaraf etish"
+      ],
+      "3-ma'ruza": [
+        "Verbal va noverbal muloqot",
+        "Biznes etikasi, korporativ madaniyat",
+        "Netiket"
+      ],
+      "4-ma'ruza": [
+        "Tanqidiy fikrlash mohiyati va bosqichlari",
+        "Rivojlantirish usullari"
+      ],
+      "5-ma'ruza": [
+        "Olti shlyapa usuli (de Bono)",
+        "Shlyapa ketma-ketliklari"
+      ],
+      "6-ma'ruza": [
+        "Vaqtni boshqarish, 7 bosqich",
+        "SMART",
+        "Pareto",
+        "Eisenhower matritsasi"
+      ],
+      "7-ma'ruza": [
+        "Shaxsiy rivojlanish rejasi",
+        "SWOT va PEST"
+      ],
+      "8-ma'ruza": [
+        "Omma oldida nutq tayyorgarligi",
+        "Ethos/Pathos/Logos"
+      ],
+      "8_1-ma'ruza (talaba taqdimoti)": [
+        "Notiqlik san'ati tarixi va mashhur notiqlar"
+      ],
+      "9-ma'ruza": [
+        "Rasmiy yozma muloqot xususiyatlari",
+        "Rasmiy hujjat turlari"
+      ],
+      "12-ma'ruza": [
+        "Intervyuga tayyorgarlik",
+        "STAR",
+        "Intervyu turlari, soft skills"
+      ]
+    },
+    "topic_count": 26
+  },
+  "Artificial Intelligence": {
+    "topic_groups": {
+      "Week1": [
+        "AI darajalari, LLM, hallucination",
+        "AI vositalari xaritasi",
+        "Claude ekotizimi"
+      ],
+      "Week2": [
+        "Prompt 5 elementi (KKRMF)",
+        "Bo'laklash va iteratsiya",
+        "Qadam-baqadam fikrlash"
+      ],
+      "Week3": [
+        "Hallucination 6 turi",
+        "Tekshirish 5 usuli",
+        "Xavf darajalari, inson tekshiruvi"
+      ],
+      "Week4": [
+        "Modellar va tanlov uchburchagi",
+        "Token, kontekst oynasi",
+        "Funksiya tanlash, Projects"
+      ],
+      "Week5": [
+        "Ish jarayoni va prompt zanjiri",
+        "Agentlar",
+        "Artifacts"
+      ],
+      "Week6": [
+        "Ma'lumot toifalari va qonun",
+        "AI siyosati, akademik halollik",
+        "Bias, diagnostika"
+      ],
+      "Week8": [
+        "AI ta'limda: repetitor, adaptiv tizimlar",
+        "Samarali o'qish usullari",
+        "Avtomatlashtirilgan baholash"
+      ],
+      "Week9": [
+        "Qaror sikli, analitika turlari, KPI",
+        "Dataset tayyorlash",
+        "Talqin xatolari"
+      ]
+    },
+    "topic_count": 24
+  },
+  "Introduction to Programming (Python)": {
+    "topic_groups": {
+      "Strings": [
+        "split/join/slicing",
+        "replace, isalpha, count, any/all, abs"
+      ],
+      "Loops": [
+        "for, while, nested loops, for-else"
+      ],
+      "Collections": [
+        "Unpacking, enumerate, zip",
+        "Dictionary",
+        "Sets",
+        "List comprehensions"
+      ],
+      "Functions": [
+        "def, return, scope",
+        "*args/**kwargs",
+        "lambda"
+      ],
+      "Errors and files": [
+        "Exception handling (try/except/else/finally)",
+        "Fayllar bilan ishlash",
+        "import va o'rnatilgan modullar"
+      ]
+    },
+    "topic_count": 13
+  }
+}

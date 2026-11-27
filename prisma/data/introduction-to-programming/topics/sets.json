@@ -1,0 +1,92 @@
+{
+  "id": "t-introduction-to-programming-sets",
+  "name": "Sets",
+  "order": 8,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "PROG-EASY-0008",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "4",
+          "3",
+          "6",
+          "2"
+        ],
+        "correct": 1,
+        "explanation": "To'plam faqat unikal elementlarni saqlaydi: {1,2,3}.",
+        "code": "print(len({1, 2, 2, 3, 3, 3}))",
+        "sourceLevel": "easy",
+        "sourceTopic": "unikal",
+        "sourceFile": "To‘plamlar (Sets) - Lesson 11.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "PROG-EASY-0009",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "<class 'tuple'>",
+          "<class 'list'>",
+          "<class 'dict'>",
+          "<class 'set'>"
+        ],
+        "correct": 2,
+        "explanation": "{} bo'sh lug'atni yaratadi; bo'sh to'plam uchun set() ishlatiladi.",
+        "code": "print(type({}))",
+        "sourceLevel": "easy",
+        "sourceTopic": "set()",
+        "sourceFile": "To‘plamlar (Sets) - Lesson 11.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0008",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "[3, 4]",
+          "[1, 2, 3, 4, 5, 6]",
+          "[1, 2]",
+          "[1, 2, 5, 6]"
+        ],
+        "correct": 3,
+        "explanation": "^ simmetrik farq: faqat bittasida bor elementlar.",
+        "code": "set1 = {1, 2, 3, 4}\nset2 = {3, 4, 5, 6}\nprint(sorted(set1 ^ set2))",
+        "sourceLevel": "medium",
+        "sourceTopic": "to'plam",
+        "sourceFile": "Midterm savollar.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "PROG-MEDIUM-0009",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "[2, 3] [1, 2, 3, 4]",
+          "[2, 3, 4] [1, 2, 3, 4]",
+          "[2, 3] [1, 4]",
+          "[1, 4] [2, 3]"
+        ],
+        "correct": 0,
+        "explanation": "& kesishma, | birlashma.",
+        "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(sorted(a & b), sorted(a | b))",
+        "sourceLevel": "medium",
+        "sourceTopic": "to'plam",
+        "sourceFile": "To‘plamlar (Sets) - Lesson 11.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

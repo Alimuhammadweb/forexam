@@ -1,0 +1,163 @@
+[
+  {
+    "id": "BIZ-FINAL-0001",
+    "subject": "Business Communication Skills",
+    "topic": "Vaqtni boshqarish",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Talabaning vazifalari: (1) ertaga topshiriladigan loyiha; (2) guruh chatidagi muhim bo'lmagan xabarlarga javob; (3) kelasi semestr uchun yangi ko'nikmani o'rganish rejasi; (4) ijtimoiy tarmoqlarda vaqt o'tkazish. Eisenhower matritsasi bo'yicha to'g'ri taqsimot qaysi?",
+    "code": null,
+    "options": {
+      "A": "(1) rejalashtir; (2) darhol bajar; (3) o'chir; (4) topshir",
+      "B": "(1) darhol bajar; (2) topshir; (3) rejalashtir; (4) o'chir",
+      "C": "(1) topshir; (2) o'chir; (3) darhol bajar; (4) rejalashtir",
+      "D": "(1) darhol bajar; (2) rejalashtir; (3) topshir; (4) o'chir"
+    },
+    "correct_answer": "B",
+    "explanation": "Shoshilinch+muhim – darhol; shoshilinch lekin muhim emas – topshir; muhim lekin shoshilinch emas – rejalashtir (maqsad: ko'proq shu kvadratda ishlash); ikkalasi ham emas – o'chir.",
+    "source": {
+      "file": "6-maruza_TIME-MANAGEMENT.pptx",
+      "topic": "Eisenhower matritsasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-FINAL-0002",
+    "subject": "Business Communication Skills",
+    "topic": "Omma oldida nutq",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi uch gapni to'g'ri uslublarga moslang: (a) \"Biz resurslarimiz cheklangan ekanini bilamiz; qayta ishlash ularni uzoqroq saqlaydi\"; (b) \"Isrofgarchilik – axloqsizlik\"; (c) \"O'rmonlarini yo'qotayotgan hayvonlarni o'ylab ko'ring\".",
+    "code": null,
+    "options": {
+      "A": "(a) pathos; (b) ethos; (c) logos",
+      "B": "(a) logos; (b) pathos; (c) ethos",
+      "C": "(a) logos; (b) ethos; (c) pathos",
+      "D": "(a) ethos; (b) logos; (c) pathos"
+    },
+    "correct_answer": "C",
+    "explanation": "Logos – mantiq, ethos – axloq, pathos – his-tuyg'u.",
+    "source": {
+      "file": "8-maruza_OralPresentation.pptx",
+      "topic": "Notiqlik uslublari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-FINAL-0003",
+    "subject": "Business Communication Skills",
+    "topic": "Olti shlyapa",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Ma'ruzada \"Ishlash imkoniyati tavsifi (Performance Review)\" uchun tavsiya etilgan to'g'ri ketma-ketlik qaysi?",
+    "code": null,
+    "options": {
+      "A": "Blue, Yellow, Black, White, Blue, Green, Blue",
+      "B": "Blue, White, Green, Red, Yellow, Black, Green, Blue",
+      "C": "Blue, White, Black, Green, Blue",
+      "D": "Blue, Red, White, Yellow, Black, Green, Blue"
+    },
+    "correct_answer": "D",
+    "explanation": "Boshqa variantlar mos ravishda yechim aniqlash, strategik rejalashtirish va muammolarni hal qilish uchun berilgan.",
+    "source": {
+      "file": "5-maruza_six_thinking hat.pptx",
+      "topic": "Olti shlyapa – qo'llanilishi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-FINAL-0004",
+    "subject": "Business Communication Skills",
+    "topic": "Yozma muloqot",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagi hujjatlarni ma'ruzadagi turlarga moslang: (a) buyruq; (b) ma'lumotnoma; (c) shartnoma.",
+    "code": null,
+    "options": {
+      "A": "(a) buyruq beruvchi/farmoyish; (b) ma'lumot beruvchi; (c) huquqiy",
+      "B": "(a) talab qiluvchi; (b) huquqiy; (c) buyruq beruvchi",
+      "C": "(a) ma'lumot beruvchi; (b) buyruq beruvchi; (c) huquqiy",
+      "D": "(a) huquqiy; (b) talab qiluvchi; (c) ma'lumot beruvchi"
+    },
+    "correct_answer": "A",
+    "explanation": "Ma'lumot beruvchi: ma'lumotnoma, bildirishnoma; buyruq beruvchi: buyruq, farmoyish; huquqiy: shartnoma, bitim.",
+    "source": {
+      "file": "9-maruza_Written_communication.pptx",
+      "topic": "Rasmiy yozma muloqot turlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-FINAL-0005",
+    "subject": "Business Communication Skills",
+    "topic": "Tanqidiy fikrlash",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "\"Talabalar darsda telefon ishlatishlari kerakmi?\" masalasida ma'ruzada tanqidiy fikrlash natijasi qanday xulosa bilan yakunlangan?",
+    "code": null,
+    "options": {
+      "A": "Telefonlarni darsda mutlaqo taqiqlash",
+      "B": "Muvozanatli yondashuv: telefonlarga faqat dars bilan bog'liq maqsadlardagina ruxsat berish",
+      "C": "Masala dalillar bilan hal qilinmaydi",
+      "D": "Telefonlarni har qanday maqsadda ruxsat etish"
+    },
+    "correct_answer": "B",
+    "explanation": "Dalillar tarafdorlari: axborot topish, interaktivlik; qarshilar: chalg'ish, diqqat pasayishi → muvozanatli yondashuv.",
+    "source": {
+      "file": "4-maruza_tanqidiy_fikrlash.pptx",
+      "topic": "Tanqidiy fikrlash amaliyoti"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-FINAL-0006",
+    "subject": "Business Communication Skills",
+    "topic": "Vaqtni boshqarish",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Quyidagilardan qaysi biri vaqtni samarali boshqarishning ma'ruzadagi 7 bosqichiga kirmaydi?",
+    "code": null,
+    "options": {
+      "A": "Chegaralaringizni qabul qiling",
+      "B": "Vazifalar ro'yxatini yozing",
+      "C": "Chegaralaringizni inkor qilib, hamma vazifaga ulguring",
+      "D": "Katta vazifalarni kichik bo'laklarga ajrating"
+    },
+    "correct_answer": "C",
+    "explanation": "7 bosqichdan biri aynan chegaralarni qabul qilish: hammaga hammasini ulgura olmaydi.",
+    "source": {
+      "file": "6-maruza_TIME-MANAGEMENT.pptx",
+      "topic": "Vaqtni samarali boshqarishning 7 bosqichi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-FINAL-0007",
+    "subject": "Business Communication Skills",
+    "topic": "Ishga joylashish",
+    "difficulty": "final_exam",
+    "language": "uz",
+    "question": "Nomzod intervyuda: \"Loyihamizda server tez-tez ishdan chiqardi. Men backend mas'uli edim. Keshlashni joriy qildim. Natijada javob vaqti ikki barobar qisqardi.\" dedi. STAR bo'yicha \"Keshlashni joriy qildim\" qaysi elementga mos?",
+    "code": null,
+    "options": {
+      "A": "Situation (vaziyat)",
+      "B": "Result (natija)",
+      "C": "Task (vazifa)",
+      "D": "Action (harakat)"
+    },
+    "correct_answer": "D",
+    "explanation": "Situation – server muammosi; Task – backend mas'uliyati; Action – keshlash; Result – javob vaqti 2 barobar qisqargani.",
+    "source": {
+      "file": "12-maruza_Ishga joylashish.pptx",
+      "topic": "STAR texnikasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

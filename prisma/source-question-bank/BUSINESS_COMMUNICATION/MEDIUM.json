@@ -1,0 +1,232 @@
+[
+  {
+    "id": "BIZ-MEDIUM-0001",
+    "subject": "Business Communication Skills",
+    "topic": "Muloqot maqsadlari",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Menejer xodimdan hisobotni ertaga ertalabgacha tayyorlashni talab qildi. Bu muloqotning qaysi maqsadiga misol bo'ladi?",
+    "code": null,
+    "options": {
+      "A": "Xabardor qilish",
+      "B": "So'rash",
+      "C": "Ishontirish",
+      "D": "Munosabatlarni o'rnatish"
+    },
+    "correct_answer": "B",
+    "explanation": "So'rash – jo'natuvchi qabul qiluvchidan muayyan harakatni bajarishini talab qilish maqsadida muloqot qilishi.",
+    "source": {
+      "file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+      "topic": "Muloqot maqsadlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0002",
+    "subject": "Business Communication Skills",
+    "topic": "Verbal va noverbal muloqot",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Quyidagilardan qaysi biri noog'zaki (non-verbal) muloqot vositasi hisoblanmaydi?",
+    "code": null,
+    "options": {
+      "A": "Yuz ifodasi (mimika)",
+      "B": "Tovush ohangi (intonatsiya)",
+      "C": "Telefon orqali og'zaki suhbat",
+      "D": "Ko'z bilan aloqa"
+    },
+    "correct_answer": "C",
+    "explanation": "Noog'zaki vositalar: mimika, gestikulyatsiya, pozalar, masofa, intonatsiya, ko'z bilan aloqa. Telefon suhbati – og'zaki muloqot.",
+    "source": {
+      "file": "3-maruza_Muloqot turlari.pptx",
+      "topic": "Noog'zaki muloqot"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0003",
+    "subject": "Business Communication Skills",
+    "topic": "Muloqot to'siqlari",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Jamoada \"deadline\" atamasi turli xodimlar uchun turli ma'no bildirib, xatolik kelib chiqdi. Bu qaysi to'siq turiga misol?",
+    "code": null,
+    "options": {
+      "A": "Jismoniy to'siq",
+      "B": "Emotsional to'siq",
+      "C": "Texnologik to'siq",
+      "D": "Semantik to'siq"
+    },
+    "correct_answer": "D",
+    "explanation": "Semantik to'siqlar: atamalarning ikki xil ma'nosi, jargon, noto'g'ri kontekst. Yechim – terminlar lug'ati.",
+    "source": {
+      "file": "2-maruza_Biznesda_Muloqot_tusiqlari.pptx",
+      "topic": "Semantik to'siqlar"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0004",
+    "subject": "Business Communication Skills",
+    "topic": "Muloqot to'siqlari",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Jismoniy to'siqlarni (shovqin, yomon akustika) kamaytirish uchun ma'ruzada qaysi amaliy maslahat berilgan?",
+    "code": null,
+    "options": {
+      "A": "Muhim yig'ilishlarni shovqinsiz muhitga ko'chirish yoki yozib olish",
+      "B": "Yig'ilishlarni qisqartirish",
+      "C": "Xabarlarni faqat yozma yuborish",
+      "D": "Barcha atamalarni lug'atga kiritish"
+    },
+    "correct_answer": "A",
+    "explanation": "Jismoniy to'siqlar uchun akustik panellar, sifatli mikrofon/kamera va shovqinsiz muhit tavsiya etiladi.",
+    "source": {
+      "file": "2-maruza_Biznesda_Muloqot_tusiqlari.pptx",
+      "topic": "Jismoniy to'siqlar"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0005",
+    "subject": "Business Communication Skills",
+    "topic": "Omma oldida nutq",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Notiq: \"Daraxtlar kesilishi tufayli har kuni uylarini yo'qotayotgan hayvonlar haqida o'ylang\" dedi. Bu qaysi uslubga misol?",
+    "code": null,
+    "options": {
+      "A": "Logos",
+      "B": "Pathos",
+      "C": "Aniq tahliliy uslub",
+      "D": "Ethos"
+    },
+    "correct_answer": "B",
+    "explanation": "Pathos – tinglovchilarning his-tuyg'ulariga murojaat.",
+    "source": {
+      "file": "8-maruza_OralPresentation.pptx",
+      "topic": "Notiqlik uslublari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0006",
+    "subject": "Business Communication Skills",
+    "topic": "Omma oldida nutq",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Notiq: \"Qayta ishlash – to'g'ri ish; cheklangan resurslarni isrof qilish kelajak avlodlardan o'g'irlashdir\" dedi. Bu qaysi uslubga misol?",
+    "code": null,
+    "options": {
+      "A": "Logos",
+      "B": "Gestikulyatsiya",
+      "C": "Ethos",
+      "D": "Pathos"
+    },
+    "correct_answer": "C",
+    "explanation": "Ethos – auditoriyaning axloqiy me'yorlariga murojaat.",
+    "source": {
+      "file": "8-maruza_OralPresentation.pptx",
+      "topic": "Notiqlik uslublari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0007",
+    "subject": "Business Communication Skills",
+    "topic": "Olti shlyapa",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Guruh muhokamada g'ayrioddiy, hatto ishlamaydigandek ko'rinadigan yangi g'oyalarni ham aytmoqda. Bu qaysi shlyapa?",
+    "code": null,
+    "options": {
+      "A": "Oq",
+      "B": "Sariq",
+      "C": "Qora",
+      "D": "Yashil"
+    },
+    "correct_answer": "D",
+    "explanation": "Yashil shlyapa – ijodiy yondashuv, g'oyalar ishlab chiqish.",
+    "source": {
+      "file": "5-maruza_six_thinking hat.pptx",
+      "topic": "Olti shlyapa usuli"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0008",
+    "subject": "Business Communication Skills",
+    "topic": "Vaqtni boshqarish",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Elektron xatlarga javob berish va kichik telefon qo'ng'iroqlari Eisenhower matritsasida qaysi kvadratga kiradi?",
+    "code": null,
+    "options": {
+      "A": "Shoshilinch, lekin muhim emas (topshir)",
+      "B": "Muhim, lekin shoshilinch emas (rejalashtir)",
+      "C": "Shoshilinch ham, muhim ham emas (o'chir)",
+      "D": "Shoshilinch va muhim (darhol bajar)"
+    },
+    "correct_answer": "A",
+    "explanation": "Ma'ruzadagi misol: elektron xatlar, uchrashuvlar, kichik telefon qo'ng'iroqlari – topshirish mumkin bo'lgan ishlar.",
+    "source": {
+      "file": "6-maruza_TIME-MANAGEMENT.pptx",
+      "topic": "Eisenhower matritsasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0009",
+    "subject": "Business Communication Skills",
+    "topic": "Yozma muloqot",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Yozma muloqotning og'zaki muloqotdan afzalligi nimada?",
+    "code": null,
+    "options": {
+      "A": "U faqat suhbatdoshlar o'rtasida qoladi",
+      "B": "Uni saqlab qo'yish, keyinroq tahrirlash va ko'p nusxada ulashish mumkin",
+      "C": "Uni qaytarib yoki tahrirlab bo'lmaydi",
+      "D": "U doim tezroq tushuniladi"
+    },
+    "correct_answer": "B",
+    "explanation": "Yozma muloqot xususiyatlari: doimiylik, aniqlik, rasmiy struktura, tahrirlash va ulashish imkoniyati.",
+    "source": {
+      "file": "9-maruza_Written_communication.pptx",
+      "topic": "Yozma muloqotning xususiyatlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-MEDIUM-0010",
+    "subject": "Business Communication Skills",
+    "topic": "Ishga joylashish",
+    "difficulty": "medium",
+    "language": "uz",
+    "question": "Texnik intervyu (Technical Interview) asosan nimani sinovdan o'tkazadi?",
+    "code": null,
+    "options": {
+      "A": "Nomzodning shaxsiyati va motivatsiyasini",
+      "B": "Kompaniya haqidagi umumiy ma'lumotlarini",
+      "C": "Bilim va amaliy ko'nikmalarni (dasturlash tushunchalari, DSA, ma'lumotlar bazasi so'rovlari)",
+      "D": "Kiyinish madaniyatini"
+    },
+    "correct_answer": "C",
+    "explanation": "HR intervyu shaxsiyat va motivatsiyaga, texnik intervyu bilim va amaliy ko'nikmalarga e'tibor qaratadi.",
+    "source": {
+      "file": "12-maruza_Ishga joylashish.pptx",
+      "topic": "Intervyu turlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

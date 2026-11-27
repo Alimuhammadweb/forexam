@@ -1,0 +1,232 @@
+[
+  {
+    "id": "BIZ-EASY-0001",
+    "subject": "Business Communication Skills",
+    "topic": "Muloqot asoslari",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Ma'ruzaga ko'ra muloqot nima?",
+    "code": null,
+    "options": {
+      "A": "Faqat og'zaki nutq orqali buyruq berish",
+      "B": "Axborotni bir tomonlama yozma shaklda yetkazish",
+      "C": "Faqat rasmiy hujjatlar almashinuvi",
+      "D": "Ikki yoki undan ortiq shaxslar o'rtasida axborot almashish jarayoni"
+    },
+    "correct_answer": "D",
+    "explanation": "Muloqot – ikki yoki undan ortiq shaxslar o'rtasida axborot almashish jarayoni.",
+    "source": {
+      "file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+      "topic": "Muloqot tushunchasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0002",
+    "subject": "Business Communication Skills",
+    "topic": "Muloqot asoslari",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Quyidagilardan qaysi biri biznes muloqotining xususiyatlariga kiradi?",
+    "code": null,
+    "options": {
+      "A": "Maqsadlilik",
+      "B": "Tasodifiylik",
+      "C": "Norasmiylik va spontanlik",
+      "D": "Shaxsiy manfaatga yo'naltirilganlik"
+    },
+    "correct_answer": "A",
+    "explanation": "Biznes muloqoti xususiyatlari: rasmiylik, maqsadlilik, strategik yondashuv, natijaga yo'naltirilganlik.",
+    "source": {
+      "file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+      "topic": "Biznes muloqotining xususiyatlari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0003",
+    "subject": "Business Communication Skills",
+    "topic": "Muloqot modellari",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Harold Lasswell 1948-yilda yaratgan muloqot modeli qanday model sifatida tanilgan?",
+    "code": null,
+    "options": {
+      "A": "Tranzaksion ikki tomonlama model",
+      "B": "Muloqotning chiziqli (bir yo'nalishli) modeli",
+      "C": "Doiraviy qayta aloqa modeli",
+      "D": "Spiral (helix) model"
+    },
+    "correct_answer": "B",
+    "explanation": "Lasswell modeli chiziqli, bir yo'nalishli jarayon modeli hisoblanadi; spiral model esa Frank Dance (1967) ga tegishli.",
+    "source": {
+      "file": "1-maruza_Biznesda_Muloqot_Ko‘nikmalari.pptx",
+      "topic": "Muloqot modellari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0004",
+    "subject": "Business Communication Skills",
+    "topic": "Olti shlyapa",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "\"Olti shlyapa\" usulida oq shlyapa nimani ifodalaydi?",
+    "code": null,
+    "options": {
+      "A": "His-tuyg'ular va sezgi",
+      "B": "Ijodiy g'oyalar",
+      "C": "Neytral va ob'ektiv fikrlash: raqamlar va faktlar",
+      "D": "Jarayonni boshqarish"
+    },
+    "correct_answer": "C",
+    "explanation": "Oq shlyapa – faktlar va raqamlar; qizil – his-tuyg'u; yashil – ijodkorlik; ko'k – jarayonni boshqarish.",
+    "source": {
+      "file": "5-maruza_six_thinking hat.pptx",
+      "topic": "Olti shlyapa usuli"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0005",
+    "subject": "Business Communication Skills",
+    "topic": "Olti shlyapa",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "\"Olti shlyapa\" usulida jarayonni boshqarish uchun qaysi rangdagi shlyapa mas'ul?",
+    "code": null,
+    "options": {
+      "A": "Sariq",
+      "B": "Yashil",
+      "C": "Qora",
+      "D": "Moviy (ko'k)"
+    },
+    "correct_answer": "D",
+    "explanation": "Moviy shlyapa o'ylash jarayonini nazorat qiladi va muhokamaning boshida hamda oxirida ishlatiladi.",
+    "source": {
+      "file": "5-maruza_six_thinking hat.pptx",
+      "topic": "Olti shlyapa usuli"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0006",
+    "subject": "Business Communication Skills",
+    "topic": "Shaxsiy rivojlanish",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "SWOT tahlili qaysi to'rt jihatni aniqlaydi?",
+    "code": null,
+    "options": {
+      "A": "Kuchli tomonlar, zaif tomonlar, imkoniyatlar va xatarlar",
+      "B": "Siyosiy, iqtisodiy, ijtimoiy va texnologik omillar",
+      "C": "Maqsadlar, vazifalar, natijalar va muddatlar",
+      "D": "Reja, tashkil etish, nazorat va baholash"
+    },
+    "correct_answer": "A",
+    "explanation": "SWOT – Strengths, Weaknesses, Opportunities, Threats. (Oxirgi variant PEST tahliliga mos keladi.)",
+    "source": {
+      "file": "7-maruza_personal_development.pptx",
+      "topic": "Shaxsiy SWOT tahlil"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0007",
+    "subject": "Business Communication Skills",
+    "topic": "Ishga joylashish",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Intervyuda STAR texnikasidagi harflar nimani anglatadi?",
+    "code": null,
+    "options": {
+      "A": "Skill, Talent, Ambition, Reward",
+      "B": "Situation, Task, Action, Result",
+      "C": "Strategy, Tactic, Analysis, Review",
+      "D": "Start, Think, Act, Reflect"
+    },
+    "correct_answer": "B",
+    "explanation": "STAR: vaziyat, vazifa, harakat va natija – tajribani real misol bilan asoslash usuli.",
+    "source": {
+      "file": "12-maruza_Ishga joylashish.pptx",
+      "topic": "STAR texnikasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0008",
+    "subject": "Business Communication Skills",
+    "topic": "Vaqtni boshqarish",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Eisenhower matritsasi vazifalarni qaysi ikki mezon bo'yicha tartiblaydi?",
+    "code": null,
+    "options": {
+      "A": "Murakkablik va xarajat",
+      "B": "Davomiylik va muddat",
+      "C": "Muhimlik va shoshilinchlik",
+      "D": "Foyda va xavf"
+    },
+    "correct_answer": "C",
+    "explanation": "Matritsa to'rt kvadratdan iborat: shoshilinch va muhim, muhim lekin shoshilinch emas, shoshilinch lekin muhim emas, ikkalasi ham emas.",
+    "source": {
+      "file": "6-maruza_TIME-MANAGEMENT.pptx",
+      "topic": "Eisenhower matritsasi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0009",
+    "subject": "Business Communication Skills",
+    "topic": "Vaqtni boshqarish",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Pareto printsipi (80/20 qoidasi) nimani bildiradi?",
+    "code": null,
+    "options": {
+      "A": "Vazifalarning 80 foizini topshirish kerak",
+      "B": "Vaqtning 80 foizini dam olishga ajratish kerak",
+      "C": "Maqsadlarning 20 foizi amalga oshmaydi",
+      "D": "Natijalarning 80 foizi sabablarning 20 foizidan kelib chiqadi"
+    },
+    "correct_answer": "D",
+    "explanation": "Ishda vazifalarning 20% i 80% natijani beradi – eng samarali ishlarga e'tibor qaratish kerak.",
+    "source": {
+      "file": "6-maruza_TIME-MANAGEMENT.pptx",
+      "topic": "Pareto printsipi"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  },
+  {
+    "id": "BIZ-EASY-0010",
+    "subject": "Business Communication Skills",
+    "topic": "Omma oldida nutq",
+    "difficulty": "easy",
+    "language": "uz",
+    "question": "Qadimgi yunonlar notiqlik san'atining ishontirish vositalarini qanday uch uslubga ajratgan (ma'ruzadagi atamalar)?",
+    "code": null,
+    "options": {
+      "A": "Ethos, pathos, logos",
+      "B": "Kirish, asosiy qism, xulosa",
+      "C": "Mimika, ohang, ishora",
+      "D": "Fakt, fikr, xulosa"
+    },
+    "correct_answer": "A",
+    "explanation": "Ethos – axloq, pathos – his-tuyg'u, logos – mantiq va aql-zakovatga murojaat.",
+    "source": {
+      "file": "8-maruza_OralPresentation.pptx",
+      "topic": "Notiqlik san'atining uslublari"
+    },
+    "verification_status": "verified_against_lecture_text",
+    "supplementary": false
+  }
+]

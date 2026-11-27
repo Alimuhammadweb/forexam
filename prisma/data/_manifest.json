@@ -1,0 +1,33 @@
+{
+  "generatedFrom": "prisma/source-question-bank",
+  "totalSubjects": 4,
+  "totalTopics": 122,
+  "totalExams": 4,
+  "totalQuestions": 192,
+  "totalOptions": 768,
+  "totalCodeSnippets": 66,
+  "totalDiscrepancyNotes": 3,
+  "questionIdsSha256": "c80770b6d899ce824f0698299abeac6b4a9809e8ebb23190c685aa96a89e6f1c",
+  "subjects": {
+    "history": {
+      "questions": 39,
+      "topics": 24,
+      "exams": 1
+    },
+    "business-communication": {
+      "questions": 41,
+      "topics": 13,
+      "exams": 1
+    },
+    "artificial-intelligence": {
+      "questions": 42,
+      "topics": 27,
+      "exams": 1
+    },
+    "introduction-to-programming": {
+      "questions": 70,
+      "topics": 58,
+      "exams": 1
+    }
+  }
+}

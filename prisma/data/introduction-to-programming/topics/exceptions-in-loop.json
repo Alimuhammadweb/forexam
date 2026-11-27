@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-exceptions-in-loop",
+  "name": "Exceptions in loop",
+  "order": 51,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0005",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "skip x\nzero\n30",
+          "skip x\nzero\n10",
+          "skip x\nzero\n40",
+          "zero\nskip x\n30"
+        ],
+        "correct": 0,
+        "explanation": "100//10 = 10, 100//5 = 20 → 30; 'x' ValueError, '0' ZeroDivisionError.",
+        "code": "values = [\"10\", \"x\", \"5\", \"0\"]\ntotal = 0\nfor v in values:\n    try:\n        total += 100 // int(v)\n    except ValueError:\n        print(\"skip\", v)\n    except ZeroDivisionError:\n        print(\"zero\")\nprint(total)",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "ZeroDivisionError",
+        "sourceFile": "Exception Handling Full.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

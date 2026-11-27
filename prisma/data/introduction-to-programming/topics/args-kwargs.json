@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-args-kwargs",
+  "name": "*args + **kwargs",
+  "order": 28,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0010",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "('Aziz', 'Dasturchi')\n('age', 30, 'city', 'Samarqand')",
+          "('Aziz', 'Dasturchi')\n{'age': 30, 'city': 'Samarqand'}",
+          "('Aziz', 'Dasturchi', 30, 'Samarqand')\n{}",
+          "['Aziz', 'Dasturchi']\n{'age': 30, 'city': 'Samarqand'}"
+        ],
+        "correct": 1,
+        "explanation": "args – kortej, kwargs – lug'at.",
+        "code": "def person_info(*args, **kwargs):\n    print(args)\n    print(kwargs)\nperson_info(\"Aziz\", \"Dasturchi\", age=30, city=\"Samarqand\")",
+        "sourceLevel": "hard",
+        "sourceTopic": "kwargs",
+        "sourceFile": "Python'da_args_va_kwargs_bilan_Moslashuvchan_Funksiyalar.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

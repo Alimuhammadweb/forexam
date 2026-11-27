@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-imports",
+  "name": "Imports",
+  "order": 58,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0012",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "4.0 4",
+          "4 3",
+          "16.0 3",
+          "4.0 3"
+        ],
+        "correct": 3,
+        "explanation": "sqrt float qaytaradi (4.0), floor(3.7) = 3.",
+        "code": "import math\nprint(math.sqrt(16), math.floor(3.7))",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "math",
+        "sourceFile": "Python_ning_O'rnatilgan_Kutubxonalari_import_Modullari_To'liq_Ro'yxati.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

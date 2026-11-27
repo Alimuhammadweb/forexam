@@ -6,13 +6,13 @@ export const dynamic = "force-dynamic";
 
 export async function POST(req: NextRequest) {
   let body: unknown;
-  try { body = await req.json(); } catch { return NextResponse.json({ error: "Invalid JSON" }, { status: 400 }); }
+  try { body = await req.json(); } catch { return NextResponse.json({ error: "Noto‘g‘ri so‘rov" }, { status: 400 }); }
   const submissions = parseSubmissions((body as { answers?: unknown } | null)?.answers);
-  if (!submissions) return NextResponse.json({ error: "answers must be a non-empty array of {questionId, optionId}" }, { status: 400 });
+  if (!submissions) return NextResponse.json({ error: "Javoblar ro‘yxati noto‘g‘ri" }, { status: 400 });
   try {
     return NextResponse.json({ results: await checkAnswers(submissions) });
   } catch (e) {
     console.error(e);
-    return NextResponse.json({ error: "Failed to validate answers" }, { status: 500 });
+    return NextResponse.json({ error: "Javoblarni tekshirib bo‘lmadi" }, { status: 500 });
   }
 }

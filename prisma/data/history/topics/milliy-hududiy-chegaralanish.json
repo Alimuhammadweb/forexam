@@ -1,0 +1,31 @@
+{
+  "id": "t-history-milliy-hududiy-chegaralanish",
+  "name": "Milliy-hududiy chegaralanish",
+  "order": 23,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "HIST-FINAL-0002",
+        "text": "1924-yildagi milliy-hududiy chegaralanishga ma'ruzada qanday baho berilgan?",
+        "options": [
+          "U Turkiston xalqlarining o'z taqdirini o'zi belgilash huquqining to'liq ro'yobga chiqishi bo'lgan",
+          "U Buxoro va Xorazm xalq respublikalarini mustahkamlagan",
+          "U mustamlakachilikning \"Bo'lib tashla hukmronlik qil\" qoidasiga asosan o'tkazilgan",
+          "U Turkiston ASSRni mustaqil davlatga aylantirgan"
+        ],
+        "correct": 2,
+        "explanation": "1924-yilda Turkiston ASSR, Buxoro va Xorazm respublikalari tugatilib, o'rnida O'zbekiston SSR va boshqa tuzilmalar tashkil etilgan.",
+        "code": null,
+        "sourceLevel": "final_exam",
+        "sourceTopic": "1924-yil chegaralanish",
+        "sourceFile": "3-mavzu tarix.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-history-final"
+      }
+    ]
+  }
+}

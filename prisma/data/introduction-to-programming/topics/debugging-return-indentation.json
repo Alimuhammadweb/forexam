@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-debugging-return-indentation",
+  "name": "Debugging return indentation",
+  "order": 55,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-FINAL-0009",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "2",
+          "0",
+          "12",
+          "None"
+        ],
+        "correct": 0,
+        "explanation": "return sikl ichida (if bilan bir darajada) bo'lgani uchun birinchi iteratsiyada qaytadi: 2.",
+        "code": "def even_sum(nums):\n    total = 0\n    for n in nums:\n        if n % 2 == 0:\n            total += n\n        return total\nprint(even_sum([2, 4, 6]))",
+        "sourceLevel": "final_exam",
+        "sourceTopic": "return",
+        "sourceFile": "Examples_Returning_Values_from_Functions.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": "exam-introduction-to-programming-final"
+      }
+    ]
+  }
+}

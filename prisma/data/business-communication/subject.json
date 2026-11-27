@@ -1,0 +1,9 @@
+{
+  "id": "s-business-communication",
+  "slug": "business-communication",
+  "name": "Biznes kommunikatsiya ko‘nikmalari",
+  "description": "Ish muloqoti, taqdimot va hujjatlar bilan ishlash",
+  "icon": "messages",
+  "color": "emerald",
+  "order": 2
+}

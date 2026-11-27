@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-while",
+  "name": "While",
+  "order": 16,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0004",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "n = 4\nn = 3\nn = 2\nn = 1\nafter loop: 0",
+          "n = 4\nn = 3\nn = 2\nafter loop: 1",
+          "n = 4\nn = 3\nafter loop: 3",
+          "n = 4\nn = 3\nn = 2\nafter loop: 2"
+        ],
+        "correct": 3,
+        "explanation": "n == 2 bo'lganda break ishlaydi; n kamaytirilmaydi, shuning uchun 'after loop: 2'.",
+        "code": "n = 4\nwhile n > 0:\n    print(\"n =\", n)\n    if n == 2:\n        break\n    n -= 1\nprint(\"after loop:\", n)",
+        "sourceLevel": "medium",
+        "sourceTopic": "while",
+        "sourceFile": "Intro to Pro Final Exam Examples.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-range",
+  "name": "Range",
+  "order": 7,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "PROG-EASY-0007",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "2\n5\n8",
+          "2\n5\n8\n10",
+          "3\n6\n9",
+          "2\n5\n8\n11"
+        ],
+        "correct": 0,
+        "explanation": "range(2,10,3): 2, 5, 8 (keyingisi 11 > 9).",
+        "code": "for i in range(2, 10, 3):\n    print(i)",
+        "sourceLevel": "easy",
+        "sourceTopic": "range",
+        "sourceFile": "Examples and Tasks For Loop.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [],
+    "hard": []
+  }
+}

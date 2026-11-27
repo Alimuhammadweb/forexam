@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-enumerate-zip",
+  "name": "enumerate + zip",
+  "order": 42,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-EXPERT-0010",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "[(1, 'a', 1), (2, 'b', 2)]",
+          "[(1, ('a', 1)), (2, ('b', 2)), (3, ('c', None))]",
+          "[(0, ('a', 1)), (1, ('b', 2))]",
+          "[(1, ('a', 1)), (2, ('b', 2))]"
+        ],
+        "correct": 3,
+        "explanation": "zip qisqa ketma-ketlikda to'xtaydi; enumerate juftlikni (indeks, (nom, qiymat)) ko'rinishida beradi.",
+        "code": "names = [\"a\", \"b\", \"c\"]\nvals = [1, 2]\nprint(list(enumerate(zip(names, vals), start=1)))",
+        "sourceLevel": "expert",
+        "sourceTopic": "enumerate",
+        "sourceFile": "Examples Unpacking, Enumeration, and the zip Function.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

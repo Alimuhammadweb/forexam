@@ -1,0 +1,52 @@
+{
+  "id": "t-introduction-to-programming-string-methods",
+  "name": "String methods",
+  "order": 10,
+  "difficulties": {
+    "easy": [
+      {
+        "id": "PROG-EASY-0011",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "orange apple apple",
+          "apple apple apple",
+          "orange orange orange",
+          "orange orange apple"
+        ],
+        "correct": 0,
+        "explanation": "Uchinchi argument (count) nechta almashtirishni cheklaydi.",
+        "code": "print(\"apple apple apple\".replace(\"apple\", \"orange\", 1))",
+        "sourceLevel": "easy",
+        "sourceTopic": "replace",
+        "sourceFile": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0014",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "False False 1",
+          "True False 1",
+          "True False 3",
+          "True True 1"
+        ],
+        "correct": 1,
+        "explanation": "isalpha() faqat harflar bo'lsa True; count('b') = 1.",
+        "code": "print(\"Hello\".isalpha(), \"Hello123\".isalpha(), \"abc\".count(\"b\"))",
+        "sourceLevel": "medium",
+        "sourceTopic": "isalpha",
+        "sourceFile": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

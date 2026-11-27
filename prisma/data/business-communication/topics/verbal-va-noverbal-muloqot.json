@@ -1,0 +1,31 @@
+{
+  "id": "t-business-communication-verbal-va-noverbal-muloqot",
+  "name": "Verbal va noverbal muloqot",
+  "order": 9,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "BIZ-MEDIUM-0002",
+        "text": "Quyidagilardan qaysi biri noog'zaki (non-verbal) muloqot vositasi hisoblanmaydi?",
+        "options": [
+          "Yuz ifodasi (mimika)",
+          "Tovush ohangi (intonatsiya)",
+          "Telefon orqali og'zaki suhbat",
+          "Ko'z bilan aloqa"
+        ],
+        "correct": 2,
+        "explanation": "Noog'zaki vositalar: mimika, gestikulyatsiya, pozalar, masofa, intonatsiya, ko'z bilan aloqa. Telefon suhbati – og'zaki muloqot.",
+        "code": null,
+        "sourceLevel": "medium",
+        "sourceTopic": "Noog'zaki muloqot",
+        "sourceFile": "3-maruza_Muloqot turlari.pptx",
+        "verificationStatus": "verified_against_lecture_text",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

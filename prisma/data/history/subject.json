@@ -1,0 +1,9 @@
+{
+  "id": "s-history",
+  "slug": "history",
+  "name": "Tarix",
+  "description": "O‘zbekiston tarixi: qadimgi davlatlardan mustaqillikkacha",
+  "icon": "landmark",
+  "color": "amber",
+  "order": 1
+}

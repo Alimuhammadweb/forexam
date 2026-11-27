@@ -1,0 +1,51 @@
+{
+  "id": "t-introduction-to-programming-comprehension",
+  "name": "Comprehension",
+  "order": 17,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0006",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "['MARY', 'RICHARD', 'NOAH', 'KATE']",
+          "['Mary', 'Richard', 'Noah', 'Kate']",
+          "['Mary', 'Richard', 'Noah', 'KATE']",
+          "['mary', 'Richard', 'Noah', 'KATE']"
+        ],
+        "correct": 1,
+        "explanation": "title() har so'zning birinchi harfini bosh, qolganini kichik qiladi.",
+        "code": "names = [\"mary\", \"Richard\", \"Noah\", \"KATE\"]\nprint([n.title() for n in names])",
+        "sourceLevel": "medium",
+        "sourceTopic": "title()",
+        "sourceFile": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      },
+      {
+        "id": "PROG-MEDIUM-0007",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "[0, 1, 4, 9, 16, 25]",
+          "[1, 9, 25]",
+          "[0, 4, 16]",
+          "[0, 4, 16, 36]"
+        ],
+        "correct": 2,
+        "explanation": "Filtr juft x larni tanlaydi: 0, 2, 4 → 0, 4, 16.",
+        "code": "print([x * x for x in range(6) if x % 2 == 0])",
+        "sourceLevel": "medium",
+        "sourceTopic": "comprehension",
+        "sourceFile": "List comprehensions (Roʻyxat komprehensiyalari).docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

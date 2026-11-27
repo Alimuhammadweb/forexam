@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-zip",
+  "name": "zip",
+  "order": 14,
+  "difficulties": {
+    "easy": [],
+    "medium": [
+      {
+        "id": "PROG-MEDIUM-0002",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "Ali 90\nSara 85\nJohn 78\nBob 0",
+          "Ali 90\nSara 85\nJohn 78",
+          "Ali 90\nSara 85",
+          "Ali 90\nSara 85\nJohn 78\nBob None"
+        ],
+        "correct": 1,
+        "explanation": "zip() eng qisqa ketma-ketlikda to'xtaydi; 'Bob' juftlik topmaydi.",
+        "code": "students = [\"Ali\", \"Sara\", \"John\", \"Bob\"]\nscores = [90, 85, 78]\nfor s, sc in zip(students, scores):\n    print(s, sc)",
+        "sourceLevel": "medium",
+        "sourceTopic": "zip",
+        "sourceFile": "Examples Unpacking, Enumeration, and the zip Function.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ],
+    "hard": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-abs",
+  "name": "abs",
+  "order": 46,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-EXPERT-0014",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "7.5 -3",
+          "-7.5 3",
+          "7 3",
+          "7.5 3"
+        ],
+        "correct": 3,
+        "explanation": "abs() modulni qaytaradi.",
+        "code": "print(abs(-7.5), abs(3))",
+        "sourceLevel": "expert",
+        "sourceTopic": "abs(",
+        "sourceFile": "replace(), isalpha, any() vs all(), count, abs Pythonda.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}

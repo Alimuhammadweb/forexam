@@ -1,0 +1,31 @@
+{
+  "id": "t-introduction-to-programming-dict-of-lists",
+  "name": "Dict of lists",
+  "order": 31,
+  "difficulties": {
+    "easy": [],
+    "medium": [],
+    "hard": [
+      {
+        "id": "PROG-HARD-0013",
+        "text": "Quyidagi kod ishga tushirilganda nima chop etiladi?",
+        "options": [
+          "{3: ['bat', 'cat', 'dog'], 4: ['kiwi', 'pear'], 5: ['apple'], 6: ['banana']}",
+          "{3: ['bat', 'cat', 'dog'], 4: ['kiwi', 'pear'], 5: ['apple', 'banana']}",
+          "{3: ['bat', 'cat', 'dog'], 4: ['kiwi'], 5: ['pear', 'apple'], 6: ['banana']}",
+          "{'bat': 3, 'cat': 3, 'dog': 3, 'kiwi': 4, 'pear': 4, 'apple': 5, 'banana': 6}"
+        ],
+        "correct": 0,
+        "explanation": "So'z uzunligi bo'yicha guruhlash.",
+        "code": "words = ['bat', 'cat', 'dog', 'kiwi', 'pear', 'apple', 'banana']\nd = {}\nfor w in words:\n    if len(w) not in d:\n        d[len(w)] = []\n    d[len(w)].append(w)\nprint(d)",
+        "sourceLevel": "hard",
+        "sourceTopic": "dict",
+        "sourceFile": "Midterm savollar.docx",
+        "verificationStatus": "verified_code_executed",
+        "supplementary": false,
+        "language": "uz",
+        "examId": null
+      }
+    ]
+  }
+}
