@@ -1,237 +1,254 @@
 "use client";
-import { useMemo, useRef, useState } from "react";
-import { ArrowDownUp, ArrowLeft, Bold, Heading2, List, ListOrdered, NotebookPen, Pencil, Plus, Save, Search, StickyNote, Trash2, TriangleAlert } from "lucide-react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { ArrowDownUp, ArrowLeft, BookOpen, ChevronDown, CircleHelp, DatabaseBackup, FolderOpen, NotebookPen, Pencil, Plus, Search, StickyNote, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ConfirmDialog } from "@/components/ui/confirm-dialog";
 import { EmptyState, ErrorNote, Spinner } from "@/components/ui/states";
-import { NoteContent, excerpt } from "@/components/notes/note-content";
-import { CONTENT_MAX, TITLE_MAX, createNote, deleteNote, searchNotes, sortNotes, updateNote, useNotes, type Note, type NoteSort } from "@/lib/notes";
-import { useHydrated } from "@/lib/storage";
+import { FlagPanel, IMPORTANCE_STYLE, ImportanceBadge, PersonalBadge } from "@/components/notes/note-badges";
+import { NoteEditor } from "@/components/notes/note-editor";
+import { NoteMarkdown } from "@/components/notes/note-markdown";
+import { TopicReader } from "@/components/notes/topic-reader";
+import { ApiFailure, api, markLegacyMigrated, readLegacyNotes, useFetch } from "@/lib/notes-client";
+import { IMPORTANCE_LABEL, IMPORTANCE_ORDER } from "@/lib/note-text";
+import type { FlagInfo, Note, NoteImportanceKey, NoteSort, NoteSummary, NotesTree } from "@/lib/note-types";
 import { themeFor } from "@/lib/theme";
 import { cn, formatDateTime } from "@/lib/utils";
-import type { SubjectInfo } from "@/lib/types";
 
-type Mode = { type: "list" } | { type: "view"; id: string } | { type: "edit"; id: string | null };
+const PAGE = 60;
+const SORTS: { v: NoteSort; label: string }[] = [{ v: "order", label: "Dars tartibi bo‘yicha" }, { v: "newest", label: "Avval yangilari" }, { v: "oldest", label: "Avval eskilari" }, { v: "title", label: "Sarlavha bo‘yicha" }];
 
-function SubjectChip({ subject }: { subject: SubjectInfo | undefined }) {
-  if (!subject) return null;
-  const t = themeFor(subject.color);
-  return <span className={cn("max-w-full truncate rounded-full px-2.5 py-0.5 text-xs font-medium", t.iconWrap, t.text)}>{subject.name}</span>;
+/** All navigation state lives in the URL, so the back button and shared links work. */
+function useParams() {
+  const sp = useSearchParams(), router = useRouter(), pathname = usePathname();
+  const get = (k: string) => sp.get(k) ?? "";
+  const set = useCallback((patch: Record<string, string | null>, push = true) => {
+    const next = new URLSearchParams(sp.toString());
+    for (const [k, v] of Object.entries(patch)) { if (v) next.set(k, v); else next.delete(k); }
+    const qs = next.toString(); const url = qs ? `${pathname}?${qs}` : pathname;
+    if (push) router.push(url, { scroll: false }); else router.replace(url, { scroll: false });
+  }, [sp, router, pathname]);
+  return { get, set };
 }
 
-function Dates({ note }: { note: Note }) {
-  const edited = note.updatedAt !== note.createdAt;
+function Breadcrumb({ tree, note }: { tree: NotesTree; note: { subjectId: string | null; topicTitle: string | null; subtopicTitle: string | null } }) {
+  const subject = tree.subjects.find((s) => s.id === note.subjectId);
+  const parts = [subject?.name, note.topicTitle?.split(".")[0], note.subtopicTitle].filter(Boolean);
+  return parts.length ? <p className="truncate text-xs text-muted-foreground">{parts.join(" › ")}</p> : null;
+}
+
+/* ───────── legacy browser notes → database ───────── */
+function LegacyBanner({ onDone }: { onDone: () => void }) {
+  const [count, setCount] = useState(0); const [busy, setBusy] = useState(false); const [msg, setMsg] = useState<string | null>(null); const [err, setErr] = useState<string | null>(null);
+  useEffect(() => { setCount(readLegacyNotes().length); }, []);
+  if (count === 0 && !msg) return null;
+  const move = async () => {
+    setBusy(true); setErr(null);
+    try {
+      const r = await api<{ imported: number; alreadyThere: number; skipped: number }>("/api/notes/import-local", { method: "POST", body: JSON.stringify({ notes: readLegacyNotes() }) });
+      markLegacyMigrated(); setCount(0); setMsg(`${r.imported + r.alreadyThere} ta qayd bazaga ko‘chirildi${r.skipped ? ` (${r.skipped} tasi o‘qib bo‘lmadi)` : ""}. Brauzerdagi nusxa o‘chirilmadi.`); onDone();
+    } catch (e) { setErr(e instanceof ApiFailure ? e.message : "Ko‘chirib bo‘lmadi."); } finally { setBusy(false); }
+  };
   return (
-    <p className="text-xs text-muted-foreground">
-      Yaratilgan: {formatDateTime(note.createdAt)}{edited && <> · O‘zgartirilgan: {formatDateTime(note.updatedAt)}</>}
-    </p>
+    <div role="status" className="flex flex-col gap-3 rounded-xl border border-brand/30 bg-brand/8 px-4 py-3 text-sm sm:flex-row sm:items-center">
+      <DatabaseBackup className="h-5 w-5 shrink-0 text-brand" />
+      <p className="flex-1 text-muted-foreground">{msg ?? <>Bu brauzerda <b className="text-foreground">{count} ta</b> eski shaxsiy qayd saqlangan. Endi qaydlar bazada saqlanadi — eski qaydlaringizni ko‘chirib oling.</>}{err && <span className="mt-1 block text-danger">{err}</span>}</p>
+      {count > 0 && <Button size="sm" onClick={move} disabled={busy}>{busy ? "Ko‘chirilmoqda…" : "Bazaga ko‘chirish"}</Button>}
+    </div>
   );
 }
 
-function Editor({ note, subjects, onCancel, onSaved }: { note: Note | null; subjects: SubjectInfo[]; onCancel: () => void; onSaved: (n: Note) => void }) {
-  const [title, setTitle] = useState(note?.title ?? "");
-  const [content, setContent] = useState(note?.content ?? "");
-  const [subjectId, setSubjectId] = useState<string>(note?.subjectId && subjects.some((s) => s.id === note.subjectId) ? note.subjectId : "");
-  const [error, setError] = useState<string | null>(null);
-  const [confirmLeave, setConfirmLeave] = useState(false);
-  const area = useRef<HTMLTextAreaElement>(null);
-  const dirty = title !== (note?.title ?? "") || content !== (note?.content ?? "") || subjectId !== (note?.subjectId ?? "");
+/* ───────── navigation tree ───────── */
+function NavTree({ tree, s, t, origin, onPick }: { tree: NotesTree; s: string; t: string; origin: string; onPick: (p: Record<string, string | null>) => void }) {
+  const base: Record<string, string | null> = { n: null, edit: null, v: null, q: null };
+  const item = "flex w-full cursor-pointer items-center gap-2 rounded-xl px-3 py-2 text-left text-sm transition-colors";
+  return (
+    <nav aria-label="Fanlar va mavzular" className="space-y-1">
+      <button onClick={() => onPick({ ...base, s: null, t: null, o: null })} aria-current={!s && !t && !origin ? "true" : undefined} className={cn(item, !s && !t && !origin ? "bg-primary/15 text-foreground" : "text-muted-foreground hover:bg-white/5 hover:text-foreground")}>
+        <BookOpen className="h-4 w-4" />Barcha qaydlar<span className="ml-auto text-xs">{tree.totalImported + tree.totalPersonal}</span>
+      </button>
+      {tree.subjects.map((sub) => {
+        const open = s === sub.id; const th = themeFor(sub.color);
+        return (
+          <div key={sub.id}>
+            <button onClick={() => onPick({ ...base, s: sub.id, t: null, o: null })} aria-expanded={open} className={cn(item, open && !t ? "bg-primary/15 text-foreground" : "text-muted-foreground hover:bg-white/5 hover:text-foreground")}>
+              <span className={cn("h-2 w-2 shrink-0 rounded-full", th.bar)} /><span className="min-w-0 flex-1 truncate font-medium">{sub.name}</span>
+              <span className="text-xs">{sub.noteCount + sub.personalCount}</span><ChevronDown className={cn("h-3.5 w-3.5 transition-transform", open && "rotate-180")} />
+            </button>
+            {open && (
+              <ul className="ml-3 mt-1 space-y-0.5 border-l border-border pl-2">
+                {sub.topics.map((tp) => (
+                  <li key={tp.id}>
+                    <button onClick={() => onPick({ ...base, s: sub.id, t: tp.id, o: null })} aria-current={t === tp.id ? "true" : undefined} title={tp.title}
+                      className={cn("flex w-full cursor-pointer items-start gap-2 rounded-lg px-2.5 py-1.5 text-left text-[13px] leading-snug transition-colors", t === tp.id ? "bg-primary/15 text-foreground" : "text-muted-foreground hover:bg-white/5 hover:text-foreground")}>
+                      <span className="line-clamp-2 flex-1">{tp.title}</span>
+                      <span className="mt-0.5 shrink-0 text-[11px]">{tp.noteCount + tp.personalCount}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        );
+      })}
+      <button onClick={() => onPick({ ...base, s: null, t: null, o: "USER" })} aria-current={origin === "USER" ? "true" : undefined} className={cn(item, "mt-2 border-t border-border pt-3", origin === "USER" ? "bg-violet-400/15 text-foreground" : "text-muted-foreground hover:bg-white/5 hover:text-foreground")}>
+        <StickyNote className="h-4 w-4 text-violet-300" />Shaxsiy qaydlarim<span className="ml-auto text-xs">{tree.totalPersonal}</span>
+      </button>
+    </nav>
+  );
+}
 
-  const save = () => {
-    const input = { title, content, subjectId: subjectId || null };
-    const res = note ? updateNote(note.id, input) : createNote(input);
-    if (res.ok) onSaved(res.note); else setError(res.error);
-  };
-  const back = () => (dirty ? setConfirmLeave(true) : onCancel());
-
-  const edit = (fn: (value: string, start: number, end: number) => { value: string; start: number; end: number }) => {
-    const el = area.current; if (!el) return;
-    const r = fn(content, el.selectionStart, el.selectionEnd);
-    setContent(r.value);
-    requestAnimationFrame(() => { el.focus(); el.setSelectionRange(r.start, r.end); });
-  };
-  const wrap = (mark: string) => edit((v, s, e) => ({ value: v.slice(0, s) + mark + v.slice(s, e) + mark + v.slice(e), start: s + mark.length, end: e + mark.length }));
-  const prefix = (p: string) => edit((v, s, e) => {
-    const ls = v.lastIndexOf("\n", s - 1) + 1;
-    const block = v.slice(ls, e).split("\n").map((l, i) => (p === "1. " ? `${i + 1}. ` : p) + l).join("\n");
-    return { value: v.slice(0, ls) + block + v.slice(e), start: ls, end: ls + block.length };
-  });
-
-  const tools = [
-    { label: "Qalin matn", icon: Bold, run: () => wrap("**") },
-    { label: "Sarlavha", icon: Heading2, run: () => prefix("## ") },
-    { label: "Ro‘yxat", icon: List, run: () => prefix("- ") },
-    { label: "Raqamli ro‘yxat", icon: ListOrdered, run: () => prefix("1. ") },
-  ];
-
+/* ───────── single note ───────── */
+function NoteDetail({ id, tree, onBack, onEdit, onDeleted }: { id: string; tree: NotesTree; onBack: () => void; onEdit: (n: Note) => void; onDeleted: () => void }) {
+  const r = useFetch<{ note: Note; flags: FlagInfo[] }>(`/api/notes/${encodeURIComponent(id)}`);
+  const [del, setDel] = useState(false); const [delErr, setDelErr] = useState<string | null>(null);
+  if (r.loading) return <Spinner label="Qayd yuklanmoqda…" />;
+  if (r.error || !r.data) return <EmptyState icon={StickyNote} title="Qayd topilmadi" text={r.error ?? undefined} action={<Button onClick={onBack}>Qaydlarga qaytish</Button>} />;
+  const { note, flags } = r.data; const mine = note.origin === "USER";
+  const edited = note.updatedAt !== note.createdAt;
   return (
     <div className="animate-fade-up mx-auto max-w-3xl space-y-4">
       <div className="flex items-center gap-3">
-        <Button variant="ghost" size="icon" onClick={back} aria-label="Orqaga"><ArrowLeft className="h-5 w-5" /></Button>
-        <h2 className="text-xl font-bold tracking-tight">{note ? "Qaydni tahrirlash" : "Yangi qayd"}</h2>
+        <Button variant="ghost" size="icon" onClick={onBack} aria-label="Orqaga"><ArrowLeft className="h-5 w-5" /></Button>
+        {mine && <div className="ml-auto flex gap-2">
+          <Button variant="secondary" size="sm" onClick={() => onEdit(note)}><Pencil className="h-4 w-4" />Tahrirlash</Button>
+          <Button variant="secondary" size="sm" className="text-danger hover:border-danger/40" onClick={() => setDel(true)}><Trash2 className="h-4 w-4" />O‘chirish</Button>
+        </div>}
       </div>
-      <Card className="space-y-4 p-4 sm:p-6">
-        <div>
-          <label htmlFor="note-title" className="mb-1.5 block text-sm font-medium">Sarlavha</label>
-          <input id="note-title" className="field" value={title} maxLength={TITLE_MAX} onChange={(e) => setTitle(e.target.value)} placeholder="Masalan: Python sikllari bo‘yicha xulosa" />
+      <Card className={cn("space-y-4 border-l-4 p-5 sm:p-8", note.importance ? IMPORTANCE_STYLE[note.importance].bar : mine ? "border-l-violet-400" : "")}>
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center gap-2">{mine ? <PersonalBadge /> : null}<ImportanceBadge level={note.importance} /></div>
+          <Breadcrumb tree={tree} note={note} />
+          <h2 className="break-words text-2xl font-bold tracking-tight">{note.title || "Sarlavhasiz qayd"}</h2>
+          {mine ? <p className="text-xs text-muted-foreground">Yaratilgan: {formatDateTime(note.createdAt)}{edited && <> · O‘zgartirilgan: {formatDateTime(note.updatedAt)}</>}</p>
+            : <p className="text-xs text-muted-foreground">Tayyor o‘quv qaydi · tahrirlab bo‘lmaydi</p>}
         </div>
-        <div>
-          <label htmlFor="note-subject" className="mb-1.5 block text-sm font-medium">Fan <span className="font-normal text-muted-foreground">(ixtiyoriy)</span></label>
-          <select id="note-subject" className="field" value={subjectId} onChange={(e) => setSubjectId(e.target.value)}>
-            <option value="">Fan tanlanmagan</option>
-            {subjects.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
-          </select>
-        </div>
-        <div>
-          <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-            <label htmlFor="note-content" className="text-sm font-medium">Matn</label>
-            <div className="flex gap-1" role="toolbar" aria-label="Formatlash">
-              {tools.map(({ label, icon: Icon, run }) => (
-                <button key={label} type="button" onClick={run} title={label} aria-label={label}
-                  className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg border border-border bg-field text-muted-foreground transition-colors hover:border-[#34416a] hover:text-foreground"><Icon className="h-4 w-4" /></button>
-              ))}
-            </div>
-          </div>
-          <textarea id="note-content" ref={area} className="field min-h-[16rem] resize-y leading-relaxed sm:min-h-[22rem]" value={content} maxLength={CONTENT_MAX} onChange={(e) => setContent(e.target.value)}
-            placeholder={"Qaydingizni shu yerga yozing…\n\n## Sarlavha\n- ro‘yxat bandi\n**qalin matn**"} />
-          <p className="mt-1.5 text-right text-xs text-muted-foreground">{content.length} / {CONTENT_MAX}</p>
-        </div>
-        {error && <ErrorNote message={error} />}
-        <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
-          <Button variant="secondary" onClick={back}>Bekor qilish</Button>
-          <Button onClick={save}><Save className="h-4 w-4" />Saqlash</Button>
-        </div>
+        <hr className="border-border" />
+        {note.content.trim() ? <NoteMarkdown content={note.content} /> : <p className="text-sm text-muted-foreground">Bu qaydda matn yo‘q.</p>}
+        {note.source && <p className="border-t border-border pt-3 text-xs text-muted-foreground">Manba: {note.source}</p>}
       </Card>
-      <ConfirmDialog open={confirmLeave} title="Saqlanmagan o‘zgarishlar bor" confirmLabel="Saqlamasdan chiqish" cancelLabel="Tahrirlashni davom ettirish" tone="danger" onConfirm={onCancel} onCancel={() => setConfirmLeave(false)}>
-        Qaydga kiritilgan o‘zgarishlar saqlanmagan. Chiqsangiz, ular yo‘qoladi.
+      <FlagPanel flags={flags} defaultOpen />
+      <ConfirmDialog open={del} tone="danger" title="Qayd o‘chirilsinmi?" confirmLabel="O‘chirish" onCancel={() => { setDel(false); setDelErr(null); }}
+        onConfirm={async () => { try { await api(`/api/notes/${encodeURIComponent(note.id)}`, { method: "DELETE" }); setDel(false); onDeleted(); } catch (e) { setDelErr(e instanceof ApiFailure ? e.message : "Qaydni o‘chirib bo‘lmadi."); } }}>
+        “{note.title || "Sarlavhasiz qayd"}” qaydi butunlay o‘chiriladi. Bu amalni bekor qilib bo‘lmaydi.{delErr && <span className="mt-2 block text-danger">{delErr}</span>}
       </ConfirmDialog>
     </div>
   );
 }
 
-export function NotesView({ subjects }: { subjects: SubjectInfo[] }) {
-  const ready = useHydrated();
-  const { notes, recovered } = useNotes();
-  const [mode, setMode] = useState<Mode>({ type: "list" });
-  const [query, setQuery] = useState("");
-  const [sort, setSort] = useState<NoteSort>("newest");
-  const [subjectFilter, setSubjectFilter] = useState("all");
-  const [toDelete, setToDelete] = useState<Note | null>(null);
-  const [deleteError, setDeleteError] = useState<string | null>(null);
+/* ───────── main ───────── */
+export function NotesView() {
+  const { get, set } = useParams();
+  const s = get("s"), t = get("t"), n = get("n"), edit = get("edit"), view = get("v"), imp = get("imp") as NoteImportanceKey | "", origin = get("o"), sort = (get("sort") || "order") as NoteSort, q = get("q");
+  const tree = useFetch<NotesTree>("/api/notes/tree");
+  const [qInput, setQInput] = useState(q); const [limit, setLimit] = useState(PAGE); const [navOpen, setNavOpen] = useState(false);
+  useEffect(() => setQInput(q), [q]);
+  useEffect(() => { if (qInput === q) return; const h = setTimeout(() => { set({ q: qInput.trim() || null, n: null, edit: null, v: view || (t ? "list" : null) }, false); setLimit(PAGE); }, 300); return () => clearTimeout(h); }, [qInput, q, set, view, t]);
 
-  const subjectById = useMemo(() => new Map(subjects.map((s) => [s.id, s])), [subjects]);
-  const visible = useMemo(() => {
-    const filtered = subjectFilter === "all" ? notes : subjectFilter === "none" ? notes.filter((n) => !n.subjectId) : notes.filter((n) => n.subjectId === subjectFilter);
-    return sortNotes(searchNotes(filtered, query), sort);
-  }, [notes, query, sort, subjectFilter]);
+  const subject = tree.data?.subjects.find((x) => x.id === s);
+  const topic = subject?.topics.find((x) => x.id === t);
+  const filtering = !!q || !!imp || !!origin || view === "list";
+  const mode: "edit" | "note" | "reader" | "overview" | "list" = edit ? "edit" : n ? "note" : t && !filtering ? "reader" : s && !t && !filtering ? "overview" : "list";
+  const listUrl = mode === "list" ? `/api/notes?${new URLSearchParams({ ...(s ? { subjectId: s } : {}), ...(t ? { topicId: t } : {}), ...(imp ? { importance: imp } : {}), ...(origin ? { origin } : {}), ...(q ? { q } : {}), sort, limit: String(limit) })}` : null;
+  const list = useFetch<{ notes: NoteSummary[]; total: number }>(listUrl);
+  const editing = useFetch<{ note: Note }>(edit && edit !== "new" ? `/api/notes/${encodeURIComponent(edit)}` : null);
 
-  if (!ready) return <Spinner label="Qaydlar yuklanmoqda…" />;
+  const refreshAll = () => { tree.reload(); list.reload(); };
+  const pick = (p: Record<string, string | null>, keepQuery = "") => { setNavOpen(false); setLimit(PAGE); setQInput(keepQuery); set({ imp: null, sort: null, ...p, q: keepQuery || null }); };
 
-  const current = mode.type === "list" ? null : notes.find((n) => n.id === (mode.type === "view" ? mode.id : mode.id)) ?? null;
+  if (tree.loading && !tree.data) return <Spinner label="Qaydlar yuklanmoqda…" />;
+  if (tree.error || !tree.data) return <Card className="mx-auto mt-8 max-w-xl space-y-3 p-8 text-center"><ErrorNote message={tree.error ?? "Qaydlarni yuklab bo‘lmadi."} /><p className="text-sm text-muted-foreground">PostgreSQL ishlayotganini va migratsiyalar qo‘llanganini tekshiring.</p><Button variant="secondary" onClick={tree.reload}>Qayta urinish</Button></Card>;
+  const data = tree.data;
+  const openNote = (id: string) => set({ n: id, edit: null });
+  const backToList = () => set({ n: null, edit: null });
+  const scopeName = topic ? topic.title.split(".")[0] + (topic.title.includes(".") ? "." : "") : subject?.name;
+  const searchEverywhere = () => pick({ s: null, t: null, o: null }, q);
 
-  if (mode.type === "edit") {
-    if (mode.id && !current) return <EmptyState icon={StickyNote} title="Qayd topilmadi" action={<Button onClick={() => setMode({ type: "list" })}>Qaydlarga qaytish</Button>} />;
-    return <Editor key={mode.id ?? "new"} note={current} subjects={subjects} onCancel={() => setMode(current ? { type: "view", id: current.id } : { type: "list" })} onSaved={(n) => setMode({ type: "view", id: n.id })} />;
-  }
-
-  const confirmDelete = (
-    <ConfirmDialog open={!!toDelete} tone="danger" title="Qayd o‘chirilsinmi?" confirmLabel="O‘chirish"
-      onCancel={() => { setToDelete(null); setDeleteError(null); }}
-      onConfirm={() => { if (!toDelete) return; if (deleteNote(toDelete.id)) { setToDelete(null); setDeleteError(null); if (mode.type === "view") setMode({ type: "list" }); } else setDeleteError("Qaydni o‘chirib bo‘lmadi."); }}>
-      “{toDelete?.title || "Sarlavhasiz qayd"}” qaydi butunlay o‘chiriladi. Bu amalni bekor qilib bo‘lmaydi.
-      {deleteError && <span className="mt-2 block text-danger">{deleteError}</span>}
-    </ConfirmDialog>
-  );
-
-  if (mode.type === "view") {
-    if (!current) return <EmptyState icon={StickyNote} title="Qayd topilmadi" action={<Button onClick={() => setMode({ type: "list" })}>Qaydlarga qaytish</Button>} />;
-    return (
-      <div className="animate-fade-up mx-auto max-w-3xl space-y-4">
-        <div className="flex items-center gap-3">
-          <Button variant="ghost" size="icon" onClick={() => setMode({ type: "list" })} aria-label="Qaydlarga qaytish"><ArrowLeft className="h-5 w-5" /></Button>
-          <div className="ml-auto flex gap-2">
-            <Button variant="secondary" size="sm" onClick={() => setMode({ type: "edit", id: current.id })}><Pencil className="h-4 w-4" />Tahrirlash</Button>
-            <Button variant="secondary" size="sm" className="text-danger hover:border-danger/40" onClick={() => setToDelete(current)}><Trash2 className="h-4 w-4" />O‘chirish</Button>
-          </div>
-        </div>
-        <Card className="space-y-4 p-5 sm:p-8">
-          <div className="space-y-2">
-            <SubjectChip subject={current.subjectId ? subjectById.get(current.subjectId) : undefined} />
-            <h2 className="break-words text-2xl font-bold tracking-tight">{current.title || "Sarlavhasiz qayd"}</h2>
-            <Dates note={current} />
-          </div>
-          <hr className="border-border" />
-          {current.content.trim() ? <NoteContent content={current.content} /> : <p className="text-sm text-muted-foreground">Bu qaydda matn yo‘q.</p>}
-        </Card>
-        {confirmDelete}
-      </div>
-    );
-  }
-
-  return (
-    <div className="animate-fade-up space-y-6">
-      {recovered && (
-        <div role="status" className="flex items-start gap-3 rounded-xl border border-warning/30 bg-warning/8 px-4 py-3 text-sm text-muted-foreground">
-          <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0 text-warning" />
-          <p>Saqlangan qaydlarning bir qismini o‘qib bo‘lmadi. Asl ma’lumotning zaxira nusxasi brauzerda saqlab qo‘yildi, o‘qiladigan qaydlar esa ko‘rsatilmoqda.</p>
-        </div>
-      )}
-
-      <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
-        <div className="relative flex-1">
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-          <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Qaydlarni qidirish" placeholder="Sarlavha va matn bo‘yicha qidirish…" className="field pl-10" />
-        </div>
-        <div className="grid grid-cols-2 gap-3 sm:flex">
-          <div className="relative">
-            <ArrowDownUp className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-            <select aria-label="Saralash" value={sort} onChange={(e) => setSort(e.target.value as NoteSort)} className="field pl-9 sm:w-44">
-              <option value="newest">Avval yangilari</option><option value="oldest">Avval eskilari</option>
-            </select>
-          </div>
-          <select aria-label="Fan bo‘yicha filtr" value={subjectFilter} onChange={(e) => setSubjectFilter(e.target.value)} className="field sm:w-56">
-            <option value="all">Barcha fanlar</option><option value="none">Fansiz qaydlar</option>
-            {subjects.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
-          </select>
-        </div>
-        <Button onClick={() => setMode({ type: "edit", id: null })}><Plus className="h-4 w-4" />Yangi qayd</Button>
-      </div>
-
-      {notes.length === 0 ? (
-        <Card className="p-4 sm:p-8">
-          <EmptyState icon={NotebookPen} title="Hozircha qaydlar yo‘q" text="Shaxsiy xulosalaringiz va o‘quv eslatmalaringizni shu yerda yozib boring. Qaydlar faqat shu brauzerda saqlanadi."
-            action={<Button onClick={() => setMode({ type: "edit", id: null })}><Plus className="h-4 w-4" />Birinchi qaydni yozish</Button>} />
-        </Card>
-      ) : visible.length === 0 ? (
-        <Card className="p-4 sm:p-8"><EmptyState icon={Search} title="Hech narsa topilmadi" text="Qidiruv so‘zini yoki filtrni o‘zgartirib ko‘ring."
-          action={<Button variant="secondary" onClick={() => { setQuery(""); setSubjectFilter("all"); }}>Filtrlarni tozalash</Button>} /></Card>
-      ) : (
-        <>
-          <p className="text-sm text-muted-foreground">{visible.length === notes.length ? `Jami ${notes.length} ta qayd` : `${notes.length} tadan ${visible.length} tasi ko‘rsatilmoqda`}</p>
-          <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {visible.map((n) => (
-              <li key={n.id} className="min-w-0">
-                <Card className="group flex h-full flex-col p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#34416a]">
-                  <button onClick={() => setMode({ type: "view", id: n.id })} className="min-w-0 flex-1 cursor-pointer rounded-lg text-left">
-                    <SubjectChip subject={n.subjectId ? subjectById.get(n.subjectId) : undefined} />
-                    <h3 className="mt-2 line-clamp-2 break-words text-base font-semibold leading-snug">{n.title || "Sarlavhasiz qayd"}</h3>
-                    <p className="mt-1.5 line-clamp-4 break-words text-sm leading-relaxed text-muted-foreground">{excerpt(n.content) || "Matn yo‘q"}</p>
-                  </button>
-                  <div className="mt-4 flex items-end justify-between gap-2 border-t border-border pt-3">
-                    <Dates note={n} />
-                    <div className="flex shrink-0 gap-1">
-                      <Button variant="ghost" size="icon" className="h-8 w-8" onClick={() => setMode({ type: "edit", id: n.id })} aria-label={`Tahrirlash: ${n.title}`}><Pencil className="h-4 w-4" /></Button>
-                      <Button variant="ghost" size="icon" className="h-8 w-8 hover:text-danger" onClick={() => setToDelete(n)} aria-label={`O‘chirish: ${n.title}`}><Trash2 className="h-4 w-4" /></Button>
-                    </div>
-                  </div>
-                </Card>
-              </li>
+  const body = (() => {
+    if (mode === "edit") {
+      if (edit !== "new" && editing.loading) return <Spinner label="Qayd yuklanmoqda…" />;
+      if (edit !== "new" && (editing.error || !editing.data)) return <EmptyState icon={StickyNote} title="Qayd topilmadi" action={<Button onClick={backToList}>Qaydlarga qaytish</Button>} />;
+      return <NoteEditor key={edit} note={editing.data?.note ?? null} tree={data} defaults={{ subjectId: s, topicId: t }} onCancel={() => (n ? set({ edit: null }) : backToList())} onSaved={(saved) => { tree.reload(); set({ n: saved.id, edit: null }); }} />;
+    }
+    if (mode === "note") return <NoteDetail key={n} id={n} tree={data} onBack={() => set({ n: null })} onEdit={(x) => set({ edit: x.id })} onDeleted={() => { tree.reload(); set({ n: null, edit: null }); }} />;
+    if (mode === "reader" && topic) return <TopicReader key={`${t}-${imp}`} topicId={t} importance={imp || null} onOpenNote={openNote} />;
+    if (mode === "overview" && subject) {
+      return (
+        <div className="space-y-4">
+          <h2 className="text-2xl font-bold tracking-tight">{subject.name}</h2>
+          <p className="text-sm text-muted-foreground">{subject.topics.length} ta mavzu · {subject.noteCount} ta tayyor qayd{subject.personalCount ? ` · ${subject.personalCount} ta shaxsiy qayd` : ""}</p>
+          <ul className="grid gap-3 md:grid-cols-2">
+            {subject.topics.map((tp, i) => (
+              <li key={tp.id}><button onClick={() => pick({ s: subject.id, t: tp.id })} className="group flex h-full w-full cursor-pointer flex-col rounded-2xl border border-border bg-card p-4 text-left transition-all hover:-translate-y-0.5 hover:border-[#34416a]">
+                <span className="text-xs text-muted-foreground">{i + 1}-mavzu</span>
+                <span className="mt-1 line-clamp-3 flex-1 break-words font-semibold leading-snug">{tp.title}</span>
+                <span className="mt-3 flex flex-wrap items-center gap-3 text-xs text-muted-foreground"><span className="inline-flex items-center gap-1"><FolderOpen className="h-3.5 w-3.5" />{tp.noteCount} qayd</span>{tp.flagCount > 0 && <span className="inline-flex items-center gap-1 text-amber-300"><CircleHelp className="h-3.5 w-3.5" />{tp.flagCount} tekshiruv</span>}</span>
+              </button></li>
             ))}
           </ul>
-        </>
+        </div>
+      );
+    }
+    // list
+    if (list.loading && !list.data) return <Spinner label="Qaydlar yuklanmoqda…" />;
+    if (list.error) return <div className="space-y-3"><ErrorNote message={list.error} /><Button variant="secondary" size="sm" onClick={list.reload}>Qayta urinish</Button></div>;
+    const res = list.data!;
+    if (res.total === 0) return <Card className="p-4 sm:p-8"><EmptyState icon={q || imp ? Search : NotebookPen} title={q || imp ? "Hech narsa topilmadi" : origin === "USER" ? "Hozircha shaxsiy qaydlar yo‘q" : "Bu yerda qaydlar yo‘q"} text={q || imp ? "Qidiruv so‘zini yoki filtrni o‘zgartirib ko‘ring." : "Shaxsiy xulosalaringizni shu yerda yozib boring."}
+      action={q || imp ? <div className="flex flex-wrap justify-center gap-2">{q && (s || t || origin) && <Button onClick={searchEverywhere}>Hamma qaydlardan qidirish</Button>}<Button variant="secondary" onClick={() => pick({ s: s || null, t: t || null, o: origin || null })}>Filtrlarni tozalash</Button></div> : <Button onClick={() => set({ edit: "new", n: null })}><Plus className="h-4 w-4" />Yangi qayd</Button>} /></Card>;
+    return (
+      <>
+        <p className="text-sm text-muted-foreground" aria-live="polite">{q && scopeName && <>«{scopeName}» ichida · <button onClick={searchEverywhere} className="cursor-pointer text-brand underline-offset-2 hover:underline">hamma qaydlardan qidirish</button> · </>}{res.total} ta qayd topildi{res.notes.length < res.total ? ` (${res.notes.length} tasi ko‘rsatilmoqda)` : ""}</p>
+        <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 2xl:grid-cols-3">
+          {res.notes.map((x) => (
+            <li key={x.id} className="min-w-0"><Card className={cn("group flex h-full flex-col border-l-4 p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#34416a]", x.importance ? IMPORTANCE_STYLE[x.importance].bar : x.origin === "USER" ? "border-l-violet-400" : "")}>
+              <button onClick={() => openNote(x.id)} className="min-w-0 flex-1 cursor-pointer rounded-lg text-left">
+                <div className="flex flex-wrap items-center gap-1.5">{x.origin === "USER" && <PersonalBadge />}<ImportanceBadge level={x.importance} /></div>
+                <p className="mt-2 truncate text-[11px] text-muted-foreground">{[data.subjects.find((a) => a.id === x.subjectId)?.name, x.topicTitle?.split(".")[0]].filter(Boolean).join(" › ")}</p>
+                <h3 className="mt-1 line-clamp-2 break-words text-base font-semibold leading-snug">{x.title || "Sarlavhasiz qayd"}</h3>
+                <p className="mt-1.5 line-clamp-4 break-words text-sm leading-relaxed text-muted-foreground">{x.excerpt || "Matn yo‘q"}</p>
+              </button>
+              {x.subtopicTitle && x.subtopicTitle !== x.title && <p className="mt-2 truncate border-t border-border pt-2 text-[11px] text-muted-foreground">{x.subtopicTitle}</p>}
+            </Card></li>
+          ))}
+        </ul>
+        {res.notes.length < res.total && <div className="flex justify-center"><Button variant="secondary" onClick={() => setLimit((l) => Math.min(500, l + PAGE))}>Yana ko‘rsatish</Button></div>}
+      </>
+    );
+  })();
+
+  const showToolbar = mode !== "edit" && mode !== "note";
+  return (
+    <div className="animate-fade-up space-y-5">
+      <LegacyBanner onDone={refreshAll} />
+      {showToolbar && (
+        <div className="space-y-3">
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
+            <div className="relative flex-1">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+              <input type="search" value={qInput} onChange={(e) => setQInput(e.target.value)} aria-label="Qaydlarni qidirish" placeholder="Sarlavha va matn bo‘yicha qidirish…" className="field pl-10" />
+            </div>
+            <div className="relative lg:w-56">
+              <ArrowDownUp className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+              <select aria-label="Saralash" value={sort} onChange={(e) => set({ sort: e.target.value === "order" ? null : e.target.value, v: mode === "reader" ? "list" : view || null }, false)} className="field pl-9">{SORTS.map((o) => <option key={o.v} value={o.v}>{o.label}</option>)}</select>
+            </div>
+            <Button onClick={() => set({ edit: "new", n: null })}><Plus className="h-4 w-4" />Yangi qayd</Button>
+          </div>
+          <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Muhimlik bo‘yicha filtr">
+            <button onClick={() => set({ imp: null }, false)} aria-pressed={!imp} className={cn("cursor-pointer rounded-full border px-3 py-1 text-xs font-medium transition-colors", !imp ? "border-brand/50 bg-brand/15 text-foreground" : "border-border text-muted-foreground hover:text-foreground")}>Barchasi</button>
+            {IMPORTANCE_ORDER.map((l) => <button key={l} onClick={() => set({ imp: imp === l ? null : l }, false)} aria-pressed={imp === l} className={cn("cursor-pointer rounded-full border px-3 py-1 text-xs font-semibold transition-colors", imp === l ? IMPORTANCE_STYLE[l].chip : "border-border text-muted-foreground hover:text-foreground")}>{IMPORTANCE_LABEL[l]}</button>)}
+            {t && mode === "list" && <button onClick={() => set({ v: null, q: null, imp: null }, false)} className="ml-auto cursor-pointer text-xs text-brand underline-offset-2 hover:underline">Mavzuni o‘qish rejimida ochish</button>}
+            {t && mode === "reader" && <button onClick={() => set({ v: "list" }, false)} className="ml-auto cursor-pointer text-xs text-brand underline-offset-2 hover:underline">Ro‘yxat ko‘rinishi</button>}
+          </div>
+        </div>
       )}
-      {confirmDelete}
+      <div className="grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)]">
+        <aside className="lg:sticky lg:top-6 lg:self-start">
+          <button onClick={() => setNavOpen((o) => !o)} aria-expanded={navOpen} className="mb-2 flex w-full cursor-pointer items-center justify-between rounded-xl border border-border bg-card px-4 py-2.5 text-sm font-medium lg:hidden">{topic?.title.slice(0, 40) ?? subject?.name ?? "Fanlar va mavzular"}<ChevronDown className={cn("h-4 w-4 transition-transform", navOpen && "rotate-180")} /></button>
+          <div className={cn("max-h-[70vh] overflow-y-auto rounded-2xl border border-border bg-card/60 p-2 lg:block lg:max-h-[calc(100vh-3rem)]", navOpen ? "block" : "hidden")}><NavTree tree={data} s={s} t={t} origin={origin} onPick={pick} /></div>
+        </aside>
+        <main className="min-w-0 space-y-4">{body}</main>
+      </div>
     </div>
   );
 }

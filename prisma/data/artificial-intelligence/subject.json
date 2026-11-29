@@ -1,9 +1,0 @@
-{
-  "id": "s-artificial-intelligence",
-  "slug": "artificial-intelligence",
-  "name": "Sun’iy intellekt",
-  "description": "Generativ AI, prompt yozish va mas’uliyatli foydalanish",
-  "icon": "brain",
-  "color": "violet",
-  "order": 3
-}

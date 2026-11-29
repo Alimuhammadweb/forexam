@@ -13,7 +13,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { Prisma, PrismaClient } from "../src/generated/prisma/client";
 import { describeTarget, parseDatabaseUrl, pgConnectionString } from "../src/lib/db-url";
 
-const UNIPREP_TABLES = ["Subject", "Topic", "Exam", "Question", "AnswerOption"];
+const UNIPREP_TABLES = ["Subject", "Topic", "Exam", "Question", "AnswerOption", "NoteTopic", "NoteSubtopic", "Note", "NoteFlag"];
 
 async function main() {
   const url = process.env.DATABASE_URL;
@@ -60,6 +60,10 @@ async function main() {
       if (tables.some((r) => r.table_name === "Question")) {
         const [q] = await tx.$queryRaw<{ n: bigint }[]>`SELECT count(*) AS n FROM "Question"`.catch(() => [{ n: BigInt(-1) }]);
         console.log(`\nQuestion rows currently stored: ${q.n}`);
+      }
+      if (tables.some((r) => r.table_name === "Note")) {
+        const rows = await tx.$queryRaw<{ origin: string; n: bigint }[]>`SELECT origin::text AS origin, count(*) AS n FROM "Note" GROUP BY origin`.catch(() => []);
+        console.log(`Notes stored: ${rows.map((r) => `${r.origin}=${r.n}`).join(", ") || "none"}`);
       }
 
       console.log("\nVerdict:");

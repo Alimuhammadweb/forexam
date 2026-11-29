@@ -96,8 +96,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <h1 className="truncate text-lg font-bold leading-tight tracking-tight sm:text-xl">{TITLES[key]}</h1>
         </div>
         <div className="ml-auto flex items-center gap-2">
-          <span title="Natijalaringiz va qaydlaringiz faqat shu brauzerda saqlanadi" className="hidden items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground sm:inline-flex">
-            <HardDrive className="h-3.5 w-3.5" /> Ma’lumotlar shu qurilmada saqlanadi
+          <span title={key === "/notes" ? "Qaydlar PostgreSQL bazasida saqlanadi" : "Natijalaringiz faqat shu brauzerda saqlanadi"} className="hidden items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground sm:inline-flex">
+            <HardDrive className="h-3.5 w-3.5" /> {key === "/notes" ? "Qaydlar bazada saqlanadi" : "Ma’lumotlar shu qurilmada saqlanadi"}
           </span>
         </div>
       </header>

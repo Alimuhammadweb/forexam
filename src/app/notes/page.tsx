@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { NotesView } from "@/components/notes/notes-view";
-import { loadCatalog } from "@/lib/catalog";
+import { Spinner } from "@/components/ui/states";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Qaydlar" };
 
-/** Notes live in localStorage; the catalog is only used to link a note to a subject, so the page also works if the database is down. */
-export default async function NotesPage() {
-  const { subjects } = await loadCatalog();
-  return <NotesView subjects={subjects} />;
+/** Notes are loaded from PostgreSQL through /api/notes*; the view keeps its navigation state in the URL. */
+export default function NotesPage() {
+  return <Suspense fallback={<Spinner label="Qaydlar yuklanmoqda…" />}><NotesView /></Suspense>;
 }

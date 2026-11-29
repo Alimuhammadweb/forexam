@@ -9,18 +9,19 @@
     "lint": "tsc --noEmit",
     "db:generate": "prisma generate",
     "db:deploy": "prisma migrate deploy",
-    "db:seed": "tsx prisma/seed.ts",
     "postinstall": "prisma generate",
     "typecheck": "tsc --noEmit",
-    "test:notes": "tsx scripts/tests/notes.test.mts",
     "db:target": "tsx scripts/db-inspect.ts --offline",
     "db:inspect": "tsx scripts/db-inspect.ts",
     "db:status": "prisma migrate status",
-    "db:validate": "tsx prisma/seed.ts --validate-only",
-    "bank:build": "tsx scripts/convert-question-bank.ts",
-    "bank:verify": "tsx scripts/verify-question-bank.ts",
     "prisma:validate": "prisma validate",
-    "db:migrate:dev": "prisma migrate dev"
+    "db:migrate:dev": "prisma migrate dev",
+    "notes:validate": "tsx prisma/seed-notes.ts --validate-only",
+    "notes:import": "tsx prisma/seed-notes.ts",
+    "notes:qa": "python3 scripts/verify-notes-code.py",
+    "legacy:cleanup": "tsx scripts/legacy-cleanup.ts",
+    "test:notes": "tsx --test scripts/tests/notes.test.ts",
+    "test:notes:db": "tsx scripts/tests/notes-db.test.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
@@ -33,6 +34,8 @@
     "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
     "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {

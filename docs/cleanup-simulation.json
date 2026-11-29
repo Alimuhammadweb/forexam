@@ -1,0 +1,57 @@
+{
+ "at": "2026-11-29T13:28:01.754Z",
+ "database": "uniprep_test",
+ "mode": "execute",
+ "scope": [
+  "demo"
+ ],
+ "includeUnknown": false,
+ "deleted": {
+  "answerOptions": 96,
+  "questions": [
+   "sub-math-t1-q1",
+   "sub-math-t1-q2",
+   "sub-math-t1-q3",
+   "sub-math-t2-q1",
+   "sub-math-t2-q2",
+   "sub-math-t2-q3",
+   "sub-history-t1-q1",
+   "sub-history-t1-q2",
+   "sub-history-t1-q3",
+   "sub-history-t2-q1",
+   "sub-history-t2-q2",
+   "sub-history-t2-q3",
+   "sub-programming-t1-q1",
+   "sub-programming-t1-q2",
+   "sub-programming-t1-q3",
+   "sub-programming-t2-q1",
+   "sub-programming-t2-q2",
+   "sub-programming-t2-q3",
+   "sub-english-t1-q1",
+   "sub-english-t1-q2",
+   "sub-english-t1-q3",
+   "sub-english-t2-q1",
+   "sub-english-t2-q2",
+   "sub-english-t2-q3"
+  ],
+  "exams": [
+   "sub-history-exam"
+  ],
+  "topics": [
+   "sub-math-t1",
+   "sub-math-t2",
+   "sub-history-t1",
+   "sub-history-t2",
+   "sub-programming-t1",
+   "sub-programming-t2",
+   "sub-english-t1",
+   "sub-english-t2"
+  ],
+  "subjects": [
+   "sub-math",
+   "sub-history",
+   "sub-programming",
+   "sub-english"
+  ]
+ }
+}

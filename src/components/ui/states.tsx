@@ -37,8 +37,7 @@ export function CatalogGate({ error, empty, children }: { error: string | null; 
   if (empty) {
     return (
       <Card className="mx-auto mt-8 max-w-xl p-8">
-        <EmptyState icon={Database} title="Hozircha savollar yo‘q" text="Baza ulangan, lekin bo‘sh. Savollar bankini import qiling (README_IMPORT.md), so‘ng sahifani yangilang."
-          action={<code className="rounded-lg bg-muted px-3 py-2 text-sm">npm run db:seed -- --confirm-db=…</code>} />
+        <EmptyState icon={Database} title="Hozircha savollar yo‘q" text="Baza ulangan, lekin test va imtihon savollari bazasi bo‘sh. O‘quv qaydlari esa «Qaydlar» bo‘limida mavjud (README_IMPORT.md)." />
       </Card>
     );
   }

@@ -14,16 +14,18 @@ enum Difficulty {
 }
 
 model Subject {
-  id          String     @id
-  slug        String     @unique
+  id          String      @id
+  slug        String      @unique
   name        String
-  description String     @default("")
-  icon        String     @default("book-open")
-  color       String     @default("blue")
-  order       Int        @default(0)
+  description String      @default("")
+  icon        String      @default("book-open")
+  color       String      @default("blue")
+  order       Int         @default(0)
   topics      Topic[]
   questions   Question[]
   exams       Exam[]
+  noteTopics  NoteTopic[]
+  notes       Note[]
 }
 
 model Topic {
@@ -52,11 +54,11 @@ model Exam {
 }
 
 model Question {
-  id          String         @id
+  id          String     @id
   text        String
-  explanation String         @default("")
+  explanation String     @default("")
   difficulty  Difficulty
-  order       Int            @default(0)
+  order       Int        @default(0)
   subjectId   String
   topicId     String
   examId      String?
@@ -71,10 +73,10 @@ model Question {
   supplementary      Boolean @default(false)
   language           String  @default("uz")
 
-  subject     Subject        @relation(fields: [subjectId], references: [id])
-  topic       Topic          @relation(fields: [topicId], references: [id])
-  exam        Exam?          @relation(fields: [examId], references: [id])
-  options     AnswerOption[]
+  subject Subject        @relation(fields: [subjectId], references: [id])
+  topic   Topic          @relation(fields: [topicId], references: [id])
+  exam    Exam?          @relation(fields: [examId], references: [id])
+  options AnswerOption[]
 
   @@index([subjectId])
   @@index([topicId, difficulty])
@@ -90,4 +92,105 @@ model AnswerOption {
   question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
 
   @@index([questionId])
+}
+
+// ───────────────────────────── Notes module ─────────────────────────────
+// Study notes: Subject → NoteTopic (chapter) → NoteSubtopic → Note.
+// Imported notes (origin = IMPORTED) are owned by `npm run notes:import` and are read-only in the app;
+// personal notes (origin = USER) are created, edited and deleted by the student.
+// Notes never reference Question / AnswerOption: study material is not quiz material.
+
+/// Original classification of the study archive. Personal notes may leave it empty.
+enum NoteImportance {
+  MUST_MEMORIZE
+  IMPORTANT
+  UNDERSTAND
+}
+
+enum NoteOrigin {
+  IMPORTED
+  USER
+}
+
+enum NoteContentType {
+  MARKDOWN
+  PLAIN
+}
+
+/// Review state of an item from UniPrep_Verification_List.md.
+enum NoteFlagStatus {
+  UNRESOLVED // source is unclear/contradictory: needs the instructor or the textbook
+  MISSING // the information is not in the supplied materials
+  CORRECTED // a code/output claim was re-checked by executing the code; the note shows the verified value
+  INFO // informational remark, no action needed
+}
+
+model NoteTopic {
+  id        String  @id // stable id from the archive, e.g. "tarix-01"
+  subjectId String
+  title     String
+  source    String? // original source files / slides of the whole chapter
+  order     Int     @default(0)
+
+  subject   Subject        @relation(fields: [subjectId], references: [id])
+  subtopics NoteSubtopic[]
+  notes     Note[]
+
+  @@index([subjectId, order])
+}
+
+model NoteSubtopic {
+  id      String @id // "<topicId>-<slug of title>"
+  topicId String
+  title   String
+  order   Int    @default(0)
+
+  topic NoteTopic  @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  notes Note[]
+  flags NoteFlag[]
+
+  @@index([topicId, order])
+}
+
+model Note {
+  id          String          @id // imported: deterministic key; personal: random id
+  origin      NoteOrigin      @default(USER)
+  subjectId   String?
+  topicId     String?
+  subtopicId  String?
+  title       String          @default("")
+  content     String          @default("")
+  contentType NoteContentType @default(MARKDOWN)
+  importance  NoteImportance?
+  source      String? // original source reference, e.g. "sl. 5; sl. 9–10"
+  order       Int             @default(0)
+  /// Lower-cased title + content with unified Uzbek apostrophes; used by search only.
+  searchText  String          @default("")
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+
+  subject  Subject?      @relation(fields: [subjectId], references: [id], onDelete: SetNull)
+  topic    NoteTopic?    @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  subtopic NoteSubtopic? @relation(fields: [subtopicId], references: [id], onDelete: SetNull)
+
+  @@index([subjectId, topicId, order])
+  @@index([subtopicId, order])
+  @@index([origin])
+  @@index([importance])
+}
+
+model NoteFlag {
+  id         String         @id // e.g. "tarix-01-f-001"
+  subtopicId String
+  listNo     Int? // number in UniPrep_Verification_List.md (1–130)
+  status     NoteFlagStatus
+  text       String // original wording, unchanged
+  resolution String? // what was verified (CORRECTED) or what is still needed
+  source     String?
+  order      Int            @default(0)
+
+  subtopic NoteSubtopic @relation(fields: [subtopicId], references: [id], onDelete: Cascade)
+
+  @@index([subtopicId, order])
+  @@index([status])
 }
